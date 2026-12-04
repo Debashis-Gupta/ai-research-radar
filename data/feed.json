@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:15:01.937421+00:00",
+  "generated_at": "2026-12-04T20:44:50.313338+00:00",
   "papers": [
     {
       "id": "paper-8d5965880b403b63",
@@ -5267,6 +5267,28 @@
   ],
   "blogs": [
     {
+      "id": "blog-9d20888656615720",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source": "OpenAI",
+      "published": "2026-12-04T16:00:00+00:00",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-294380d1fa5d8b93",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source": "Hugging Face",
+      "published": "2026-12-04T15:30:06+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
       "id": "blog-dbb2285f26a4166a",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
       "url": "https://huggingface.co/blog/qwen4",
@@ -5655,17 +5677,6 @@
       ]
     },
     {
-      "id": "blog-99b93f3e10984935",
-      "title": "Clay helps sales teams win with Codex and ChatGPT",
-      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "source": "OpenAI",
-      "published": "2026-11-24T00:00:00+00:00",
-      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-      "tags": [
-        "reasoning"
-      ]
-    },
-    {
       "id": "blog-7a6462e387eb267a",
       "title": "How iFood scales coding agents across 15,000 repositories",
       "url": "https://openai.com/business/customer-stories/ifood",
@@ -5674,6 +5685,17 @@
       "summary": "",
       "tags": [
         "agent"
+      ]
+    },
+    {
+      "id": "blog-99b93f3e10984935",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+      "source": "OpenAI",
+      "published": "2026-11-24T00:00:00+00:00",
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "tags": [
+        "reasoning"
       ]
     },
     {
@@ -5831,17 +5853,6 @@
       ]
     },
     {
-      "id": "blog-4b08ec50268e04a4",
-      "title": "Deploying Daybreak Red",
-      "url": "https://openai.com/business/learn/deploying-daybreak-red",
-      "source": "OpenAI",
-      "published": "2026-11-19T00:00:00+00:00",
-      "summary": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-e29ac258c013c12c",
       "title": "Explore the Codex Security Plugin",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
@@ -5916,17 +5927,6 @@
       "summary": "",
       "tags": [
         "transformer"
-      ]
-    },
-    {
-      "id": "blog-679cee5ea1466f1f",
-      "title": "Rumble-2-Flash: an open 0.5B speech model for 40+ languages",
-      "url": "https://huggingface.co/blog/rumble-2-flash",
-      "source": "Hugging Face",
-      "published": "2026-11-18T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "AI/ML"
       ]
     }
   ],
