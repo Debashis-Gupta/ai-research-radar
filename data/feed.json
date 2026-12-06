@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:40:00.132164+00:00",
+  "generated_at": "2026-12-06T13:23:32.878570+00:00",
   "papers": [
     {
       "id": "paper-8d5965880b403b63",
@@ -1815,6 +1815,36 @@
       "pdf_url": null
     },
     {
+      "id": "paper-9484228a6dafb1fb",
+      "title": "Machine learning-based study of laser shock peening efficiency by an example of copper",
+      "url": "https://www.semanticscholar.org/paper/f8f18903a1498b23d3dda619b1098989106abe99",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "K. D. Manukhina",
+        "V. V. Pogorelko",
+        "O. Plekhov",
+        "A. Vshivkov",
+        "E. Gachegova",
+        "A. Mayer"
+      ],
+      "tags": [
+        "machine learning",
+        "Optics &amp; Laser Technology"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.optlastec.2026.117110"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-ca491b32282e7274",
       "title": "Development of probabilistic ground-motion models using machine learning",
       "url": "https://www.semanticscholar.org/paper/e0364e66feed90417db23c782aac70e4f1e75e29",
@@ -1841,6 +1871,94 @@
         "citation_count": 0
       },
       "pdf_url": ""
+    },
+    {
+      "id": "paper-c9ca7552e3c7341e",
+      "title": "Continuous spatiotemporal truck-drone traveling salesman problem with en-route interaction and recharging: A multi-agent deep reinforcement learning approach",
+      "url": "https://www.semanticscholar.org/paper/d62f567aec6ae2a1cca643fdd06f29be2a6f3b81",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Kai Yan",
+        "Shi-Wei He",
+        "Rui-Chao Song",
+        "Rixin Zhao",
+        "Jin-Jing Cai",
+        "Ming Cong"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "agent",
+        "Transportation Research Part C: Emerging Technologies"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.trc.2026.106204"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.2139/ssrn.6254081"
+    },
+    {
+      "id": "paper-e863a13e69987b0f",
+      "title": "A physics-informed machine learning framework for equilibrium sessile-drop shapes",
+      "url": "https://www.semanticscholar.org/paper/d08183706011a7f145d0c8a1e4364c126ccf7e41",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Xiang-Yu Zhang",
+        "J. Liew",
+        "K. M. Liew"
+      ],
+      "tags": [
+        "machine learning",
+        "Computer Methods in Applied Mechanics and Engineering"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.cma.2026.119646"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-5926edaae425d41d",
+      "title": "High-strength composite hydrogen storage tank design: A robust machine learning algorithm with multi-head adaptive attention model",
+      "url": "https://www.semanticscholar.org/paper/cd9177fe4c1a1f0f30e5b6f88e461e09d372963d",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Fan-Ding Li",
+        "Xiao Song",
+        "Jia-Yan Zou",
+        "Han Wang",
+        "Li-Chuan Zhou"
+      ],
+      "tags": [
+        "machine learning",
+        "rag",
+        "Composites Part C: Open Access"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.jcomc.2026.100865"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666682026001714/pdf"
     },
     {
       "id": "paper-2495238cad25a1c4",
@@ -1960,6 +2078,89 @@
         "citation_count": 0
       },
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S266695012600266X/pdf"
+    },
+    {
+      "id": "paper-b91d07379fb2c1c9",
+      "title": "Experimental and machine learning-based prediction of flow velocity in open channels using RNN, CatBoost, and MGO-RF",
+      "url": "https://www.semanticscholar.org/paper/99f1698a6b059780499f52a4a36ae88db04deff2",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Nayeemuddin Mohammed"
+      ],
+      "tags": [
+        "machine learning",
+        "Flow Measurement and Instrumentation"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.flowmeasinst.2026.103715"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-79c1b2edb2560f01",
+      "title": "Exploring cooperation mechanisms via deep reinforcement learning in network common-pool resource games",
+      "url": "https://www.semanticscholar.org/paper/993bb715a23660790b7e3a7785ae1951ce117152",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yi-Hang Qin",
+        "Jin-Ying Zou",
+        "Lin Wang"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Information Processing &amp; Management"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ipm.2026.105333"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://arxiv.org/pdf/2606.05867"
+    },
+    {
+      "id": "paper-5582f236b9924754",
+      "title": "Overcoming recognition delays in disruptive research via a multimodal fusion framework for early disruption prediction",
+      "url": "https://www.semanticscholar.org/paper/8d1400292e0b54a4e1146fd4f3b6841b62abf838",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yu-Hao Zhou",
+        "Tao Zhu",
+        "Wen-Hui Li",
+        "Jun-Bi Xiao",
+        "Xianyu Tan",
+        "Rui-Jie Wang",
+        "An Zeng"
+      ],
+      "tags": [
+        "multimodal",
+        "Jurnal Informa"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.joi.2026.101903"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1751157726001379/pdf"
     },
     {
       "id": "paper-319efc030951c773",
@@ -2431,6 +2632,35 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-a33cf964b2ca689b",
+      "title": "Comparative study of machine learning algorithms for oral cancer detection using audio signal processing",
+      "url": "https://www.semanticscholar.org/paper/2ae5becb7531157379d48d10dfcc8dcd2926319a",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "A. B.",
+        "Samyak Nidhi",
+        "S. Basu",
+        "Sanket Patil",
+        "SaiSandesh SaiKumar Bandapatti"
+      ],
+      "tags": [
+        "machine learning",
+        "Franklin Open"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.fraope.2026.100825"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2773186326003403/pdf"
+    },
+    {
       "id": "paper-d8ff59fe43d2e020",
       "title": "Development of Machine Learning Prediction Models as New Approaches for Foam Concrete Design and Implementation",
       "url": "https://www.semanticscholar.org/paper/27062dc5fb2d94f0c9abbf250aec868d316e4ec6",
@@ -2556,6 +2786,35 @@
         "citation_count": 0
       },
       "pdf_url": "https://doi.org/10.2139/ssrn.6145909"
+    },
+    {
+      "id": "paper-cd0fb4b3c52361c1",
+      "title": "PASAR: A Pareto-aware swarm planning and adaptive reinforcement learning framework for multi-satellite cooperative space debris removal",
+      "url": "https://www.semanticscholar.org/paper/1981dbd455d4df40c2b04839cf559743803e991c",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Ting Zhang",
+        "Long Li",
+        "Zhong-Jing Ren",
+        "Meng-Bi Wang",
+        "Jian-Ping Yuan"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Aerospace Science and Technology"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ast.2026.114452"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
     },
     {
       "id": "paper-26f638d25ed3ccc8",
@@ -2701,6 +2960,33 @@
         "citation_count": 0
       },
       "pdf_url": "https://doi.org/10.1016/j.enpol.2026.115753"
+    },
+    {
+      "id": "paper-19fce54c2034103b",
+      "title": "Numerical and machine learning investigation of mixed convection in a square cavity with a rotating elliptical cylinder of various aspect ratios",
+      "url": "https://www.semanticscholar.org/paper/01bc48f1b3361a60feec4a3d9617cfd28db0ea41",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Amin Sadeqian Shahi",
+        "M. Sefid",
+        "Mohsen Mirzaei"
+      ],
+      "tags": [
+        "machine learning",
+        "Results in Engineering"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.rineng.2026.114541"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590123026055477/pdf"
     },
     {
       "id": "paper-929febdf9ef40e75",
@@ -2983,7 +3269,7 @@
       "metrics": {
         "citation_count": 0
       },
-      "pdf_url": "https://doi.org/10.1016/j.cosrev.2026.101084"
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1574013726001929/pdf"
     },
     {
       "id": "paper-a524c9c62cf3fe8e",
@@ -3744,6 +4030,36 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S095741742603318X/pdf"
     },
     {
+      "id": "paper-b5bf7d9ed9469e6f",
+      "title": "Task-Aware PACER: a safety-oriented reinforcement learning method for reference-conditioned intraday corrective execution in virtual power plants",
+      "url": "https://www.semanticscholar.org/paper/d088678fb2bd5e0f0cde761c4b8ffe361b5399b8",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Xiao-Chen Lu",
+        "Fan-Yue Qian",
+        "Li-Ting Zhang",
+        "Yong-Wen Yang",
+        "Yuan Gao",
+        "Qi-Fen Li"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Applied Energy"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.apenergy.2026.129332"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-087fed00fba56259",
       "title": "Evaluation of a Deep Q-Network with a Quadratic Reward Function for Two-Phase Traffic Signal Control",
       "url": "https://www.semanticscholar.org/paper/d03a7c5d2d27ef7f1c7c0ebc95d83f8727b9d28d",
@@ -3992,6 +4308,31 @@
       ],
       "external_ids": {
         "doi": "10.1016/j.est.2026.126066"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-21c53e20f02788c0",
+      "title": "Hybrid machine learning approaches for EEG feature extraction: A semi-systematic review of methods, fusion strategies, and emerging directions",
+      "url": "https://www.semanticscholar.org/paper/c49f3fcab6a0d84fc0a6b8357dbc8d36187127bd",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Wen-Hao Wu"
+      ],
+      "tags": [
+        "machine learning",
+        "Neurocomputing"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.neucom.2026.135858"
       },
       "metrics": {
         "citation_count": 0
@@ -4756,6 +5097,33 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-f5fca2657253c3af",
+      "title": "Predicting bankfull discharge from catchment characteristics across a national river network using machine learning and symbolic regression",
+      "url": "https://www.semanticscholar.org/paper/9102698b5b14e3f17ee4b2b89d58ae3c3b200af6",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "P. Marcinkowski",
+        "T. Okruszko",
+        "A. Kiczko"
+      ],
+      "tags": [
+        "machine learning",
+        "Journal of Hydrology"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.jhydrol.2026.136916"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-f5a5643f3c4fd655",
       "title": "Prioritizing clinical insights: a deep learning framework for managing multimodal IoT data in diabetes care",
       "url": "https://www.semanticscholar.org/paper/90f0319abb626d1f5c752b500240973212de30eb",
@@ -4902,369 +5270,6 @@
       ],
       "external_ids": {
         "doi": "10.1016/j.iac.2026.08.006"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-f2bbfdc9d1bf66bc",
-      "title": "High-resolution delineation of coastal marsh boundaries: Evaluating adaptive thresholding and machine learning approaches",
-      "url": "https://www.semanticscholar.org/paper/88d5f8ce33caff7d20d428e1956b7a976ca70028",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Doris Obodoefuna",
-        "Bing Lu",
-        "Ali Jamali",
-        "Daniel Stewart",
-        "Jamie Gauk",
-        "Eric Balke"
-      ],
-      "tags": [
-        "machine learning",
-        "Estuarine, Coastal and Shelf Science"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.ecss.2026.110446"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-7213815fb910a569",
-      "title": "Construction Dispute Prediction: Decision-Making Support Based on Explainable Machine Learning",
-      "url": "https://www.semanticscholar.org/paper/86e83aa748d0085aaa647489f73bf842da52b565",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "Construction disputes significantly hinder project performance, causing delays and cost overruns. Predicting construction dis‍putes accurately and interpreting the contributing factors transparently is crucial. To address these practical challenges, this research identifies 13 factors influencing construction disputes through a literature review, collects a data set of 222 project cases through expert interviews and adjudicat…",
-      "authors": [
-        "Shao-Wei Tian",
-        "Yu-Chun Tang",
-        "Mikela Chatzimichailidou",
-        "M. Skibniewski",
-        "Guan-Qiao Zhang",
-        "Xu-Can Xie"
-      ],
-      "tags": [
-        "machine learning",
-        "probabilistic",
-        "Journal of construction engineering and management"
-      ],
-      "external_ids": {
-        "doi": "10.1061/jcemd4.coeng-18303"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-c5b832b2e802a9ca",
-      "title": "Cross-attention multi-scale graph reinforcement learning for dynamic flexible job-shop scheduling under hybrid uncertainty",
-      "url": "https://www.semanticscholar.org/paper/85699d41c83dbb7d02d5642fda5025136b05c1f8",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Han-Bo Lin",
-        "Yan Wang",
-        "Xiang Liu",
-        "Hao Ma"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Computer Science",
-        "Expert systems with applications"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.eswa.2026.134276"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-9dba99b885472071",
-      "title": "Wear prediction and parameter optimization of vertical stirred mill based on interpretable machine learning",
-      "url": "https://www.semanticscholar.org/paper/85438424212d7d60e0bbae77ce4ec51627355517",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Wen-Kai Li",
-        "Biao Wang",
-        "Bing-Xue Xia",
-        "Gui-Long Xiong"
-      ],
-      "tags": [
-        "machine learning",
-        "optimization",
-        "Minerals Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.mineng.2026.111122"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-f959231c3867666e",
-      "title": "Machine learning surrogate models for Thermo-Elastohydrodynamic Lubrication in line contacts: Full-field prediction and reduced-order modelling",
-      "url": "https://www.semanticscholar.org/paper/83ed1aa09be7ee08c3a1f768b593ea0b60ec88bf",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "P. Havaej",
-        "D. Fauconnier"
-      ],
-      "tags": [
-        "machine learning",
-        "Tribology International"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.triboint.2026.112669"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.2139/ssrn.6867326"
-    },
-    {
-      "id": "paper-e34f8562b38928d7",
-      "title": "Explainable machine learning for ductile–brittle classification of JARVIS-DFT materials: A chemistry-aware and interpretable approach",
-      "url": "https://www.semanticscholar.org/paper/7f080fa8d963218f3e072a92cae7074528bdae4a",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Devbrat Pundhir"
-      ],
-      "tags": [
-        "machine learning",
-        "Materials Chemistry and Physics"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.matchemphys.2026.133406"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-7b6ace3bd6cc4ed4",
-      "title": "A multimodal deep learning framework for physics-guided anomaly detection and time-series prediction",
-      "url": "https://www.semanticscholar.org/paper/7ebbaddf6bb57bb95a898db634b8ad3c513f87b6",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "R. W. S. Pessoa",
-        "Julien Amblard",
-        "Alessandra Russo",
-        "I. Nogueira"
-      ],
-      "tags": [
-        "deep learning",
-        "multimodal",
-        "Chemical Engineering and Science"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.ces.2026.125216"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0009250926019317/pdf"
-    },
-    {
-      "id": "paper-5033c7d2c56bab3d",
-      "title": "Data-driven modeling, analysis, and optimization of PEM fuel cell components for reliable performance using machine learning: A systematic review",
-      "url": "https://www.semanticscholar.org/paper/7d125567eb7b57eef9059bc94f9fb545c22654a9",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "A. A. Rosidah",
-        "Mas Irfan P. Hidayat",
-        "L. Noerochim"
-      ],
-      "tags": [
-        "machine learning",
-        "optimization",
-        "Journal of Power Sources"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.jpowsour.2026.242107"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-be2282cc5c0b2f67",
-      "title": "Physiological micro-movement tracking via FMCW radars: An actuator-driven phantom setup with machine learning and image processing",
-      "url": "https://www.semanticscholar.org/paper/7c890264a79b660e566159c2a4554770f9b5bb26",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Nurhan Güneş"
-      ],
-      "tags": [
-        "machine learning",
-        "Measurement"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.measurement.2026.123822"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0263224126035323/pdf"
-    },
-    {
-      "id": "paper-c60b1d53fdff9295",
-      "title": "Structurally-aware pyramidal fusion for multimodal medical imaging via energy and consistency aware",
-      "url": "https://www.semanticscholar.org/paper/7a68acc94b59fa2497c94f1cdf17dabac9fcda5c",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "T. Nguyen",
-        "Kha-Tu Huynh"
-      ],
-      "tags": [
-        "multimodal",
-        "Computers & electrical engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.compeleceng.2026.111661"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.2139/ssrn.5807049"
-    },
-    {
-      "id": "paper-d76e4753c1ebd4e4",
-      "title": "A machine learning framework for identifying potential candidate sites for inland wetland restoration using remote sensing data",
-      "url": "https://www.semanticscholar.org/paper/7a33b629218e70810343f1609190d205f873fd65",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Jeemi Sung",
-        "Changhyun Jun",
-        "Seunghyun Hwang",
-        "Seoyeong Ku",
-        "J. Baik"
-      ],
-      "tags": [
-        "machine learning",
-        "Ecological Engineering: The Journal of Ecotechnology"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.ecoleng.2026.108201"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.2139/ssrn.6218408"
-    },
-    {
-      "id": "paper-edb25f11d775e7fa",
-      "title": "Unraveling subjective streetscape perceptions’ impact on walking-to-school-propensity using geospatial explainable machine learning",
-      "url": "https://www.semanticscholar.org/paper/79d2c81da4f99a708e461df550a592b64c5db081",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Fang-Ning Wu",
-        "Wen-Jing Li",
-        "Waishan Qiu"
-      ],
-      "tags": [
-        "machine learning",
-        "Transportation Research Part D: Transport and Environment"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.trd.2026.105702"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-8899fd955902b78a",
-      "title": "TM@MXYN4 single-atom catalysts for efficient electrocatalytic CO2 reduction: A combined DFT and machine-learning study",
-      "url": "https://www.semanticscholar.org/paper/797566f690554177321b8dd571001e08f29456aa",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-02-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Mei-Qiu Xie",
-        "Jia-Yao Feng",
-        "Xin-Yu Zhang",
-        "Xiao-Long Xu",
-        "Xiao-Peng Li",
-        "Yun Da"
-      ],
-      "tags": [
-        "Journal of Power Sources"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.jpowsour.2026.242096"
       },
       "metrics": {
         "citation_count": 0
