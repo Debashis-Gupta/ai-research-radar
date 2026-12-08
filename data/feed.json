@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:49:52.762584+00:00",
+  "generated_at": "2026-12-08T10:53:07.721776+00:00",
   "papers": [
     {
       "id": "paper-8d5965880b403b63",
@@ -726,37 +726,6 @@
       "pdf_url": "https://research.pilar.or.id/index.php/jodesma/article/download/14/21"
     },
     {
-      "id": "paper-5d8655c27322f74f",
-      "title": "Development of the Range of Value (ROV) Method Based on Dynamic Weighting for Decision Support Systems",
-      "url": "https://doi.org/10.67449/jodesma.v1i3.12",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-20T00:00:00+00:00",
-      "summary": "Decision-making in complex environments requires an evaluation framework capable of integrating multiple criteria with different levels of importance and performance. This study proposes Dynamic-ROV, a modified Rank Order Value approach designed to evaluate alternatives through data-driven criterion weighting and utility-based assessment. The proposed procedure consists of decision matrix normalization, standard deviation-bas…",
-      "authors": [
-        "Erlin Windia Ambarsari",
-        "Muhammad Waqas Arshad",
-        "Gustian Rama Putra",
-        "Yuwan Jumaryadi",
-        "Febryo Ponco Sulistyo"
-      ],
-      "tags": [
-        "optimization",
-        "Multi-Criteria Decision Making",
-        "Decision Support System Applications",
-        "Optimization and Mathematical Programming"
-      ],
-      "external_ids": {
-        "doi": "10.67449/jodesma.v1i3.12"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://research.pilar.or.id/index.php/jodesma/article/download/12/25"
-    },
-    {
       "id": "paper-12c19497d8f64444",
       "title": "A machine learning classifier reveals hidden rare bi-allelic heterozygous variants in the coding regions of Meniere Disease genome. Mohseni et al.",
       "url": "https://doi.org/10.17632/8dgfvbyyrk",
@@ -811,32 +780,6 @@
       "pdf_url": "https://zenodo.org/records/21477883/files/population-growth-and-urban-expansion-in-noida-city_1720016988%20(1)%20(1).pdf"
     },
     {
-      "id": "paper-6f270e1bf4868658",
-      "title": "Parallel worlds, alternate histories. Physics and history in selected 'Hitler wins' narratives",
-      "url": "https://doi.org/10.5281/zenodo.20816879",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-15T00:00:00+00:00",
-      "summary": "From ancient legends to 20th-century space operas, the exploration of other worlds allows literary characters to not only experience marvellous adventures but also learn something about themselves and the society they lived in before setting on the journey. Science fiction, a type of literature which speculates about, among other things, the consequences of technological progress and how it might affect humankind, has also us…",
-      "authors": [
-        "Dominika Oramus"
-      ],
-      "tags": [
-        "Utopian, Dystopian, and Speculative Fiction",
-        "Literary and Philosophical Studies",
-        "Contemporary Literature and Criticism"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.20816879"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://zenodo.org/records/20816880/files/Aura-1-2026-Oramus.pdf"
-    },
-    {
       "id": "paper-08b30e863f7ff1de",
       "title": "Nasal in-situ Transferosomes as a Platform Technology for Nose-to-Brain Drug Delivery",
       "url": "https://doi.org/10.52403/gijhsr.20260303",
@@ -865,35 +808,6 @@
         "citation_count": 0
       },
       "pdf_url": "https://doi.org/10.52403/gijhsr.20260303"
-    },
-    {
-      "id": "paper-0416e977c86e848a",
-      "title": "Cost-Grounded Reward Scaling for Deep Reinforcement Learning in Zero-Buffer Flow-Shop Maintenance - DATA",
-      "url": "https://doi.org/10.17632/t73ckh3f7k",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-09T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Valentina Popolo",
-        "Silvestro Vespoli"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "optimization",
-        "Scheduling and Optimization Algorithms",
-        "Reinforcement Learning in Robotics",
-        "Reliability and Maintenance Optimization"
-      ],
-      "external_ids": {
-        "doi": "10.17632/t73ckh3f7k"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
     },
     {
       "id": "paper-d208e11a5f2d2c33",
@@ -1045,152 +959,6 @@
       "pdf_url": "https://doi.org/10.15847/cct.43941"
     },
     {
-      "id": "paper-d80b68a336099839",
-      "title": "COGNITIVE WORKLOAD AND FATIGUE IN A HUMAN-ROBOT COLLABORATIVE ASSEMBLY WORKSTATION: A PILOT STUDY",
-      "url": "http://dx.doi.org/10.24840/978-989-54863-4-2_0327-0334",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "Industry 5.0 represents a novel approach that builds upon the advancements of Industry 4.0 and is aimed at fostering a more harmonious relationship between humans and machines to prioritize resource efficiency and usercentered manufacturing.",
-      "authors": [
-        "Joana Santos",
-        "Mariana Ferraz",
-        "Ana Pinto",
-        "Luís F. Rocha",
-        "Carlos Miguel Costa",
-        "Ana Correia Simões",
-        "Klass Bombeke",
-        "Mário A. P. Vaz"
-      ],
-      "tags": [
-        "Human-Automation Interaction and Safety",
-        "Robot Manipulation and Learning",
-        "Ergonomics and Musculoskeletal Disorders"
-      ],
-      "external_ids": {
-        "doi": "10.24840/978-989-54863-4-2_0327-0334"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": "https://books.fe.up.pt/index.php/feup/catalog/download/978-989-54863-4-2/332/425?inline=1"
-    },
-    {
-      "id": "paper-946ae43067b59444",
-      "title": "برنامج مقترح لإدارة السجلات الطبية في معهد جنوب مصر للأورام - جامعة أسيوط باستخدام تقنيتي الرؤية الحاسوبية ومعالجة اللغة الطبيعية: دراسة تخطيطية",
-      "url": "https://doi.org/10.21608/aakj.2026.525423.2519",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "تتناول الدراسة توظيف تطبيقات الذكاء الاصطناعي في إدارة السجلات الطبية بمعهد جنوب مصر للأورام بجامعة أسيوط، من خلال التكامل بين تقنيتي الرؤية الحاسوبية ومعالجة اللغة الطبيعية. وهدفت الدراسة إلي تحليل الوثائق الطبية، واستخراج البيانات منها، وتصنيف صور الأشعة، وتحليل التقارير النصية، وربط التقارير بالصور للتحقق من اتساق البيانات وتقليل الأخطاء البشرية من خلال تصميم برنامج أولي ذكي لتنفيذ ذلك، وأعتمدت الدراسة علي لغة Python،في تص…",
-      "authors": [
-        "مصطفى محمد أحمد مصطفى"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "nlp",
-        "Handwritten Text Recognition Techniques",
-        "Artificial Intelligence in Healthcare and Education",
-        "Electronic Health Records Systems"
-      ],
-      "external_ids": {
-        "doi": "10.21608/aakj.2026.525423.2519"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-ceee84b28fff6ad8",
-      "title": "The Impact of Digital Literacy-Based Assignments on Students’ Mastery of Islamic Education and Learning Habits: A Multivariate Regression Analysis",
-      "url": "https://doi.org/10.29300/attalim.v24i1.8860",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "ENGLISH: The Impact of Digital Literacy-Based Assignments on Students’ Mastery of Islamic Education and Learning Habits: A Multivariate Regression AnalysisObjective: This study aims to analyze the simultaneous effects of digital literacy assignments on the mastery of Islamic Education material on the theme of tolerance and learning habits of eighth-grade students at SMPN 08 Lebong. Method: This study uses a quantitative appro…",
-      "authors": [
-        "Tamama Hafizah",
-        "Kusen Kusen",
-        "Amrullah Amrullah",
-        "Muhammad Taufiqurrahman"
-      ],
-      "tags": [
-        "Education and Islamic Studies",
-        "Education and Character Development",
-        "Islamic Finance and Communication"
-      ],
-      "external_ids": {
-        "doi": "10.29300/attalim.v24i1.8860"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://ejournal.uinfasbengkulu.ac.id/index.php/attalim/article/download/8860/5437"
-    },
-    {
-      "id": "paper-7faa3b806387e80e",
-      "title": "Anthropogenic sinkholes in the urban fabric of Messina (Sicily, Italy)",
-      "url": "https://doi.org/10.3301/rol.2026.44",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "Urban anthropogenic sinkholes are increasingly reported in Messina (Sicily, Italy), where culverted torrents, legacy underground works, and dense utilities intersect a Holocene coastal/alluvial plain. We present an updated, georeferenced inventory of sinkholes within the municipal urban area, built from local press/ web sources and field cross-checks, and we assess spatial relationships with culverted drainage and known urban…",
-      "authors": [
-        "Mauro Bonasera",
-        "Stefania Nisio",
-        "Luigi Guerriero"
-      ],
-      "tags": [
-        "Landslides and related hazards",
-        "Synthetic Aperture Radar (SAR) Applications and Techniques",
-        "Karst Systems and Hydrogeology"
-      ],
-      "external_ids": {
-        "doi": "10.3301/rol.2026.44"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.rendicontisocietageologicaitaliana.it/fulltext/4341/anthropogenic-sinkholes-in-the-urban-fabric-of-messina-sicily-italy"
-    },
-    {
-      "id": "paper-7031e70e0a80d0c1",
-      "title": "Dataset for: Inferring pedestrian decision-making through inverse reinforcement learning",
-      "url": "https://doi.org/10.17632/c2hndp9wys",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-06-29T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Liu Yang",
-        "Xiangmin Yang"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Autonomous Vehicle Technology and Safety",
-        "Reinforcement Learning in Robotics",
-        "Evacuation and Crowd Dynamics"
-      ],
-      "external_ids": {
-        "doi": "10.17632/c2hndp9wys"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
       "id": "paper-09ab1c907a1c3628",
       "title": "Autism s Paradoxical Nature: Understanding Contradictory Characteristics",
       "url": "https://doi.org/10.23863/kalem.2026.358",
@@ -1271,35 +1039,6 @@
       "pdf_url": "https://doi.org/10.23863/kalem.2026.361"
     },
     {
-      "id": "paper-c7d477caee569e73",
-      "title": "Zihinsel Yetersizliği Olan Öğrencilere Geometrik Şekillerin Kazandırılmasında Doğrudan Öğretim Modeliyle Gerçekleştirilen Akran Destekli Kavram Öğretiminin Etkililiği",
-      "url": "https://doi.org/10.23863/kalem.2026.359",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-06-13T00:00:00+00:00",
-      "summary": "Araştırmanın amacı, Akran Destekli Doğrudan Öğretim Modeli’yle (DÖM) gerçekleştirilen kavram öğretiminin zihinsel yetersizliği olan öğrencilerin geometrik şekilleri kazanmalarında etkililiğinin incelenmesidir. Araştırmanın katılımcıları bir ilkokulun hafif düzey zihin özel eğitim 1. sınıfına devam eden ve ön koşul becerileri karşılayan iki zihinsel yetersizliği olan öğrenci ile aynı okulun 3. sınıfa devam eden tipik gelişim g…",
-      "authors": [
-        "Elif Ravza Yiğit",
-        "Demet Tiryaki",
-        "Banu ALTUNAY",
-        "Mehlika Rabia Ateş"
-      ],
-      "tags": [
-        "Behavioral and Psychological Studies",
-        "Mathematics Education and Pedagogy",
-        "Down syndrome and intellectual disability research"
-      ],
-      "external_ids": {
-        "doi": "10.23863/kalem.2026.359"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.23863/kalem.2026.359"
-    },
-    {
       "id": "paper-901f387b06338f84",
       "title": "Assessing the risk of natural dispersal of marine non-indigenous species: a tool to support compliance with the Ballast Water Management Convention",
       "url": "https://doi.org/10.3391/mbi.2027.18.26-006",
@@ -1326,526 +1065,6 @@
         "citation_count": 0
       },
       "pdf_url": "https://doi.org/10.3391/mbi.2027.18.26-006"
-    },
-    {
-      "id": "paper-9ded86d5318e60cf",
-      "title": "Integración de un chatbot educativo basado en inteligencia artificial generativa en la educación superior",
-      "url": "https://doi.org/10.36825/riti.15.36.001",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-06-01T00:00:00+00:00",
-      "summary": "This study examines the integration of an artificial intelligence (AI)-based educational chatbot in undergraduate higher education, aiming to analyze students' perceptions, usability, and its pedagogical value as an academic support tool. A quantitative approach was adopted, employing a non-experimental, cross-sectional design with a descriptive-correlational scope. The sample consisted of 98 students enrolled in the Internat…",
-      "authors": [
-        "Abraham Rocha Gallegos",
-        "Cinhtia Maribel González Segura"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "Artificial Intelligence in Education",
-        "AI in Service Interactions",
-        "Intelligent Tutoring Systems and Adaptive Learning"
-      ],
-      "external_ids": {
-        "doi": "10.36825/riti.15.36.001"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://riti.es/index.php/riti/article/download/484/827"
-    },
-    {
-      "id": "paper-2e50bf3390065098",
-      "title": "A Multimodal Discourse Analysis of Interpersonal Meaning in New-Type Farmers' Agricultural Promotion Short Videos on Douyin",
-      "url": "https://doi.org/10.22158/eltls.v8n3p21",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-05-07T00:00:00+00:00",
-      "summary": "This study selects 15 short videos published over the past year by new-type farmers (xin nong ren) on Douyin as research corpus. It adopts systemic functional grammar’s interpersonal meaning theory, visual grammar’s interactive meaning theory, and intersemiotic complementarity theory as analytical framework, using AntConc and ELAN multimodal video analysis software as research tools. This study employs both quantitative and q…",
-      "authors": [
-        "Yixin Chen"
-      ],
-      "tags": [
-        "multimodal",
-        "rag",
-        "Discourse Analysis in Language Studies",
-        "Language, Discourse, Communication Strategies",
-        "Discourse Analysis and Cultural Communication"
-      ],
-      "external_ids": {
-        "doi": "10.22158/eltls.v8n3p21"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.scholink.org/ojs/index.php/eltls/article/download/57573/13483"
-    },
-    {
-      "id": "paper-66e7e0a32ad9d420",
-      "title": "Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading",
-      "url": "https://doi.org/10.1145/3845814.3850026",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Mixture-of-experts (MoE) models often exceed a single accelerator's memory capacity. Offloading experts to host memory creates a severe PCIe I/O bottleneck because data-dependent routing keeps transfers on the critical path. We present Specter , an inference system that uses quantization to combine speculative decoding with expert offloading. Its lightweight quantized draft model runs efficiently on device while preserving hi…",
-      "authors": [
-        "Wenfeng Wang",
-        "Xiaofeng Hou",
-        "Xinfeng Xia",
-        "Xinkai Wang",
-        "Mingxuan Zhang",
-        "Peng Tang",
-        "Jiacheng Liu",
-        "Chao Li"
-      ],
-      "tags": [
-        "neural network",
-        "natural language processing",
-        "rag",
-        "optimization",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850026"
-      },
-      "metrics": {
-        "citation_count": 14
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-13a795efd5113b14",
-      "title": "TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends",
-      "url": "https://doi.org/10.1145/3845814.3850059",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Modern ML kernels evolve rapidly with new optimizations and hardware features. ML compiler abstractions must accommodate richer memory hierarchies, more forms of thread cooperation, and increasingly heterogeneous backends while retaining the control required for peak performance. We present TIRx, an ML compiler for GPUs and AI accelerators that exposes these ingredients through explicit interfaces. TIRx introduces an explicit…",
-      "authors": [
-        "Bohan Hou",
-        "Hongyi Jin",
-        "Guanjie Wang",
-        "Shushi Hong",
-        "Jinqi Chen",
-        "Yaxing Cai",
-        "Lijie Yang",
-        "Zihao Ye",
-        "Yaoyao Ding",
-        "Ruihang Lai",
-        "Todd Mowry",
-        "Tianqi Chen"
-      ],
-      "tags": [
-        "neural network",
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Embedded Systems Design Techniques",
-        "Advanced Neural Network Applications"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850059"
-      },
-      "metrics": {
-        "citation_count": 6
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-4494ac767f8d4e42",
-      "title": "SparseDVFS: Sparsity-aware DVFS for Energy-Efficient Edge Inference",
-      "url": "https://doi.org/10.1145/3845814.3850057",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "We present SparseDVFS, a sparsity-aware DVFS technique operating at fine-grain for energy-efficient edge inference. Our key insight is that operator sparsity is a primary metric for hardware frequency modulation. Traditional model-level DVFS, on the other hand, is often too coarse-grained to capture intra-inference variations in sparsity and computational intensity, whereas fine-grained operator-level scaling suffers from pro…",
-      "authors": [
-        "Ziyang Zhang",
-        "Luca Mottola",
-        "Zheshun Wu",
-        "Jianxing Liu",
-        "Tian Wang"
-      ],
-      "tags": [
-        "neural network",
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Advanced Neural Network Applications",
-        "Low-power high-performance VLSI design"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850057"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-f79a6744d192efb8",
-      "title": "DigitsOnTurbo: Leveraging SIMD for Accelerating Large-number Arithmetic",
-      "url": "https://doi.org/10.1145/3845814.3850035",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Large-number arithmetic, widely used in scientific computing and cryptography, has seen limited adoption of single instruction, multiple data (SIMD) parallelism on modern CPUs due to the inherent dependencies in traditional algorithms. We present DigitsOnTurbo (DoT), which restructures the computation around independent, data-parallel operations, rather than vectorizing the standard algorithms, thereby leveraging the benefits…",
-      "authors": [
-        "Subhrajit Das",
-        "Abhishek Bichhawat",
-        "Yuvraj Patel"
-      ],
-      "tags": [
-        "rag",
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Cryptography and Residue Arithmetic",
-        "Numerical Methods and Algorithms"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850035"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-518f8fb782725709",
-      "title": "Vortex: Bridging Extreme Compression and Efficient LLM Inference",
-      "url": "https://doi.org/10.1145/3845814.3850063",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Artifact for Vortex: Bridging Extreme Compression and Efficient LLM Inference.",
-      "authors": [
-        "Haoxuan Shan",
-        "Cong Guo",
-        "Bowen Duan",
-        "Chiyue Wei",
-        "Feng Cheng",
-        "Yuzhe Fu",
-        "Yintao He",
-        "Hai Helen Li",
-        "Yiran Chen"
-      ],
-      "tags": [
-        "neural network",
-        "llm",
-        "optimization",
-        "Advanced Neural Network Applications",
-        "Topic Modeling"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850063"
-      },
-      "metrics": {
-        "citation_count": 1
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-0960ac2c025ff13d",
-      "title": "EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures",
-      "url": "https://doi.org/10.1145/3845814.3850072",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Emerging multi-agent LLMs demand privacy-preserving edge deployment, yet current inference systems struggle with these collaborative workflows. Specifically, the memory-bound decode phase causes severe bus contention on unified memory architectures (UMA), paralyzing naive CPU-GPU co-execution. Furthermore, speculative decoding in multi-agent workloads faces extreme variance in drafting difficulty, alternating between complex…",
-      "authors": [
-        "Yuhai Long",
-        "Yuanxin Wei",
-        "Kai Wu",
-        "Jinhui Wei",
-        "Dan Huang",
-        "Jiangsu Du"
-      ],
-      "tags": [
-        "llm",
-        "reasoning",
-        "agent",
-        "rag",
-        "optimization"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850072"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-2a047b7243c4918d",
-      "title": "Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design",
-      "url": "https://doi.org/10.1145/3845814.3850089",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Vision-language-action (VLA) models translate multimodal observations into low-level robot actions. During robot operation, each control period sets an inference deadline, and overruns leave the robot acting on stale observations, reducing task success. Meeting this deadline motivates on-device or nearby edge execution, where a single robot requires batch-1 inference outside the design point of LLM serving systems. Although V…",
-      "authors": [
-        "SeongHun Jung",
-        "Sieun Moon",
-        "Jiyoung Jeong",
-        "Jimin Lee",
-        "Jaehyuk Huh"
-      ],
-      "tags": [
-        "neural network",
-        "llm",
-        "multimodal",
-        "diffusion",
-        "optimization"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850089"
-      },
-      "metrics": {
-        "citation_count": 3
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-6381bae7a7a04ea3",
-      "title": "Programmable Data Layouts via On-The-Fly Data Transformation",
-      "url": "https://doi.org/10.1145/3845814.3850077",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "The performance of modern computing systems is heavily bottlenecked by the widening gap between processing throughput and main memory latency, a problem exacerbated when an application's logical data access patterns misalign with the physical layout of data in memory. To address this, we propose a hardware-software co-design framework comprising the Data Transformation Language (DTL) and the Data Transformation Unit (DTU). DT…",
-      "authors": [
-        "Cole Ridge Strickler",
-        "Renato Mancuso",
-        "Manos Athanassoulis",
-        "Heechul Yun"
-      ],
-      "tags": [
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Embedded Systems Design Techniques",
-        "Advanced Database Systems and Queries"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850077"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-66f1eb637a6f09ab",
-      "title": "TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models",
-      "url": "https://doi.org/10.1145/3845814.3850039",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing them for large models remains costly and time-consuming. Existing accelerator generators typically focus on single-operation support, overlooking the…",
-      "authors": [
-        "Chi Zhang",
-        "Yi Sun",
-        "Weichuang Zhang",
-        "Quan Chen",
-        "Jieru Zhao"
-      ],
-      "tags": [
-        "neural network",
-        "llm",
-        "computer vision",
-        "nlp",
-        "transformer"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850039"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-3a0dcea7a7dbdcb0",
-      "title": "safeL4: Rethinking Safe-Language-Based Single Address Space Microkernels",
-      "url": "https://doi.org/10.1145/3845814.3850085",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Microkernels provide good features such as high security, safety, and flexibility, but their reliance on hardware-based isolation leads to heavy performance overhead, limiting their widespread adoption. Although constructing single-address-space microkernels based on safe language-based isolation is a promising approach to addressing the performance issue, this approach still faces challenges in maintaining the principle of m…",
-      "authors": [
-        "Zheyuan Xu",
-        "Xiaobei Zhang",
-        "Zihan Li",
-        "Zekai Nie",
-        "Guangtao Zhu",
-        "Zhuang Lu",
-        "Qianying Zhang",
-        "Zhao Shijun",
-        "Haibo Chen",
-        "Rui Hou"
-      ],
-      "tags": [
-        "rag",
-        "optimization",
-        "Security and Verification in Computing",
-        "Logic, programming, and type systems",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850085"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-c5f77ea0a99dcb6a",
-      "title": "BitLLM: Efficient Low-Bit, Conversion-Hiding LLM Decoding on Mobile GPUs",
-      "url": "https://doi.org/10.1145/3845814.3850028",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "The rapid scaling of large language models (LLMs) has unlocked remarkable capabilities across various domains. However, deploying LLMs on mobile devices remains challenging because of their high computational and memory requirements. Low-bit quantization (e.g., 4-bit weights, 8-bit activations) can reduce model size while preserving accuracy, but its practical efficacy on mobile GPUs has been limited so far. In this paper, we…",
-      "authors": [
-        "Hangyu Zheng",
-        "Zhihao Shu",
-        "Kunxiong Zhu",
-        "Minghai Qin",
-        "Xiaolong Ma",
-        "Gagan Agrawal",
-        "Wei Niu"
-      ],
-      "tags": [
-        "neural network",
-        "large language model",
-        "llm",
-        "rag",
-        "optimization"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850028"
-      },
-      "metrics": {
-        "citation_count": 1
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-095f949bb6ae64e0",
-      "title": "KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving",
-      "url": "https://doi.org/10.1145/3845814.3850050",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Power has become a central bottleneck for AI inference. This problem is becoming more urgent as agentic AI emerges as a major workload class, yet prior power-management techniques focus almost entirely on single-turn LLM serving. Our analysis shows that agentic serving behaves fundamentally differently: each request carries long-lived context that evolves across tool-interleaved turns, and lowering GPU frequency can push the…",
-      "authors": [
-        "Yichao Yuan",
-        "Mosharaf Chowdhury",
-        "Nishil Talati"
-      ],
-      "tags": [
-        "llm",
-        "agent",
-        "rag",
-        "optimization",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850050"
-      },
-      "metrics": {
-        "citation_count": 8
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-2642aa211f0945ae",
-      "title": "Finding Performance Regressions in GPU Compilers",
-      "url": "https://doi.org/10.1145/3845814.3850066",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Graphics Processing Units (GPUs) accelerate many modern computationally intensive workloads, and achieving high performance on them depends heavily on sophisticated GPU compiler optimizations. However, even small changes in GPU compiler optimization heuristics or code-generation decisions can silently introduce severe performance regressions without causing crashes or wrong outputs. These regressions are notoriously difficult…",
-      "authors": [
-        "Wai Kin Wong",
-        "Dongwei Xiao",
-        "Ping Fan Ke",
-        "Fengwei Zhang",
-        "Shuai Wang"
-      ],
-      "tags": [
-        "optimization",
-        "Software Testing and Debugging Techniques",
-        "Parallel Computing and Optimization Techniques",
-        "Software System Performance and Reliability"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850066"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-902c76d2dc53445b",
-      "title": "Artificial Intelligence in Prosthodontics and Oral Implantology: Engineering Applications, Digital Workflows, and Future Perspectives: A Narrative Review",
-      "url": "https://doi.org/10.21608/jaiep.2026.508808.1078",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-01T00:00:00+00:00",
-      "summary": "Artificial intelligence (AI) has emerged as a transformative technology in healthcare, revolutionizing engineering-driven workflows across diagnosis, treatment planning, manufacturing, and clinical decision-making. In prosthodontics and oral implantology, AI is increasingly integrated with digital imaging, computer-aided design and manufacturing (CAD/CAM), computer vision, machine learning, robotic-assisted surgery, and intel…",
-      "authors": [
-        "Arpit Sikri",
-        "Ankit Sikri",
-        "Annupriya Sikri",
-        "Jyotsana Sikri",
-        "Vaishali Kalra",
-        "Rimple Gupta"
-      ],
-      "tags": [
-        "machine learning",
-        "artificial intelligence",
-        "computer vision",
-        "Artificial Intelligence in Healthcare and Education",
-        "Dental Radiography and Imaging"
-      ],
-      "external_ids": {
-        "doi": "10.21608/jaiep.2026.508808.1078"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
     },
     {
       "id": "paper-9484228a6dafb1fb",
@@ -2865,7 +2084,7 @@
       "metrics": {
         "citation_count": 0
       },
-      "pdf_url": "https://doi.org/10.1016/j.array.2026.101598"
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590005626009215/pdf"
     },
     {
       "id": "paper-cca72fd35a6d756f",
@@ -3048,7 +2267,7 @@
       "metrics": {
         "citation_count": 0
       },
-      "pdf_url": "https://doi.org/10.1016/j.array.2026.101513"
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590005626008362/pdf"
     },
     {
       "id": "paper-c2a7fdd3cc860298",
@@ -3530,8 +2749,7 @@
       "url": "https://www.semanticscholar.org/paper/18edd8e7211ff6fc6af7d1495a54b60de5a88f2c",
       "source": "Semantic Scholar",
       "sources": [
-        "Semantic Scholar",
-        "OpenAlex"
+        "Semantic Scholar"
       ],
       "published": "2027-03-01T00:00:00+00:00",
       "summary": "The Robotic Process Automation (RPA) cloud service system is widely used in the field of automated production, significantly improving enterprise management and production efficiency. However, in practical applications, it faces problems such as uneven resource allocation and poor stability. A cloud task scheduling model based on an improved particle swarm optimization algorithm is proposed in this study. A cloud service syst…",
@@ -3541,10 +2759,7 @@
       "tags": [
         "reinforcement learning",
         "optimization",
-        "Journal of Engineering, Project, and Production Management",
-        "Cloud Computing and Resource Management",
-        "Scheduling and Optimization Algorithms",
-        "Robotic Process Automation Applications"
+        "Journal of Engineering, Project, and Production Management"
       ],
       "external_ids": {
         "doi": "10.32738/jeppm-2026-163"
@@ -3786,151 +3001,6 @@
         "citation_count": 0
       },
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590123026055477/pdf"
-    },
-    {
-      "id": "paper-e3519cb89980b121",
-      "title": "An Approach for Specifying Reinforcement Learning Systems",
-      "url": "https://doi.org/10.5281/zenodo.22168076",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-02-28T00:00:00+00:00",
-      "summary": "This repository contains the research artifacts produced as part of a master's dissertation proposal on the specification of systems incorporating Reinforcement Learning components.",
-      "authors": [
-        "Anonymous"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Reinforcement Learning in Robotics",
-        "Advanced Software Engineering Methodologies",
-        "AI-based Problem Solving and Planning"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.22168076"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-8d40c152b625976c",
-      "title": "Reinforcement learning drives task-relevant synaptic representation within cortical ensembles",
-      "url": "https://doi.org/10.5281/zenodo.22803274",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-02-28T00:00:00+00:00",
-      "summary": "This repository contains the model simulation, analysis, and figure-generation code accompanying the paper \"Reinforcement learning drives task-relevant synaptic representation within cortical ensembles\" (2025) by Martha B. Canto-Bustos, F. Kathryn Friason, Ziqi Wang, Satchal Postlewaite, Constanza Bassi, Changyu Sun, Christoph Miehl, Brent Doiron and Anne-Marie M. Oswald. Each directory contains code that can be run independe…",
-      "authors": [
-        "Satchal Postlewaite"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Neural dynamics and brain function",
-        "Memory and Neural Mechanisms",
-        "Neuroscience and Neuropharmacology Research"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.22803274"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-a62368967937f297",
-      "title": "EcoLink+: Energy-Efficient Link Quality Maintenance Using Cross-Layer Adaptation and Reinforcement Learning for Practical WSNs",
-      "url": "https://doi.org/10.1007/978-981-92-7043-9_3",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-02-12T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Jiamin Liu",
-        "Tianli Wang",
-        "Xintao Huan"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "optimization",
-        "Energy Efficient Wireless Sensor Networks",
-        "IoT Networks and Protocols",
-        "Advanced Wireless Network Optimization"
-      ],
-      "external_ids": {
-        "doi": "10.1007/978-981-92-7043-9_3"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-259ea8450309a065",
-      "title": "Robust Quadrotor Trajectory Tracking via Feedforward-Adaptive Reinforcement Control",
-      "url": "https://doi.org/10.1007/978-981-92-7043-9_35",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-02-12T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Feiyu Liao",
-        "Hong Hong",
-        "Haitao Wang",
-        "Hejun Wu"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Adaptive Control of Nonlinear Systems",
-        "Reinforcement Learning in Robotics",
-        "Aerospace Engineering and Control Systems"
-      ],
-      "external_ids": {
-        "doi": "10.1007/978-981-92-7043-9_35"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-a8a501ff1fee91d0",
-      "title": "Graph Neural Network-Based Dynamic Feature Intrusion Detection Scheme",
-      "url": "https://doi.org/10.1007/978-981-92-7043-9_22",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-02-12T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Xiaoqian Zhu",
-        "Xinjun Pei",
-        "Yu Chen",
-        "Jinsong Gui",
-        "Xiaoheng Deng"
-      ],
-      "tags": [
-        "neural network",
-        "Network Security and Intrusion Detection",
-        "Internet Traffic Analysis and Secure E-voting",
-        "Advanced Graph Neural Networks"
-      ],
-      "external_ids": {
-        "doi": "10.1007/978-981-92-7043-9_22"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
     },
     {
       "id": "paper-0cef7a01c7573a94",
@@ -5325,9 +4395,901 @@
         "citation_count": 0
       },
       "pdf_url": ""
+    },
+    {
+      "id": "paper-f09143e005e97f4b",
+      "title": "An augmented reality-enhanced large language model-based interactive system for human-robot collaboration",
+      "url": "https://www.semanticscholar.org/paper/c4ab25f0b0a68bdbe0e1b3a352c5850fcc0b2f40",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Hao Xu",
+        "Lin-Zhen Zhou",
+        "Xuan-Chen Zhou",
+        "Pai Zheng"
+      ],
+      "tags": [
+        "large language model",
+        "Computer Science",
+        "Robotics Comput. Integr. Manuf."
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.rcim.2026.103396"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.2139/ssrn.6511489"
+    },
+    {
+      "id": "paper-21c53e20f02788c0",
+      "title": "Hybrid machine learning approaches for EEG feature extraction: A semi-systematic review of methods, fusion strategies, and emerging directions",
+      "url": "https://www.semanticscholar.org/paper/c49f3fcab6a0d84fc0a6b8357dbc8d36187127bd",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Wen-Hao Wu"
+      ],
+      "tags": [
+        "machine learning",
+        "Neurocomputing"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.neucom.2026.135858"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-24ef4540beacd45f",
+      "title": "Benchmarking deep learning and machine learning models for vibration-induced fatigue risk classification and edge-deployment evaluation in process pipework",
+      "url": "https://www.semanticscholar.org/paper/c42cbc8e0899fd59e33c9b8ac531b01db4a5593c",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Ahmed Mohamed",
+        "J. Renno"
+      ],
+      "tags": [
+        "machine learning",
+        "deep learning",
+        "Engineering applications of artificial intelligence"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.engappai.2026.116852"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.engappai.2026.116852"
+    },
+    {
+      "id": "paper-368bfb25ca481455",
+      "title": "SOAR: Evaluating the reasoning capabilities of large language models on IT operational data",
+      "url": "https://www.semanticscholar.org/paper/c3cdd70e988e59ffc60880f93b382c53dab0f90a",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "I. Lera",
+        "J. Martinez-Gil",
+        "C. Guerrero"
+      ],
+      "tags": [
+        "large language model",
+        "reasoning",
+        "Computer Science",
+        "Future generations computer systems"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.future.2026.108757"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.future.2026.108757"
+    },
+    {
+      "id": "paper-b02a5c1d2b6b0201",
+      "title": "Quantum-enhanced generative reinforcement learning with invalid action masking for optimizing flexible flow shop scheduling problems",
+      "url": "https://www.semanticscholar.org/paper/c31fa138ae1c7255d185682ec916d8cbde30d4e3",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Le Ngoc Bao Long",
+        "S. You",
+        "H. Kim",
+        "Cuong Ngoc Truong",
+        "Duy Anh Nguyen",
+        "Tân Duy Nguyễn"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Engineering applications of artificial intelligence"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.engappai.2026.116858"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-728fedc8b6fe79a7",
+      "title": "Model Explainable Machine Learning untuk Deteksi Anomali Transaksi Blockchain Bitcoin Menggunakan Analisis SHAP",
+      "url": "https://www.semanticscholar.org/paper/c290a2a63531d081bc343bbe71fba88fb8d38da3",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "The growing volume of Bitcoin transactions requires anomaly detection mechanisms that are both accurate and explainable, as high-performing classifiers often lack decision traceability for auditors and security analysts. This study develops an explainable machine learning approach for Bitcoin transaction anomaly detection by comparing Logistic Regression, Random Forest, and Extreme Gradient Boosting (XGBoost), followed by SHa…",
+      "authors": [
+        "Muhammad Ibnu Fauzan"
+      ],
+      "tags": [
+        "machine learning",
+        "Computer/law journal"
+      ],
+      "external_ids": {
+        "doi": "10.58477/cj.v5i1.514"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://journal.ypmma.org/cj/article/download/514/395"
+    },
+    {
+      "id": "paper-bf7f42874bae0ebd",
+      "title": "Advances in machine learning for petroleum production engineering: A review",
+      "url": "https://www.semanticscholar.org/paper/c253d7d1335c56526239a5c5a5b58fd06fdd9eba",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Aizhan Zeinula",
+        "Q. Khan",
+        "Alikhan Ziyabek",
+        "Assain Kaldybayev",
+        "Bakdaulet Rustem",
+        "M. Riazi",
+        "A. Jahanbani Ghahfarokhi",
+        "S. Kalam"
+      ],
+      "tags": [
+        "machine learning",
+        "Computer Science",
+        "Computer Science Review"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.cosrev.2026.101068"
+      },
+      "metrics": {
+        "citation_count": 1
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-dd9fcfadb187eb8c",
+      "title": "SATOF-Manip: A hierarchical framework for long-horizon manipulation via scene-aware inference and task-oriented multimodal fusion",
+      "url": "https://www.semanticscholar.org/paper/bfc99da47186c0baccdb39c7240ac2b405fd8b48",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Pei-Liang Wu",
+        "Feng-Tao Sun",
+        "Zhao-Lin Li",
+        "Zhi-Peng Tan",
+        "Jun-Hao Zhang",
+        "Wen-Bai Chen",
+        "Yong-Tao Yang"
+      ],
+      "tags": [
+        "multimodal",
+        "Robotics and Autonomous Systems"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.robot.2026.105870"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-803c7b6723b4bc53",
+      "title": "Deep reinforcement learning-guided evolutionary multi-objective large-scale service deployment for industrial edge intelligence",
+      "url": "https://www.semanticscholar.org/paper/bf2ce0c299f05271e3a29bdd2008782bbd91ad67",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yong-Xiang Li",
+        "Jia-Jun Zhou",
+        "Liang Gao"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Expert systems with applications"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.eswa.2026.134970"
+      },
+      "metrics": {
+        "citation_count": 1
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-4d76007dce055539",
+      "title": "Constrained energy management of hydrogen-integrated multi-energy microgrid via a diffusion policy deep reinforcement learning method with training-free inference accelerations",
+      "url": "https://www.semanticscholar.org/paper/b9d5f463395ff71839c7b2d56efd45e1ff262c72",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yi-Wen Zhang",
+        "Zi-Hao Qi",
+        "Hao-Zhe Zhan",
+        "David Wenzhong Gao",
+        "J. Zhang",
+        "Wei-Ping Fu",
+        "Shao-Bo Yang"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "diffusion",
+        "Applied Energy"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.apenergy.2026.129392"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-7d4b9d29afe93813",
+      "title": "Exploiting flexibility in workflow scheduling for coordinated operation of geo-distributed data center microgrids: A multi-agent reinforcement learning approach",
+      "url": "https://www.semanticscholar.org/paper/b8d4fc46426400b7e9bc87e3e51bb82532aa3e44",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Shi-Yang Zhou",
+        "Yuan-Zheng Li",
+        "Yang Li",
+        "Chao Long",
+        "Lin Jiang",
+        "Ming-Lei Xie",
+        "Yi-Jia Cao"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "agent",
+        "Applied Energy"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.apenergy.2026.129178"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-aea5f68083df3e5f",
+      "title": "Deep reinforcement learning-driven adaptive search algorithm for emergency rescue routing",
+      "url": "https://www.semanticscholar.org/paper/b809f2b72e52b4818df0e6c309c0a793e6b16bc4",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Xi-Ning Cui",
+        "Yan-Teng Sun",
+        "Xin-Cheng Tang",
+        "Biao Zhang",
+        "Lei-Lei Meng"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Computer Science",
+        "Expert systems with applications"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.eswa.2026.134402"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.2139/ssrn.7162936"
+    },
+    {
+      "id": "paper-b43e49ec9ff2ec79",
+      "title": "A dual-layer interpretable noise-aware disentangled representation learning for multimodal recommendation",
+      "url": "https://www.semanticscholar.org/paper/b7a72091e98dedd45b311f2d0650db717ebdacd2",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Qing-Xian An",
+        "Feng-Jin Liu",
+        "Ping Wang"
+      ],
+      "tags": [
+        "multimodal",
+        "representation learning",
+        "Information Processing &amp; Management"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ipm.2026.105304"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-7d061bb21a1d5be3",
+      "title": "Large Language Models in Clinical Neurology: A Scoping Review.",
+      "url": "https://www.semanticscholar.org/paper/b77bba0abc8e7228827d502e0328cee8baf17beb",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "PURPOSE OF REVIEW Large language models (LLMs) are increasingly being evaluated for clinical neurology applications, yet their real-world utility, safety, and deployment readiness remain unclear. This review maps the literature on LLMs applied to text-based and text-derived neurology tasks, characterizing current use cases, evaluation strategies, performance metrics, and reported safety concerns. We identify areas with relati…",
+      "authors": [
+        "A. Gorenshtein",
+        "Kamel Shihada",
+        "Mahmud Omar",
+        "Y. Barash",
+        "G. Nadkarni",
+        "E. Klang"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "large language model",
+        "llm",
+        "reasoning",
+        "agent"
+      ],
+      "external_ids": {
+        "doi": "10.1212/cpj.0000000000200687"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.researchsquare.com/article/rs-8902070/latest.pdf"
+    },
+    {
+      "id": "paper-f3504653b505026c",
+      "title": "Can large language models predict public acceptance of emerging transport technologies? Evidence from autonomous vehicles and eVTOLs",
+      "url": "https://www.semanticscholar.org/paper/b533af285f433a50b008f0d5d5688b44ccc646a4",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Jing-Yu Huang",
+        "Lin Huang",
+        "Amjad Pervez",
+        "Ting-Ru Zhang"
+      ],
+      "tags": [
+        "large language model",
+        "Transportation Research Part A: Policy and Practice"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.tra.2026.105377"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-f52b44a33deaf7fe",
+      "title": "Quantum-inspired machine learning: a survey",
+      "url": "https://www.semanticscholar.org/paper/b3f4b5aa6748eb24e6656fde01187c2a325855b2",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Larry Huynh",
+        "Jin B. Hong",
+        "Ajmal Saeed Mian",
+        "Hajime Suzuki",
+        "H. Vallury",
+        "Yan-Qiu Wu",
+        "Seyit Ahmet Camtepe"
+      ],
+      "tags": [
+        "machine learning",
+        "Computer Science",
+        "Computer Science Review"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.cosrev.2026.101072"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1574013726001802/pdf"
+    },
+    {
+      "id": "paper-e2595ab4c968c291",
+      "title": "Climate sensitivity of India's district-scale crop production systems: Evidence from interpretable machine learning",
+      "url": "https://www.semanticscholar.org/paper/b3b603ce4f097d73ec12557120730c7ff26548b6",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Md Riyazuddin Khan",
+        "Zeeshan Zeeshan"
+      ],
+      "tags": [
+        "machine learning",
+        "Agricultural Systems"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.agsy.2026.105069"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-e69d51b097f3102e",
+      "title": "A survey of information retrieval and recommender systems in the era of large language models: Two sides of the same task",
+      "url": "https://www.semanticscholar.org/paper/b17ec5405c715c49e9fe23f74b2c296ca0aa1ca5",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Giovanni Maria Biancofiore",
+        "Dario Di Palma",
+        "Claudio Pomo",
+        "L. Boratto",
+        "Tommaso Di Noia",
+        "Fedelucio Narducci"
+      ],
+      "tags": [
+        "large language model",
+        "Computer Science",
+        "Computer Science Review"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.cosrev.2026.101058"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1574013726001668/pdf"
+    },
+    {
+      "id": "paper-a497d7eba66d629d",
+      "title": "Causal machine learning for transportation: A survey of methods, applications, and future directions",
+      "url": "https://www.semanticscholar.org/paper/ae3d02db6bad34f26127285dd3410b709d6b656d",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yi-Xu He",
+        "Yang Liu",
+        "Zhou Zhang",
+        "Zhuo-Yan Wei",
+        "Ming-Yang Pei",
+        "Xiao-Bo Qu"
+      ],
+      "tags": [
+        "machine learning",
+        "Transportation Research Part C: Emerging Technologies"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.trc.2026.106179"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-c63189730d22721c",
+      "title": "Agentic and generative AI for intelligent autonomous vulnerability assessment and penetration testing: A systematic analysis",
+      "url": "https://www.semanticscholar.org/paper/ad7748a68d6afe13cbdabc87e3f91ebd8a271d53",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Samuel Roy Anthony Truss",
+        "Mohamed Chahine Ghanem",
+        "M. Almaiah",
+        "M. Ortolani",
+        "Mohammed B. Alshawki",
+        "Tayeb Kenaza",
+        "T. Kalganova"
+      ],
+      "tags": [
+        "agent",
+        "Computer Science",
+        "Computer Science Review"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.cosrev.2026.101083"
+      },
+      "metrics": {
+        "citation_count": 2
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1574013726001917/pdf"
+    },
+    {
+      "id": "paper-f39218bfb3f91aa9",
+      "title": "Learning to Replay: A meta-reinforcement learning approach to experience replay in continual learning",
+      "url": "https://www.semanticscholar.org/paper/ac3d9cb306069db93518290ba2ede058186cac84",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Hao-Ran Yu",
+        "Jian-Zhou Feng",
+        "Hua-Xiao Qiu",
+        "Rui-Tong Wang",
+        "Xing-Can Bao",
+        "Tian-Yu Yang"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Computer Science",
+        "Pattern Recognition"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.patcog.2026.114745"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-c2b12eccce85bcf6",
+      "title": "AGHRI: A dataset and benchmark for multimodal robot perception of humans in agricultural and off-road environments",
+      "url": "https://www.semanticscholar.org/paper/abeb30da18fe40ad61529efb4f99e671f0244d35",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Prabuddhi Wariyapperuma",
+        "Zhuo-Ling Huang",
+        "Hai Vu",
+        "Ernesto Roque",
+        "Michel Sanz",
+        "Geesara Kulathunga",
+        "L. Soriano",
+        "Tito Arévalo",
+        "Grzegorz Cielniak",
+        "Marc Hanheide",
+        "Thomas Bohné",
+        "Leonardo Guevara"
+      ],
+      "tags": [
+        "multimodal",
+        "Computers and Electronics in Agriculture"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.compag.2026.112705"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.compag.2026.112705"
+    },
+    {
+      "id": "paper-183ee8b985185e2d",
+      "title": "Towards safe and comfortable autonomous driving: Risk-aligned smooth reinforcement learning with an adaptively truncated world model",
+      "url": "https://www.semanticscholar.org/paper/ab1bc56cba4062a6adcd49c932fd5ab8c7852c18",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yu-Kang Shi",
+        "Jian Wu",
+        "Dong-Jian Song",
+        "Bing Zhu",
+        "Jian Zhao",
+        "Rui He"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Transportation Research Part C: Emerging Technologies"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.trc.2026.106172"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-54d8b16059ec8c0c",
+      "title": "Generative AI as a social partner for young adults: Dual pathways to resilience and AI dependence",
+      "url": "https://www.semanticscholar.org/paper/a886184d08ede35d883611abd478bbea6fb5b087",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yoojin Shin",
+        "Dongah Jeong",
+        "Hyun Chul Kang",
+        "Sang Woo Lee"
+      ],
+      "tags": [
+        "Computer Science",
+        "International Journal of Information Management"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ijinfomgt.2026.103141"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0268401226001131/pdf"
+    },
+    {
+      "id": "paper-332fbd338030ed35",
+      "title": "Leveraging generative-AI to analyse public sentiments on ADAS and fully autonomous vehicles: A comparative analysis between India and selected developed countries",
+      "url": "https://www.semanticscholar.org/paper/a6c36591d1b43009cf8dbe758503be7169d2c9c9",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Nikhil",
+        "T. Rahul"
+      ],
+      "tags": [
+        "rag",
+        "Transport Policy"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.tranpol.2026.104583"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-2ea9452bd12b32d8",
+      "title": "Centralized and decentralized Decision-making in port logistics platform: A reinforcement learning approach",
+      "url": "https://www.semanticscholar.org/paper/a0363518f802414f5323c2318dd49fa609c4c44a",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Ye-Hang Dou",
+        "Ruo-Yu Li",
+        "Yang-Yan Shi",
+        "Tie-Ling Zhang",
+        "C. Blome"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Transportation Research Part E: Logistics and Transportation Review"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.tre.2026.105390"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.tre.2026.105390"
+    },
+    {
+      "id": "paper-8bd1b0af7b1ee1ff",
+      "title": "PEFT: Evaluating parameter-efficient fine-tuning for clinical-note summarization across transformers and large language models",
+      "url": "https://www.semanticscholar.org/paper/9fd99cbdac9a055683a1bb6aeca446f0c9e1f56b",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Aleka Melese Ayalew",
+        "Md Rabiul Hasan",
+        "T. Seppänen",
+        "M. Oussalah"
+      ],
+      "tags": [
+        "large language model",
+        "transformer",
+        "Information Processing &amp; Management"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ipm.2026.105158"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0306457326005480/pdf"
+    },
+    {
+      "id": "paper-45559eeaf5de08c5",
+      "title": "Evolution of cooperation under extortion with reinforcement learning",
+      "url": "https://www.semanticscholar.org/paper/9f64f62003b6b8eef6fd2ae0bd29fadc1c55098b",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Qing-Rong Liang",
+        "Xin Ou",
+        "Ji-Qiang Zhang",
+        "Li Chen"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "Chaos, Solitons &amp; Fractals"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.chaos.2026.119598"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-5085d702ab3ac636",
+      "title": "Numerical benchmarking of CIGS solar cell efficiency: Band alignment, electron affinity, layer geometry, and machine learning analysis",
+      "url": "https://www.semanticscholar.org/paper/9ee198e541653978e22e48d875340f6ebe310b86",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "A. Komilov",
+        "D. Istamov",
+        "R. Shadiev"
+      ],
+      "tags": [
+        "machine learning",
+        "alignment",
+        "Current applied physics"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.cap.2026.11.012"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-781bc82cea48c8fc",
+      "title": "Implementasi Machine Learning untuk Deteksi Kejujuran Wakif pada Sistem Wakaf Digital Berbasis Blockchain",
+      "url": "https://www.semanticscholar.org/paper/9e62f2ef147c6cc4c1a925d2c060d882ce75d659",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-02-01T00:00:00+00:00",
+      "summary": "Digital waqf requires a validation mechanism that not only protects data integrity after storage but also evaluates transaction credibility before the data becomes immutable on a blockchain. This study develops an intelligent pre-validation mechanism through a hybrid architecture integrating a web application, machine learning, a backend API, smart contracts, and blockchain. The dataset combined the Ethereum Fraud Detection D…",
+      "authors": [
+        "Rahman Nadiya"
+      ],
+      "tags": [
+        "machine learning",
+        "rag",
+        "Computer/law journal"
+      ],
+      "external_ids": {
+        "doi": "10.58477/cj.v5i1.507"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://journal.ypmma.org/cj/article/download/507/392"
     }
   ],
   "blogs": [
+    {
+      "id": "blog-58b934a41ffdc688",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "source": "Hugging Face",
+      "published": "2026-12-08T00:00:00+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
     {
       "id": "blog-40bcf391c440e771",
       "title": "Harness Adapters for All, Now!",
@@ -5817,14 +5779,14 @@
       ]
     },
     {
-      "id": "blog-7a6462e387eb267a",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "id": "blog-ec442b764e041cd2",
+      "title": "How Intentful uses dots to make more time for growth",
+      "url": "https://openai.com/business/customer-stories/intentful-dots",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "summary": "",
+      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
       "tags": [
-        "agent"
+        "AI/ML"
       ]
     },
     {
@@ -5839,14 +5801,14 @@
       ]
     },
     {
-      "id": "blog-ec442b764e041cd2",
-      "title": "How Intentful uses dots to make more time for growth",
-      "url": "https://openai.com/business/customer-stories/intentful-dots",
+      "id": "blog-7a6462e387eb267a",
+      "title": "How iFood scales coding agents across 15,000 repositories",
+      "url": "https://openai.com/business/customer-stories/ifood",
       "source": "OpenAI",
       "published": "2026-11-24T00:00:00+00:00",
-      "summary": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+      "summary": "",
       "tags": [
-        "AI/ML"
+        "agent"
       ]
     },
     {
@@ -5985,17 +5947,6 @@
       "id": "blog-0c3c8b23c6caec3f",
       "title": "Introducing Gemini 4 Neon",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "source": "Google DeepMind",
-      "published": "2026-11-18T21:35:43+00:00",
-      "summary": "",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-10efd2d033faf6b0",
-      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
-      "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "source": "Google DeepMind",
       "published": "2026-11-18T21:35:43+00:00",
       "summary": "",
