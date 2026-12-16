@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:20:45.495804+00:00",
+  "generated_at": "2026-12-16T23:01:35.336477+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -4542,38 +4542,6 @@
       }
     },
     {
-      "id": "paper-dace49b7351cf922",
-      "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-      "url": "https://arxiv.org/abs/2612.24780v1",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "published": "2026-12-15T16:13:46+00:00",
-      "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, tex…",
-      "authors": [
-        "Fanfan Liu",
-        "Youyang Yin",
-        "Mingxin Huang",
-        "Jinyue Chen",
-        "Xin Zhao",
-        "Kangheng Lin",
-        "Yichen Zhang",
-        "Zefeng Zhang",
-        "Shuaiyi Nie",
-        "Zhenyu Zhang",
-        "YY"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "cs.CV",
-        "cs.AI"
-      ],
-      "external_ids": {
-        "arxiv": "2612.24780"
-      }
-    },
-    {
       "id": "paper-70543e55b4961072",
       "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
       "url": "https://arxiv.org/abs/2612.24777v1",
@@ -5034,9 +5002,71 @@
       "external_ids": {
         "arxiv": "2612.24717"
       }
+    },
+    {
+      "id": "paper-980a53190944bb7b",
+      "title": "Confidence-Routed Cascades From Encoders to Large Language Models for Fast Detection of Unsafe and Jailbreak Prompts",
+      "url": "https://arxiv.org/abs/2612.24715v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-15T15:45:20+00:00",
+      "summary": "Guardrails for large language model (LLM) chatbots must catch harmful requests and jailbreaks, avoid refusing safe prompts, and add little latency to every request. Lightweight classifiers are fast but brittle under distribution shift, while LLM-based guards are more robust but slow and billed per call. We study a two-stage cascade in which UltraBERT-150M, an encoder fine-tuned on ToxicChat, scores every prompt locally and de…",
+      "authors": [
+        "Abdulazeez Mohammed",
+        "Narin Bilal",
+        "Buse Yaren Kazangirler",
+        "Alimata Olabissi",
+        "Dini Zinatou",
+        "Ammar Mohammed"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "cs.CR",
+        "cs.AI",
+        "cs.CL"
+      ],
+      "external_ids": {
+        "arxiv": "2612.24715"
+      }
     }
   ],
   "blogs": [
+    {
+      "id": "blog-1b0d3f6ab7d7354b",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T20:03:38+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-486cd75f8f63632e",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "Google DeepMind",
+      "published": "2026-12-16T16:00:35+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-19e31c1d63ba9b9d",
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "source": "Hugging Face",
+      "published": "2026-12-16T12:20:44+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
     {
       "id": "blog-bab42aca1526c7eb",
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -5044,6 +5074,28 @@
       "source": "OpenAI",
       "published": "2026-12-16T00:00:00+00:00",
       "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-4c652b4198480763",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-f258e33b5eb5e3ad",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "source": "Hugging Face",
+      "published": "2026-12-16T00:00:00+00:00",
+      "summary": "",
       "tags": [
         "AI/ML"
       ]
@@ -5255,6 +5307,17 @@
       ]
     },
     {
+      "id": "blog-e7d1442e165695bf",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
       "id": "blog-b14c2b6f4293d599",
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
@@ -5274,17 +5337,6 @@
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "tags": [
         "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-e7d1442e165695bf",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "tags": [
-        "agent"
       ]
     },
     {
@@ -5661,67 +5713,23 @@
       "tags": [
         "AI/ML"
       ]
-    },
-    {
-      "id": "blog-dbb2285f26a4166a",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source": "Hugging Face",
-      "published": "2026-12-04T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-cf4c73d79350a6db",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source": "OpenAI",
-      "published": "2026-12-03T14:00:00+00:00",
-      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-ec02305e0a9f653f",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source": "OpenAI",
-      "published": "2026-12-03T12:00:00+00:00",
-      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
-      "tags": [
-        "alignment"
-      ]
-    },
-    {
-      "id": "blog-77160041c2df0cf4",
-      "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
-      "url": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
-      "source": "Berkeley AI Research",
-      "published": "2026-12-03T09:00:00+00:00",
-      "summary": "FrontierCS 2 is a benchmark of 48 open-ended research and development tasks in 13 areas of computer science, among them ML systems, HPC, databases, cryptography and robotics. Each task is built from a published paper: we delete the paper’s key contribution from its repository and ask an agent to write it back. The agent passes only if its version is better…",
-      "tags": [
-        "machine learning",
-        "diffusion",
-        "agent",
-        "rag"
-      ]
-    },
-    {
-      "id": "blog-66a22631f3539625",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source": "OpenAI",
-      "published": "2026-12-03T08:00:00+00:00",
-      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
-      "tags": [
-        "AI/ML"
-      ]
     }
   ],
   "videos": [
+    {
+      "id": "video-cfaa00f41a260d02",
+      "video_id": "j2OwxOGwadU",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "thumbnail": "https://i.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+      "title": "This solution defies* expectations",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "source": "3Blue1Brown",
+      "published": "2026-12-16T22:51:55+00:00",
+      "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share the videos. Home page: https://www.3blue1brown.com Timestamps: 0:00 - Puzzle introduction 2:56 - Productive pr…",
+      "tags": [
+        "rag"
+      ]
+    },
     {
       "id": "video-6a024ac08c3e5b5e",
       "video_id": "WsdgTvE8N4A",
@@ -6263,22 +6271,6 @@
       "summary": "See all monthly puzzles: https://momath.org/mindbenders/",
       "tags": [
         "technical video"
-      ]
-    },
-    {
-      "id": "video-cdf4d8bd67462c09",
-      "video_id": "GlYgs6v2YfU",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "thumbnail": "https://i.ytimg.com/vi/GlYgs6v2YfU/hqdefault.jpg",
-      "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
-      "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
-      "source": "3Blue1Brown",
-      "published": "2026-07-16T11:56:04+00:00",
-      "summary": "Where the loss function for training LLMs comes from. Job opportunities aligned to this audience: https://3b1b.co/talent Early views and other perks for supporters: https://3b1b.co/support Home page: https://www.3blue1brown.com Part 1: https://youtu.be/l6DKRf-fAAM If you want to learn more about Lagrange Multipliers, I made multiple videos and articles for…",
-      "tags": [
-        "llm",
-        "rag",
-        "optimization"
       ]
     },
     {
@@ -6589,6 +6581,20 @@
   ],
   "channel_videos": [
     {
+      "id": "video-cfaa00f41a260d02",
+      "video_id": "j2OwxOGwadU",
+      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
+      "thumbnail": "https://i.ytimg.com/vi/j2OwxOGwadU/hqdefault.jpg",
+      "title": "This solution defies* expectations",
+      "url": "https://www.youtube.com/watch?v=j2OwxOGwadU",
+      "source": "3Blue1Brown",
+      "published": "2026-12-16T22:51:55+00:00",
+      "summary": "Did I say defies? I meant \"makes clever use of\". Virtual career fair: https://3b1b.com/talent Patreon post with solutions to others: https://members.3blue1brown.com/posts/linearity-of-178478888 An equally valuable form of support is to simply share the videos. Home page: https://www.3blue1brown.com Timestamps: 0:00 - Puzzle introduction 2:56 - Productive pr…",
+      "tags": [
+        "rag"
+      ]
+    },
+    {
       "id": "video-6a024ac08c3e5b5e",
       "video_id": "WsdgTvE8N4A",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
@@ -7129,22 +7135,6 @@
       "summary": "See all monthly puzzles: https://momath.org/mindbenders/",
       "tags": [
         "technical video"
-      ]
-    },
-    {
-      "id": "video-cdf4d8bd67462c09",
-      "video_id": "GlYgs6v2YfU",
-      "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
-      "thumbnail": "https://i.ytimg.com/vi/GlYgs6v2YfU/hqdefault.jpg",
-      "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
-      "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU",
-      "source": "3Blue1Brown",
-      "published": "2026-07-16T11:56:04+00:00",
-      "summary": "Where the loss function for training LLMs comes from. Job opportunities aligned to this audience: https://3b1b.co/talent Early views and other perks for supporters: https://3b1b.co/support Home page: https://www.3blue1brown.com Part 1: https://youtu.be/l6DKRf-fAAM If you want to learn more about Lagrange Multipliers, I made multiple videos and articles for…",
-      "tags": [
-        "llm",
-        "rag",
-        "optimization"
       ]
     },
     {
