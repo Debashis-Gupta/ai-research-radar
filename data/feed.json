@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:03:01.998134+00:00",
+  "generated_at": "2026-12-17T20:32:40.240205+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -3870,6 +3870,35 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-fee62e6ebe28526e",
+      "title": "Using machine learning as a tool to optimize combustion kinetics modeling for enhanced space flight safety",
+      "url": "https://www.semanticscholar.org/paper/667396cca203ac3835fe2393d0c7a15e87200659",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "E. Mikhalchenko",
+        "M. Malsagov",
+        "I. M. Karandashev",
+        "L. Stamov",
+        "M. A. Shvetsova"
+      ],
+      "tags": [
+        "machine learning",
+        "Acta Astronautica"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.actaastro.2026.12.040"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-aae59edd43ce2486",
       "title": "Rapid prediction of displacement and stress fields in a CFRP component: finite element database-driven machine learning surrogate models",
       "url": "https://www.semanticscholar.org/paper/663e6f17609f55d45e7aad387c9e6a0c9adc6b89",
@@ -4211,6 +4240,31 @@
         "citation_count": 0
       },
       "pdf_url": ""
+    },
+    {
+      "id": "paper-b8e93da0be0e3056",
+      "title": "Cognitive offloading via large language models: Implications for human problem-solving development",
+      "url": "https://www.semanticscholar.org/paper/4bc55c4561283935c7c29fceddd35e744db0a89d",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Elena Grechkosei"
+      ],
+      "tags": [
+        "large language model",
+        "Computers in Human Behavior"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.chbah.2026.100448"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S294988212600201X/pdf"
     },
     {
       "id": "paper-2bc466960c94fcb8",
@@ -4998,6 +5052,43 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-86151c430f81e9f1",
+      "title": "LLM4Chip-R1: LLM-Guided Construction of Inverse-Design Workflows for PCSEL Optimization",
+      "url": "https://www.semanticscholar.org/paper/1ece1c18e6a517555d337538863317c8761bbc7f",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "Artificial intelligence (AI) has advanced semiconductor device design, but constructing simulation and optimization workflows still requires substantial domain expertise. We introduce LLM4Chip-R1, a large language model (LLM) framework for human-supervised construction of photonic inverse-design workflows. The LLM generates and debugs electromagnetic simulation code, configures reinforcement learning (RL) optimizers, and assi…",
+      "authors": [
+        "Ren-Jie Li",
+        "Ceyao Zhang",
+        "Si-Xuan Mao",
+        "Richard Cornelius Suwandi",
+        "Xi-Yuan Zhou",
+        "Shangding Gu",
+        "Ke Li",
+        "Feng Yin",
+        "S. Theodoridis",
+        "Zhao-Yu Zhang"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "large language model",
+        "llm",
+        "reinforcement learning",
+        "optimization"
+      ],
+      "external_ids": {
+        "doi": "10.1109/jstqe.2026.3754391"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://vbn.aau.dk/da/publications/4094ac6d-9af9-4d57-be7d-976c26f52bc3"
+    },
+    {
       "id": "paper-c14e60ed8ee11310",
       "title": "An interpretable machine learning approach for dengue screening based on blood test patterns",
       "url": "https://www.semanticscholar.org/paper/1e1c0956a5031c4bfc09ac130b03db8b1f23b9b9",
@@ -5197,97 +5288,42 @@
         "citation_count": 0
       },
       "pdf_url": ""
-    },
-    {
-      "id": "paper-26f638d25ed3ccc8",
-      "title": "Multimodal vision-language model-assisted assessment for substance use disorder treatment",
-      "url": "https://www.semanticscholar.org/paper/10d6fc54e1fb3e7f7eeef60450abde7d5d51b6b8",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Hai-Ping Ma",
-        "Ji-Yu Sha",
-        "Zhi-Li Xie",
-        "Xin-Xiang Lu"
-      ],
-      "tags": [
-        "multimodal",
-        "Expert systems with applications"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.eswa.2026.135227"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-6f25ef932e4218d1",
-      "title": "Sequential causality-aware deep reinforcement learning for decision-making in process parameter design of large-scale interconnected systems",
-      "url": "https://www.semanticscholar.org/paper/0dbc93a0884820995b79f9757555910fdbf00452",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Xian-Hui Yin",
-        "Ting Sun",
-        "Yi-Zhen Chen",
-        "Qin-Gan Cui"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Information Processing &amp; Management"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.ipm.2026.105398"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-680d32d50ebeef21",
-      "title": "Maintaining reasoning invariance for robust multimodal violence detection with missing modality",
-      "url": "https://www.semanticscholar.org/paper/0d3abbf71985efad8dd9f6dd639146372c34054b",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Jia-Nan Zhu",
-        "Yan-Ming Guo",
-        "Zheng Li",
-        "Lai Kang",
-        "Zhao-Yun Ding",
-        "Ming-Rui Lao"
-      ],
-      "tags": [
-        "multimodal",
-        "reasoning",
-        "Computer Science",
-        "Information Fusion"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.inffus.2026.104784"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.2139/ssrn.6382372"
     }
   ],
   "blogs": [
+    {
+      "id": "blog-826ff95d406e8277",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source": "Hugging Face",
+      "published": "2026-12-17T19:24:18+00:00",
+      "summary": "",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
+      "id": "blog-f4110be563fa6a85",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "source": "Hugging Face",
+      "published": "2026-12-17T17:52:43+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-7379159793efdd5e",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source": "OpenAI",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
     {
       "id": "blog-3bf7f4bcfffbb288",
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -5295,6 +5331,28 @@
       "source": "OpenAI",
       "published": "2026-12-17T00:00:00+00:00",
       "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-2521eacaea280db2",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-824bc9422260b81c",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "source": "Hugging Face",
+      "published": "2026-12-17T00:00:00+00:00",
+      "summary": "",
       "tags": [
         "AI/ML"
       ]
@@ -5572,23 +5630,23 @@
       ]
     },
     {
-      "id": "blog-9c6dcac455d4dd97",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-b14c2b6f4293d599",
       "title": "How teams across MIXI build software with Codex",
       "url": "https://openai.com/business/customer-stories/mixi-codex",
       "source": "OpenAI",
       "published": "2026-12-14T00:00:00+00:00",
       "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-9c6dcac455d4dd97",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "tags": [
         "AI/ML"
       ]
@@ -5680,17 +5738,6 @@
       "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
       "source": "Google DeepMind",
       "published": "2026-12-10T17:06:40+00:00",
-      "summary": "",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-cf110853a2fa5f53",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "published": "2026-12-10T15:05:52+00:00",
       "summary": "",
       "tags": [
         "AI/ML"
@@ -5914,58 +5961,6 @@
       "summary": "",
       "tags": [
         "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-819f28e69b8a52d5",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-861090cc0b1e8a45",
-      "title": "Fantastic ML Discoveries and Where to Find Them",
-      "url": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
-      "source": "Berkeley AI Research",
-      "published": "2026-12-05T09:00:00+00:00",
-      "summary": "Large language models now make superhuman progress in fields where progress can be verified reliably, settling open problems in mathematics and theoretical computer science. In empirical machine learning, they have made no comparable breakthrough. The gap does not come from a lack of interest, since frontier labs track whether their models can automate AI r…",
-      "tags": [
-        "machine learning",
-        "large language model",
-        "llm",
-        "diffusion",
-        "reasoning"
-      ]
-    },
-    {
-      "id": "blog-9d20888656615720",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source": "OpenAI",
-      "published": "2026-12-04T16:00:00+00:00",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-5889c97266021e43",
-      "title": "BAIR at NeurIPS 2026",
-      "url": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
-      "source": "Berkeley AI Research",
-      "published": "2026-12-04T09:00:00+00:00",
-      "summary": "--> The Conference on Neural Information Processing Systems (NeurIPS) takes place December 6–12, 2026, in Sydney, Australia, with satellite sites in Atlanta and Paris running December 9–13. BAIR faculty, postdocs and students will be presenting research at various sessions, including five oral presentations and 12 spotlight papers. See below for the full sc…",
-      "tags": [
-        "neural network",
-        "large language model",
-        "llm",
-        "multimodal",
-        "reinforcement learning"
       ]
     }
   ],
