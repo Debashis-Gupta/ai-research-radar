@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T20:32:40.240205+00:00",
+  "generated_at": "2026-12-18T05:13:18.171948+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -2960,7 +2960,7 @@
       "authors": [
         "Hong-Chun Zhu",
         "Zhe Sun",
-        "Zhen-Hai Li",
+        "Z. Li",
         "A. Afanasiev",
         "Xiao-Bin Xu",
         "Guo-Can Zhu",
@@ -5292,6 +5292,17 @@
   ],
   "blogs": [
     {
+      "id": "blog-e86c773126ef292a",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "published": "2026-12-18T05:00:13+00:00",
+      "summary": "",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
       "id": "blog-826ff95d406e8277",
       "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
       "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -5432,17 +5443,6 @@
       "summary": "",
       "tags": [
         "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-0eed3d618a97cbf6",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "source": "Hugging Face",
-      "published": "2026-12-15T18:00:53+00:00",
-      "summary": "",
-      "tags": [
-        "llm"
       ]
     },
     {
