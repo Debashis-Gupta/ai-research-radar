@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T20:29:51.529960+00:00",
+  "generated_at": "2026-12-19T05:03:00.466820+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -2581,7 +2581,7 @@
         "Pei-Yuan Lai",
         "Chang-Dong Wang",
         "Ze-Hong Yang",
-        "Hong-Chuan Deng"
+        "Hong Deng"
       ],
       "tags": [
         "multimodal",
@@ -3838,6 +3838,46 @@
         "citation_count": 0
       },
       "pdf_url": ""
+    },
+    {
+      "id": "paper-c4b9a29cf5b98466",
+      "title": "Degradation-conditioned observation modeling for multi-object tracking under photometric saturation",
+      "url": "https://www.semanticscholar.org/paper/68af35caf1ab3fbfebbf1c9be8faa345748a75b5",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "Photometric saturation caused by headlamps and other intense light sources can corrupt or suppress detections while a target remains present. Most tracking-by-detection methods handle measurement uncertainty and missed observations separately, which can lead to identity switches or track loss when saturation changes rapidly across frames. We propose a degradation-conditioned probabilistic tracking framework that represents co…",
+      "authors": [
+        "Dinh-Cuong Hoang",
+        "Tan Xuan Phan",
+        "Tuyen Ngoc Le",
+        "Q. Dang",
+        "Hai-Dang Nguyen",
+        "Minh-Dung Tran",
+        "Duc Pham",
+        "Dinh-An Nguyen",
+        "Hoang-Nam Duong",
+        "Yen-Nhi Nguyen",
+        "Viet-Hung Nguyen",
+        "Manh-Hung Nguyen",
+        "Dat Minh Tuan Bui",
+        "Binh-Thanh Nguyen",
+        "Van-Khanh Giap",
+        "Minh-Hieu Ho"
+      ],
+      "tags": [
+        "probabilistic",
+        "Results in Engineering"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.rineng.2026.114719"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.rineng.2026.114719"
     },
     {
       "id": "paper-a3934c318e43f1ce",
@@ -5266,37 +5306,6 @@
         "citation_count": 0
       },
       "pdf_url": "https://vbn.aau.dk/da/publications/4094ac6d-9af9-4d57-be7d-976c26f52bc3"
-    },
-    {
-      "id": "paper-c14e60ed8ee11310",
-      "title": "An interpretable machine learning approach for dengue screening based on blood test patterns",
-      "url": "https://www.semanticscholar.org/paper/1e1c0956a5031c4bfc09ac130b03db8b1f23b9b9",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Md Musfiqur Rahman",
-        "Sharmin Sultana Liza",
-        "M. Salman",
-        "M. T. R. Ridhwan",
-        "Mst. Rifat Ara Rimi",
-        "Taslima Akter",
-        "Ohidujjaman"
-      ],
-      "tags": [
-        "machine learning",
-        "Biomedical Signal Processing and Control"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.bspc.2026.111827"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.2139/ssrn.6145909"
     }
   ],
   "blogs": [
@@ -5345,12 +5354,45 @@
       ]
     },
     {
+      "id": "blog-82e2ef08ecd121b5",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [
+        "rag"
+      ]
+    },
+    {
+      "id": "blog-d0c14dbf5a76a849",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
       "id": "blog-73dd2a7b8870ab58",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-d89c0cd582d77935",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "tags": [
         "AI/ML"
       ]
@@ -5706,17 +5748,6 @@
       ]
     },
     {
-      "id": "blog-9c6dcac455d4dd97",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-e7d1442e165695bf",
       "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
       "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
@@ -5725,6 +5756,17 @@
       "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
       "tags": [
         "agent"
+      ]
+    },
+    {
+      "id": "blog-9c6dcac455d4dd97",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "tags": [
+        "AI/ML"
       ]
     },
     {
@@ -5938,39 +5980,6 @@
       "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
       "tags": [
         "agent"
-      ]
-    },
-    {
-      "id": "blog-e76431827bf285ba",
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "source": "OpenAI",
-      "published": "2026-12-09T09:00:00+00:00",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-26005cd2c688a9cc",
-      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-      "url": "https://huggingface.co/blog/recall-eval",
-      "source": "Hugging Face",
-      "published": "2026-12-09T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "agent"
-      ]
-    },
-    {
-      "id": "blog-32a73805d6620782",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI",
-      "published": "2026-12-08T18:00:00+00:00",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "tags": [
-        "AI/ML"
       ]
     }
   ],
