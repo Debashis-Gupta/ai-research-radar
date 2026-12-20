@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:28:44.631414+00:00",
+  "generated_at": "2026-12-20T19:59:58.009534+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -1814,6 +1814,37 @@
       "pdf_url": "https://doi.org/10.1016/j.pmip.2026.100213"
     },
     {
+      "id": "paper-eb442b86b8220cdd",
+      "title": "Clinical applications, methodological characteristics, and translational challenges of machine learning-based artificial intelligence models in gastric cancer: a systematic review",
+      "url": "https://www.semanticscholar.org/paper/fcad22a0ecd9052b943274844995773fa2861fd0",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Kun Wu",
+        "Bo-Liang Liu",
+        "Ling Huang",
+        "Yiyang Zao",
+        "Ya Gao",
+        "Jin-Hui Tian"
+      ],
+      "tags": [
+        "machine learning",
+        "artificial intelligence",
+        "International Journal of Medical Informatics"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ijmedinf.2026.106867"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-496170a891126fbc",
       "title": "Experimental investigation of emissions and machine learning–based prediction of exhaust temperature and heat rate in a hydrogen-enriched heavy-duty internal combustion engine",
       "url": "https://www.semanticscholar.org/paper/f99d2a2f0bf64e2f7bf11d0028a498df3d21aff9",
@@ -2288,6 +2319,34 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-bc080622b7e12a89",
+      "title": "Data-Driven Optimization of Roundabout Safety under Heterogeneous Traffic: A Hybrid Machine Learning–Metaheuristic Approach",
+      "url": "https://www.semanticscholar.org/paper/e327ff5759a5924a4f8b81c8079069a6db33e459",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "Conventional roundabout design guidelines often fail to address safety challenges in low- and middle-income countries where complex interactions among diverse vehicle types and nonlane-based movements dominate, necessitating the need for data-driven geometric optimization approaches to improve roundabout safety. This study introduces a novel, end-to-end framework that combines conditional tabular generative adversarial networ…",
+      "authors": [
+        "Abhijnan Maji",
+        "Indrajit Ghosh"
+      ],
+      "tags": [
+        "machine learning",
+        "rag",
+        "optimization",
+        "Journal of Transportation Engineering Part A Systems"
+      ],
+      "external_ids": {
+        "doi": "10.1061/jtepbs.teeng-9706"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-c133256119596689",
       "title": "Deep reinforcement learning with cooperative operation–resource agents for flexible job shop scheduling under AGV transportation constraints",
       "url": "https://www.semanticscholar.org/paper/e250ef2f16c45352d394be0c736f6eab98f69ad5",
@@ -2602,6 +2661,35 @@
         "citation_count": 0
       },
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666956026001273/pdf"
+    },
+    {
+      "id": "paper-e0e7a217bd9a1f4f",
+      "title": "Machine learning framework utilizing multimodal remote sensing data and terrain model for regional detection of fairy circles, São Francisco Basin, Brazil",
+      "url": "https://www.semanticscholar.org/paper/d0eac93d8b1d8d53a50b296bb2d6fed4ec93b23d",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "N. Goswami",
+        "Dibyajyoti Mudoi",
+        "H. J. Mahanta",
+        "V. M. Tiwari"
+      ],
+      "tags": [
+        "machine learning",
+        "multimodal",
+        "Journal of Arid Environments"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.jaridenv.2026.105809"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
     },
     {
       "id": "paper-e863a13e69987b0f",
@@ -3005,6 +3093,62 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-fe8ec99f7e08c9f0",
+      "title": "The supervision paradox: AI capability growth and the case for usage contraction in high-loss domains",
+      "url": "https://www.semanticscholar.org/paper/b25593127a7ac6325c3342cc301ef66cfff22642",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "Current AI governance rests on an implicit assumption: that human-in-the-loop oversight can scale safely alongside generative AI systems. We argue that this assumption is structurally untenable. Three constraints hold simultaneously: legal liability remains with humans, human cognitive throughput has a biological ceiling, and economic pressures drive AI output velocity beyond that ceiling. When output velocity exceeds human p…",
+      "authors": [
+        "Hiroki Naito"
+      ],
+      "tags": [
+        "probabilistic",
+        "reasoning",
+        "Journal of Responsible Technology"
+      ],
+      "external_ids": {
+        "doi": "10.20944/preprints202603.1507.v1"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2666659626000545/pdf"
+    },
+    {
+      "id": "paper-2001017d8cf85901",
+      "title": "Pavement-Maintenance-GPT: A Recognition-to-Recommendation Multimodal Framework for Standard-Referenced Pavement Condition Decision Support",
+      "url": "https://www.semanticscholar.org/paper/b1edb30c472d2236c360472c4c38259bdb1f771c",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "Pavement condition assessment is crucial for managing aging transportation assets, yet routine evaluation still largely relies on manual visual inspection. Generative artificial intelligence (AI) is transforming infrastructure management; nevertheless, current automated image-based pavement assessment methods remain limited to distress detection and do not provide a recognition-to-recommendation full-chain workflow. This stud…",
+      "authors": [
+        "Min-Hao Wu",
+        "Darlene Goehl",
+        "Kun-Hee Choi"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "large language model",
+        "llm",
+        "multimodal",
+        "Journal of construction engineering and management"
+      ],
+      "external_ids": {
+        "doi": "10.1061/jcemd4.coeng-19172"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-f24c3f060e6385ea",
       "title": "Transforming construction EPDs into machine-readable LCA data: a modular multimodal AI framework",
       "url": "https://www.semanticscholar.org/paper/b123ffc210573966407b96fb3b62d2c5a980aa8e",
@@ -3152,6 +3296,33 @@
       "pdf_url": "https://doi.org/10.2139/ssrn.7197743"
     },
     {
+      "id": "paper-427d914728e87b58",
+      "title": "Predicting and interpreting traffic noise generated by longitudinal rumble strips using field measurements, statistical and machine learning framework",
+      "url": "https://www.semanticscholar.org/paper/aa74410e417e1df9d4d5acbc74409070dcda4cdf",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "M. Alsaleh",
+        "Hany M. Hassan",
+        "Elisabeta Mitran"
+      ],
+      "tags": [
+        "machine learning",
+        "Applied Acoustics"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.apacoust.2026.111747"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-e3d7f6fabb1ba4ac",
       "title": "Augmenting Suricata alerts with large language models for SOC decision support: an empirical evaluation of performance, reliability, and robustness",
       "url": "https://www.semanticscholar.org/paper/a69e7092c8b3dcabfbbe005a1be75e9ab7f8f0ce",
@@ -3295,6 +3466,34 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-5030962f2835db48",
+      "title": "Corporate bankruptcy prediction under severe class imbalance: comparing machine learning models and explaining financial risk signals",
+      "url": "https://www.semanticscholar.org/paper/9e186128badf601e9dc0f0d03562b3633c71a52b",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Sahilali Saiyed",
+        "V. Kumar",
+        "Aiyaan Hasan",
+        "Mahedi Hasan"
+      ],
+      "tags": [
+        "machine learning",
+        "Finance Research Open"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.finr.2026.100212"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.finr.2026.100212"
+    },
+    {
       "id": "paper-7fec289f9a23617b",
       "title": "Group-aware machine learning benchmark for mechanical properties of ultra-high-performance concrete with conformal uncertainty quantification",
       "url": "https://www.semanticscholar.org/paper/9ac3061a833d514d0d0e8c0db206425d04e3822a",
@@ -3375,6 +3574,31 @@
         "citation_count": 0
       },
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0378429026005162/pdf"
+    },
+    {
+      "id": "paper-559055c53247286f",
+      "title": "Financial performance in a rapidly expanding retail chain: Panel and machine-learning evidence from a single confectionery-café company in Uzbekistan",
+      "url": "https://www.semanticscholar.org/paper/99aac0b93c5e08ad798edf429cf256c57bd233a4",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Eldor Khurramov",
+        "O. Yuldashev"
+      ],
+      "tags": [
+        "Social Sciences &amp; Humanities Open"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.ssaho.2026.104245"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.ssaho.2026.104245"
     },
     {
       "id": "paper-79c1b2edb2560f01",
@@ -4112,6 +4336,35 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1568494626024129/pdf"
     },
     {
+      "id": "paper-ade540a7a2d3e1e9",
+      "title": "A reinforcement learning-based agent for ship hull generative design",
+      "url": "https://www.semanticscholar.org/paper/755821b1adb8c1b7c7353440ed9197b0892bd9cf",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Long Zheng",
+        "Hao Wang",
+        "Yong-Yan Sun",
+        "Shun-Huai Chen"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "agent",
+        "Ocean Engineering"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.oceaneng.2026.130214"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-767c891c830c036f",
       "title": "Robust spatiotemporal representation learning for pixel-based reinforcement learning",
       "url": "https://www.semanticscholar.org/paper/746ae97161e3740f3a079650aa5003de87c63064",
@@ -4739,6 +4992,32 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2949791426000643/pdf"
     },
     {
+      "id": "paper-1b05416d7b0de1ed",
+      "title": "Simulation tools for resource scheduling in fog and edge computing: A survey on machine learning integration",
+      "url": "https://www.semanticscholar.org/paper/588a05cc6822bfed8de8fec09bfb8abc6dadf6ee",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Harry John",
+        "M. Shenoy K"
+      ],
+      "tags": [
+        "machine learning",
+        "Array"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.array.2026.101625"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.array.2026.101625"
+    },
+    {
       "id": "paper-0f055b7cd04823e5",
       "title": "From oracle to Socratic tutor: Leveraging generative AI to structure reflective practice in entrepreneurship education",
       "url": "https://www.semanticscholar.org/paper/559759a332bb470221d3efcece46d33f74d4e8a7",
@@ -4844,6 +5123,39 @@
       ],
       "external_ids": {
         "doi": "10.1061/jitse4.iseng-3166"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-e22cf094c938ce08",
+      "title": "Damage-grade classification of pitting corrosion in petrochemical equipment using machine learning",
+      "url": "https://www.semanticscholar.org/paper/4ee3fd87c61cac9e9d1803cb3dcd25fcc082a870",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Yuan-Shuang Liu",
+        "Zhao-Hui Zhang",
+        "Yin-Xiang Zhang",
+        "Zhi-Yuan Shen",
+        "Ding-Rong Qu",
+        "Min-Dong Chen",
+        "Jing-Hui Men",
+        "Yan-Ling Zhang",
+        "Lei Han"
+      ],
+      "tags": [
+        "machine learning",
+        "Measurement"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.measurement.2026.124226"
       },
       "metrics": {
         "citation_count": 0
@@ -4995,321 +5307,6 @@
         "citation_count": 0
       },
       "pdf_url": "https://doi.org/10.2139/ssrn.6659797"
-    },
-    {
-      "id": "paper-1c8d1d7e452d434b",
-      "title": "Coordinated decision-making for product-carbon market coupling under information asymmetry: An integrated approach of signaling games and machine learning",
-      "url": "https://www.semanticscholar.org/paper/469b40cf6713fe41daccc27a50f69116d08069ed",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Xue-Ping Liu",
-        "Zhen Peng",
-        "Zi-Tao Hong",
-        "De-Ling Yuan"
-      ],
-      "tags": [
-        "machine learning",
-        "Expert systems with applications"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.eswa.2026.135351"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-85cb52584c035c50",
-      "title": "Decoding multireaction electrocatalysis in two-dimensional pyrazine-linked TM–N4 frameworks through first-principles calculations and interpretable machine learning",
-      "url": "https://www.semanticscholar.org/paper/45c1c1fbc1034f20a95a47c719fc6b322d1f6b9e",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Guo-Dong Zhao",
-        "Yi-Kang Yang",
-        "Chanon Pornrungroj",
-        "Tian-Wei He",
-        "Wei Ren",
-        "Cheng Tang"
-      ],
-      "tags": [
-        "machine learning",
-        "Applications of Surface Science"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.apsusc.2026.169188"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-04a0815393a2eff1",
-      "title": "A multi-resolution computational framework for non-probabilistic reliability-based topology optimization with gradient-assisted interval bound estimation",
-      "url": "https://www.semanticscholar.org/paper/41e15ad2753278093fae73b4ac7c315b0c3b02fa",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Zhen-Xian Luo",
-        "Qing-Fang Yang",
-        "Lei Wang"
-      ],
-      "tags": [
-        "probabilistic",
-        "optimization",
-        "Computer Methods in Applied Mechanics and Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.cma.2026.119669"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-3afedc7d379ea945",
-      "title": "FedLDC-Lite: Lightweight counterfactual learning for federated multimodal object detection at the edge",
-      "url": "https://www.semanticscholar.org/paper/3fc1bafbdeb834a4a0c8dee978f4288e9a914d50",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Xiu-Heng Liao",
-        "Wei-Yu Wang",
-        "Ziang Wu",
-        "Tao Liu",
-        "Di Wu",
-        "Zhi-Wei Si",
-        "Chun-Hua Su"
-      ],
-      "tags": [
-        "multimodal",
-        "Computer Science",
-        "Pattern Recognition"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.patcog.2026.115203"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-f1752f7f49669b34",
-      "title": "Value-aware Online Trajectory Generation for offline to online reinforcement learning",
-      "url": "https://www.semanticscholar.org/paper/3f8ba5233ac666fa52b62acc1edeadaeb9331d5b",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Dun-Wang Li",
-        "Lei He",
-        "Wen-Han Dong",
-        "Ming Cai",
-        "Xin Zhang",
-        "Yang Li"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Computer Science",
-        "Pattern Recognition"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.patcog.2026.114924"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-02dd7379a73bbd79",
-      "title": "Timeliness-aware multi-AGV cooperative transportation in automated container terminals: A reinforcement learning approach with attention-based twin critics",
-      "url": "https://www.semanticscholar.org/paper/3f7f708eabd4615ce02d6a4484f890c40c85b55f",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Wen-Ge Ji",
-        "Fang Yu",
-        "Yong-Sheng Yang"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Ocean Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.oceaneng.2026.129926"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-e267b81ef97cfe82",
-      "title": "Investigation of mixed-mode I/II fracture load prediction in ductile notched materials using machine learning techniques",
-      "url": "https://www.semanticscholar.org/paper/3e628e9469c05db62bf319bddd96272e192e1db1",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Ali Khalaji Pirbalouti",
-        "B. Bahrami",
-        "L. Marșavina",
-        "M. Ayatollahi"
-      ],
-      "tags": [
-        "machine learning",
-        "Theoretical and applied fracture mechanics (Print)"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.tafmec.2026.106174"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-a1087276288d059c",
-      "title": "Human-in-the-loop large language model mining of battery thermal runaway literature: Structured database, safety patterns, and trigger-temperature prediction",
-      "url": "https://www.semanticscholar.org/paper/3dfdccfb0183449b7881d475a74553669bdc509d",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Zheng-Qi Chen",
-        "Ming-Jie Wen",
-        "Jia-He Han",
-        "Dong-Ping Chen",
-        "Qing-Zhao Chu"
-      ],
-      "tags": [
-        "large language model",
-        "Journal of Energy Storage"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.est.2026.126286"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-b6f04db74ee260c1",
-      "title": "Generative AI and decision risk in AI-based authentication systems: A framework for security and reliability",
-      "url": "https://www.semanticscholar.org/paper/3cce8657721cc006ebec32942e3c19fa84634810",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "Artificial intelligence (AI)-based voice authentication increasingly supports automated access decisions, yet conventional speaker-verification accuracy may not indicate resilience to synthetic speech. This study proposes the Generative AI-Induced Decision Risk Framework (GAIDR), linking generative AI capability, input authenticity, decision uncertainty, decision risk, and trust in authentication systems. To provide technical…",
-      "authors": [
-        "Nelly Elsayed"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "Journal of Information Security and Applications"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.jisa.2026.104755"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2214212626003844/pdf"
-    },
-    {
-      "id": "paper-edcd2e0330d1f526",
-      "title": "A hybrid framework fusing large language models and kinematic trajectory model for physically plausible lane change trajectory prediction",
-      "url": "https://www.semanticscholar.org/paper/3c36962ba7b9edb84bc007386005479f6d706f0e",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Zhuo Cao",
-        "Zu-Duo Zheng",
-        "Yun-Xiao Shi",
-        "Mehmet Yildirimoglu",
-        "Min Xu",
-        "S. Haque"
-      ],
-      "tags": [
-        "large language model",
-        "Transportation Research Part C: Emerging Technologies"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.trc.2026.106215"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.1016/j.trc.2026.106215"
-    },
-    {
-      "id": "paper-c8d0aaa5b9634870",
-      "title": "DepFailBench: Task-dependent effects of resilience requirements on LLM-generated backend services",
-      "url": "https://www.semanticscholar.org/paper/3631db532a09f07ee920e9bd43f43257991d6c85",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "Backend services generated by large language models may satisfy clean requests while mishandling downstream failures. We compare baseline and augmented operational contracts in four fixed Python backend tasks: a product proxy, paginated catalog, order payment, and object upload. Two recorded model configurations produced 20 one-shot implementations per task and condition, yielding 320 saved programs. A hardened deterministic…",
-      "authors": [
-        "Priyank Agrawal"
-      ],
-      "tags": [
-        "large language model",
-        "llm",
-        "rag",
-        "Array"
-      ],
-      "external_ids": {
-        "doi": "10.2139/ssrn.7471090"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.1016/j.array.2026.101556"
     }
   ],
   "blogs": [
