@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:29:21.601436+00:00",
+  "generated_at": "2026-12-21T17:52:46.271233+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -520,6 +520,64 @@
       "pdf_url": "https://lrr.modares.ac.ir/article_28063_76ef690583787dbd1405245dc8d9d72a.pdf"
     },
     {
+      "id": "paper-527e165e349d817c",
+      "title": "The human touch: The influence of post-editing on the psychometric quality of AI-generated questions",
+      "url": "https://doi.org/10.30191/ets.202710_30(4).rp08",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "published": "2027-10-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Hui-Hsien Feng",
+        "Bo-Ren Mau",
+        "Tsai-Yuan Huang",
+        "Yi-Ping Wu"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "Artificial Intelligence in Education",
+        "Psychometric Methodologies and Testing",
+        "Educational Technology and Assessment"
+      ],
+      "external_ids": {
+        "doi": "10.30191/ets.202710_30(4).rp08"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": null
+    },
+    {
+      "id": "paper-3e5b01a375ff75c6",
+      "title": "Development of the artificial intelligence-augmented motivation indicator (AIMI) system through large-scale implementation in K-12 classes",
+      "url": "https://doi.org/10.30191/ets.202710_30(4).rp04",
+      "source": "OpenAlex",
+      "sources": [
+        "OpenAlex"
+      ],
+      "published": "2027-10-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Nam Ju Kim",
+        "Min Kyu Kim"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "Artificial Intelligence in Education",
+        "Online Learning and Analytics",
+        "Intelligent Tutoring Systems and Adaptive Learning"
+      ],
+      "external_ids": {
+        "doi": "10.30191/ets.202710_30(4).rp04"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": null
+    },
+    {
       "id": "paper-2b5cca56875acecc",
       "title": "Real-Time Water Quality Forecasting Using a Simulation-Driven IoT and Machine Learning Framework for Resource-Constrained Smart Cities",
       "url": "https://doi.org/10.52293/wes.1206.1125",
@@ -558,9 +616,9 @@
       "summary": "The Rosebud Sioux Tribe of southern South Dakota provides a case of study of the challenges Native American tribes in the Great Plains region face in developing sustainable water supplies that are resilient to both droughts and long-term climate change. The Rosebud Indian Reservation has a semiarid climate with water supplies that are particularly vulnerable to natural climate variation and a drying climate. The adaptive capa…",
       "authors": [
         "Robert G. Maliva",
-        "Huq, Syed Y.",
-        "Flood, Owen",
-        "Flood, Michael"
+        "Syed Y. Huq",
+        "Owen Flood",
+        "Michael Flood"
       ],
       "tags": [
         "optimization",
@@ -748,34 +806,6 @@
       ],
       "external_ids": {
         "doi": "10.17632/8yfdvcfwsf"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-592306798a964af0",
-      "title": "Data and analysis materials for EP-TransPE: A retrieval-augmented LLM agent for technical translation in energy and power engineering",
-      "url": "https://doi.org/10.17632/b7tg2rtxwj",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-08-12T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "育智 张"
-      ],
-      "tags": [
-        "llm",
-        "natural language processing",
-        "agent",
-        "Natural Language Processing Techniques",
-        "Topic Modeling"
-      ],
-      "external_ids": {
-        "doi": "10.17632/b7tg2rtxwj"
       },
       "metrics": {
         "citation_count": 0
@@ -1633,7 +1663,7 @@
     {
       "id": "paper-66f1eb637a6f09ab",
       "title": "TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models",
-      "url": "https://doi.org/10.1145/3845814.3850039",
+      "url": "https://dl.acm.org/doi/10.1145/3845814.3850039",
       "source": "OpenAlex",
       "sources": [
         "OpenAlex"
@@ -4955,33 +4985,53 @@
       "external_ids": {
         "arxiv": "2612.30950"
       }
-    },
-    {
-      "id": "paper-cad4acd227f8c385",
-      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-      "url": "https://arxiv.org/abs/2612.30946v1",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "published": "2026-12-18T15:12:33+00:00",
-      "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent traine…",
-      "authors": [
-        "Danial Namazifard",
-        "Peter Schneider-Kamp",
-        "Lukas Galke Poech"
-      ],
-      "tags": [
-        "reasoning",
-        "rag",
-        "cs.CL"
-      ],
-      "external_ids": {
-        "arxiv": "2612.30946"
-      }
     }
   ],
   "blogs": [
+    {
+      "id": "blog-d7185ea5b9e127b4",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "source": "Hugging Face",
+      "published": "2026-12-21T17:08:49+00:00",
+      "summary": "",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "blog-6c6bf9729b708b2e",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-161319e6b534ba7a",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source": "OpenAI",
+      "published": "2026-12-21T06:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-f63c4d8b71c53fa6",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "source": "OpenAI",
+      "published": "2026-12-21T05:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
     {
       "id": "blog-7937d54a3be5daec",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -5016,12 +5066,12 @@
       ]
     },
     {
-      "id": "blog-e86c773126ef292a",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "source": "Hugging Face",
-      "published": "2026-12-18T05:00:13+00:00",
-      "summary": "",
+      "id": "blog-73dd2a7b8870ab58",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "tags": [
         "AI/ML"
       ]
@@ -5044,17 +5094,6 @@
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-73dd2a7b8870ab58",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "tags": [
         "AI/ML"
       ]
@@ -5421,17 +5460,6 @@
       ]
     },
     {
-      "id": "blog-e7d1442e165695bf",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "tags": [
-        "agent"
-      ]
-    },
-    {
       "id": "blog-9c6dcac455d4dd97",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -5440,6 +5468,17 @@
       "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
       "tags": [
         "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-e7d1442e165695bf",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "tags": [
+        "agent"
       ]
     },
     {
@@ -5579,17 +5618,6 @@
       ]
     },
     {
-      "id": "blog-f21ee4ef23ad2b69",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI",
-      "published": "2026-12-10T08:00:00+00:00",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-349bca1a08ccae47",
       "title": "Phonon TTS now speaks 15 languages",
       "url": "https://huggingface.co/blog/phonon-15-languages",
@@ -5631,28 +5659,6 @@
       "summary": "",
       "tags": [
         "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-550e879ddd76b94f",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "published": "2026-12-09T18:00:00+00:00",
-      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-cb517d005a384349",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "source": "OpenAI",
-      "published": "2026-12-09T16:00:00+00:00",
-      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "tags": [
-        "agent"
       ]
     }
   ],
