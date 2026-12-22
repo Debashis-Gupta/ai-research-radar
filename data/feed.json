@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:29:21.797780+00:00",
+  "generated_at": "2026-12-22T19:15:32.601502+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -4983,6 +4983,39 @@
   ],
   "blogs": [
     {
+      "id": "blog-aeb6ccc70b9b6bc6",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI",
+      "published": "2026-12-22T19:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "tags": [
+        "reasoning"
+      ]
+    },
+    {
+      "id": "blog-f3e7113f70edab9f",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind",
+      "published": "2026-12-22T14:02:46+00:00",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "tags": [
+        "agent"
+      ]
+    },
+    {
+      "id": "blog-28d968d7b7b008c0",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI",
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
       "id": "blog-e141afbb1ce566dd",
       "title": "Hardening Neural Networks for Space",
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
@@ -5066,23 +5099,23 @@
       ]
     },
     {
-      "id": "blog-1c9692f315920718",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-996a2b0ffaad8494",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "source": "OpenAI",
       "published": "2026-12-21T00:00:00+00:00",
       "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-1c9692f315920718",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "tags": [
         "AI/ML"
       ]
@@ -5121,23 +5154,12 @@
       ]
     },
     {
-      "id": "blog-d89c0cd582d77935",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
+      "id": "blog-73dd2a7b8870ab58",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-d0c14dbf5a76a849",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
       "tags": [
         "AI/ML"
       ]
@@ -5154,12 +5176,23 @@
       ]
     },
     {
-      "id": "blog-73dd2a7b8870ab58",
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
+      "id": "blog-d0c14dbf5a76a849",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-d89c0cd582d77935",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "tags": [
         "AI/ML"
       ]
@@ -5320,23 +5353,23 @@
       ]
     },
     {
-      "id": "blog-3234257a61f6ade9",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI",
-      "published": "2026-12-15T18:00:00+00:00",
-      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-4474ad40f1555cd4",
       "title": "Dynamic Weird Machine Programming",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
       "source": "OpenAI",
       "published": "2026-12-15T18:00:00+00:00",
       "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-3234257a61f6ade9",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source": "OpenAI",
+      "published": "2026-12-15T18:00:00+00:00",
+      "summary": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "tags": [
         "AI/ML"
       ]
@@ -5574,17 +5607,6 @@
       ]
     },
     {
-      "id": "blog-e9e709dd7903baff",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source": "OpenAI",
-      "published": "2026-12-11T00:00:00+00:00",
-      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-51f2b3cffcab07e4",
       "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
       "url": "https://huggingface.co/blog/training-swarms-part-2",
@@ -5618,17 +5640,6 @@
       ]
     },
     {
-      "id": "blog-6038bf24f14a4bd6",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI",
-      "published": "2026-12-10T15:00:00+00:00",
-      "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-59e896b56ef6c7f0",
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
@@ -5649,20 +5660,23 @@
       "tags": [
         "AI/ML"
       ]
-    },
-    {
-      "id": "blog-349bca1a08ccae47",
-      "title": "Phonon TTS now speaks 15 languages",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
-      "source": "Hugging Face",
-      "published": "2026-12-10T00:00:00+00:00",
-      "summary": "",
-      "tags": [
-        "AI/ML"
-      ]
     }
   ],
   "videos": [
+    {
+      "id": "video-b488a9def3af2382",
+      "video_id": "DUvM458rSL4",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+      "title": "The Universe Is Too Small To Solve This Equation",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "source": "Two Minute Papers",
+      "published": "2026-12-22T17:09:08+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:…",
+      "tags": [
+        "technical video"
+      ]
+    },
     {
       "id": "video-cfaa00f41a260d02",
       "video_id": "j2OwxOGwadU",
@@ -6016,20 +6030,6 @@
       "source": "Two Minute Papers",
       "published": "2026-11-12T13:41:41+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The DeepMind paper AlphaProof Code is available here: https://deepmind.google/blog/introducing-alphaproof-code/ https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers poss…",
-      "tags": [
-        "technical video"
-      ]
-    },
-    {
-      "id": "video-ad2999a10b7d2988",
-      "video_id": "vug73goPJaM",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "thumbnail": "https://i.ytimg.com/vi/vug73goPJaM/hqdefault.jpg",
-      "title": "Is Software Over?",
-      "url": "https://www.youtube.com/watch?v=vug73goPJaM",
-      "source": "Two Minute Papers",
-      "published": "2026-11-10T10:15:57+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The papers and sources are available here: MirrorCode: https://arxiv.org/abs/2606.30182 REMEND: https://huggingface.co/udiboy1209/REMEND WebUI-95: https://tommasocalo.github.io/papers/26-webui95-chiea.pdf Photocraft: https://github.com/storytold/photocraft 🙏 We would like…",
       "tags": [
         "technical video"
       ]
@@ -6528,6 +6528,20 @@
   ],
   "channel_videos": [
     {
+      "id": "video-b488a9def3af2382",
+      "video_id": "DUvM458rSL4",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
+      "title": "The Universe Is Too Small To Solve This Equation",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "source": "Two Minute Papers",
+      "published": "2026-12-22T17:09:08+00:00",
+      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The paper iis available here: https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers possible:…",
+      "tags": [
+        "technical video"
+      ]
+    },
+    {
       "id": "video-cfaa00f41a260d02",
       "video_id": "j2OwxOGwadU",
       "channel_id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -6880,20 +6894,6 @@
       "source": "Two Minute Papers",
       "published": "2026-11-12T13:41:41+00:00",
       "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The DeepMind paper AlphaProof Code is available here: https://deepmind.google/blog/introducing-alphaproof-code/ https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers poss…",
-      "tags": [
-        "technical video"
-      ]
-    },
-    {
-      "id": "video-ad2999a10b7d2988",
-      "video_id": "vug73goPJaM",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "thumbnail": "https://i.ytimg.com/vi/vug73goPJaM/hqdefault.jpg",
-      "title": "Is Software Over?",
-      "url": "https://www.youtube.com/watch?v=vug73goPJaM",
-      "source": "Two Minute Papers",
-      "published": "2026-11-10T10:15:57+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The papers and sources are available here: MirrorCode: https://arxiv.org/abs/2606.30182 REMEND: https://huggingface.co/udiboy1209/REMEND WebUI-95: https://tommasocalo.github.io/papers/26-webui95-chiea.pdf Photocraft: https://github.com/storytold/photocraft 🙏 We would like…",
       "tags": [
         "technical video"
       ]
