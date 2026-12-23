@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T19:15:32.601502+00:00",
+  "generated_at": "2026-12-23T00:26:21.146071+00:00",
   "papers": [
     {
       "id": "paper-f7f8125119d61210",
@@ -4430,32 +4430,6 @@
       }
     },
     {
-      "id": "paper-a7e821592e49ccb4",
-      "title": "Keep Moving, Robot",
-      "url": "https://arxiv.org/abs/2612.35234v1",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "published": "2026-12-21T17:07:21+00:00",
-      "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controlle…",
-      "authors": [
-        "Shihua Zhang",
-        "Zhenxiong Tan",
-        "Shizun Wang",
-        "Qiuhong Shen",
-        "Xinchao Wang"
-      ],
-      "tags": [
-        "agent",
-        "cs.RO",
-        "cs.AI"
-      ],
-      "external_ids": {
-        "arxiv": "2612.35234"
-      }
-    },
-    {
       "id": "paper-4ba1be4dba4d7fb8",
       "title": "Vision Fluxer with Dynamic Global Receptive Field",
       "url": "https://arxiv.org/abs/2612.35230v1",
@@ -4979,6 +4953,31 @@
       "external_ids": {
         "arxiv": "2612.35168"
       }
+    },
+    {
+      "id": "paper-c3f2c5dcad475e36",
+      "title": "Calibrated Confidence-Aware Fusion Network (CCAFN) for COVID-19 CT Image Classification",
+      "url": "https://arxiv.org/abs/2612.35165v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-21T16:36:38+00:00",
+      "summary": "The COVID-19 pandemic has created an urgent need for fast and accurate diagnostic systems. While recent advances in deep learning have enabled effective COVID-19 classification from chest CT scans, individual CNNs may lack global contextualization, confidence calibration, and interpretability. This study builds upon the fuzzy rank-based ensemble proposed by Kundu et al., which combines VGG11, WideResNet50-2, and InceptionV3 u…",
+      "authors": [
+        "Tuba Jameel",
+        "Fatima Asif",
+        "Ayesha Arshad",
+        "Zubia Naeem"
+      ],
+      "tags": [
+        "deep learning",
+        "rag",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.35165"
+      }
     }
   ],
   "blogs": [
@@ -5002,6 +5001,17 @@
       "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
       "tags": [
         "agent"
+      ]
+    },
+    {
+      "id": "blog-c0efd3bb69fc754a",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI",
+      "published": "2026-12-22T12:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "tags": [
+        "alignment"
       ]
     },
     {
@@ -5099,23 +5109,23 @@
       ]
     },
     {
-      "id": "blog-996a2b0ffaad8494",
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "source": "OpenAI",
-      "published": "2026-12-21T00:00:00+00:00",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-1c9692f315920718",
       "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
       "source": "OpenAI",
       "published": "2026-12-21T00:00:00+00:00",
       "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
+      "id": "blog-996a2b0ffaad8494",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "source": "OpenAI",
+      "published": "2026-12-21T00:00:00+00:00",
+      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
       "tags": [
         "AI/ML"
       ]
@@ -5154,6 +5164,17 @@
       ]
     },
     {
+      "id": "blog-d89c0cd582d77935",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source": "OpenAI",
+      "published": "2026-12-18T00:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
       "id": "blog-73dd2a7b8870ab58",
       "title": "Market beyond your means",
       "url": "https://openai.com/index/market-beyond-your-means",
@@ -5182,17 +5203,6 @@
       "source": "OpenAI",
       "published": "2026-12-18T00:00:00+00:00",
       "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
-      "id": "blog-d89c0cd582d77935",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "source": "OpenAI",
-      "published": "2026-12-18T00:00:00+00:00",
-      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
       "tags": [
         "AI/ML"
       ]
@@ -5537,17 +5547,6 @@
       ]
     },
     {
-      "id": "blog-b14c2b6f4293d599",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source": "OpenAI",
-      "published": "2026-12-14T00:00:00+00:00",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "tags": [
-        "AI/ML"
-      ]
-    },
-    {
       "id": "blog-9c6dcac455d4dd97",
       "title": "At CodeRabbit, a designer turns ideas into software with Codex",
       "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
@@ -5570,6 +5569,17 @@
       ]
     },
     {
+      "id": "blog-b14c2b6f4293d599",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source": "OpenAI",
+      "published": "2026-12-14T00:00:00+00:00",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "tags": [
+        "AI/ML"
+      ]
+    },
+    {
       "id": "blog-4bc087cc520676f1",
       "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
       "url": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
@@ -5582,17 +5592,6 @@
         "reinforcement learning",
         "generative model",
         "diffusion"
-      ]
-    },
-    {
-      "id": "blog-a0beaac744c1327e",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source": "OpenAI",
-      "published": "2026-12-11T19:00:00+00:00",
-      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-      "tags": [
-        "AI/ML"
       ]
     },
     {
@@ -5664,11 +5663,25 @@
   ],
   "videos": [
     {
+      "id": "video-208739b0e703af19",
+      "video_id": "VkgAyJrsYdA",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "thumbnail": "https://i.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "source": "Yannic Kilcher",
+      "published": "2026-12-22T20:26:15+00:00",
+      "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional dist…",
+      "tags": [
+        "llm"
+      ]
+    },
+    {
       "id": "video-b488a9def3af2382",
       "video_id": "DUvM458rSL4",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "title": "The Universe Is Too Small To Solve This Equation",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "source": "Two Minute Papers",
       "published": "2026-12-22T17:09:08+00:00",
@@ -6506,33 +6519,29 @@
         "large language model",
         "llm"
       ]
-    },
-    {
-      "id": "video-a21885e6d09a0c8e",
-      "video_id": "7xTGNNLPyMI",
-      "channel_id": "UCXUPKJO5MZQN11PqgIvyuvQ",
-      "thumbnail": "https://i.ytimg.com/vi/7xTGNNLPyMI/hqdefault.jpg",
-      "title": "Deep Dive into LLMs like ChatGPT",
-      "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
-      "source": "Andrej Karpathy",
-      "published": "2025-02-05T18:23:47+00:00",
-      "summary": "This is a general audience deep dive into the Large Language Model (LLM) AI technology that powers ChatGPT and related products. It is covers the full training stack of how the models are developed, along with mental models of how to think about their \"psychology\", and how to get the best use them in practical applications. I have one \"Intro to LLMs\" video…",
-      "tags": [
-        "neural network",
-        "large language model",
-        "llm",
-        "reinforcement learning",
-        "transformer"
-      ]
     }
   ],
   "channel_videos": [
+    {
+      "id": "video-208739b0e703af19",
+      "video_id": "VkgAyJrsYdA",
+      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
+      "thumbnail": "https://i.ytimg.com/vi/VkgAyJrsYdA/hqdefault.jpg",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "source": "Yannic Kilcher",
+      "published": "2026-12-22T20:26:15+00:00",
+      "summary": "https://arxiv.org/abs/2611.37952 Abstract: Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional dist…",
+      "tags": [
+        "llm"
+      ]
+    },
     {
       "id": "video-b488a9def3af2382",
       "video_id": "DUvM458rSL4",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "title": "The Universe Is Too Small To Solve This Equation",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "source": "Two Minute Papers",
       "published": "2026-12-22T17:09:08+00:00",
@@ -7403,20 +7412,6 @@
         "llm",
         "reasoning",
         "optimization"
-      ]
-    },
-    {
-      "id": "video-cfffdbf25f0e66cf",
-      "video_id": "R3nQ7pGXJcA",
-      "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
-      "thumbnail": "https://i.ytimg.com/vi/R3nQ7pGXJcA/hqdefault.jpg",
-      "title": "Traditional Holiday Live Stream",
-      "url": "https://www.youtube.com/watch?v=R3nQ7pGXJcA",
-      "source": "Yannic Kilcher",
-      "published": "2024-12-27T00:48:00+00:00",
-      "summary": "https://ykilcher.com/discord Links: TabNine Code Completion (Referral): http://bit.ly/tabnine-yannick YouTube: https://www.youtube.com/c/yannickilcher Twitter: https://twitter.com/ykilcher Discord: https://discord.gg/4H8xxDF BitChute: https://www.bitchute.com/channel/yannic-kilcher Minds: https://www.minds.com/ykilcher Parler: https://parler.com/profile/Yan…",
-      "tags": [
-        "technical video"
       ]
     },
     {
