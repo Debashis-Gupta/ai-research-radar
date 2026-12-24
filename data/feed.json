@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:40:05.132773+00:00",
+  "generated_at": "2026-12-24T21:16:05.618232+00:00",
   "papers": [
     {
       "id": "paper-3c1dec7da6ab283d",
@@ -3807,6 +3807,37 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0306457326007843/pdf"
     },
     {
+      "id": "paper-e0bf1a8d6a108363",
+      "title": "Real-world battery state of health estimation with large language model: An adaptation framework integrating dynamic prompt generation and feature modulation",
+      "url": "https://www.semanticscholar.org/paper/a67393e8021d646a2c1f872f63cb72b7ae12b107",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Hong-Xu Chen",
+        "Ying Chen",
+        "Wei Jiang",
+        "Kun Lang",
+        "Chen-Wei Yao",
+        "Hao-Feng Chen",
+        "W. Luan"
+      ],
+      "tags": [
+        "large language model",
+        "Journal of Energy Storage"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.est.2026.126471"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-2641fc3a1dd52672",
       "title": "Advanced hybrid artificial intelligence modeling of Prandtl-Eyring nanofluid transport: a machine learning perspective",
       "url": "https://www.semanticscholar.org/paper/a42f7625955ff7c172c44b2fb300faa264f980bb",
@@ -4575,6 +4606,40 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590005626009999/pdf"
     },
     {
+      "id": "paper-827140d6153f8b77",
+      "title": "Surgery-R1: Advancing surgical-VQLA with Reasoning Multimodal Large Language Model via reinforcement learning",
+      "url": "https://www.semanticscholar.org/paper/8849dde66549e4ee117f0744262c81b7ac816321",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Peng-Fei Hao",
+        "Shuai-Bo Li",
+        "Hong-Qiu Wang",
+        "Zhi-Zhuo Kou",
+        "Jun-Hang Zhang",
+        "Guang Yang",
+        "Lei Zhu"
+      ],
+      "tags": [
+        "large language model",
+        "multimodal",
+        "reinforcement learning",
+        "reasoning",
+        "Medical Image Analysis"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.media.2026.104432"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://arxiv.org/pdf/2506.19469"
+    },
+    {
       "id": "paper-bd46f0329225c421",
       "title": "STGRL: Spatio-Temporal graph link prediction based on group reinforcement learning",
       "url": "https://www.semanticscholar.org/paper/87177085744013eed5f7678e746dac5cbe5400f5",
@@ -4763,6 +4828,39 @@
       ],
       "external_ids": {
         "doi": "10.1016/j.est.2026.126279"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-d94799aeab21aeaa",
+      "title": "Sensitive analysis of extracellular vesicle-associated proteins combined with machine learning for the detection of pancreatic cancer",
+      "url": "https://www.semanticscholar.org/paper/7bb123cc5f701c05673f1edabcd09f4976acd23d",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Tao Zhang",
+        "Bai-Huan Duan",
+        "Xiu-Juan Huang",
+        "Jian Zhang",
+        "Yan-Lan Huang",
+        "Qi-Di Tian",
+        "Jun-Fang Zhu",
+        "Ting-Ting Ji",
+        "Shi-Hua Luo"
+      ],
+      "tags": [
+        "machine learning",
+        "Sensors and actuators. B, Chemical"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.snb.2026.141468"
       },
       "metrics": {
         "citation_count": 0
@@ -5199,118 +5297,6 @@
         "citation_count": 0
       },
       "pdf_url": ""
-    },
-    {
-      "id": "paper-7d6c55dc7c1386fc",
-      "title": "Multi-class classification of testosterone concentrations in ultra-diluted solutions by surface-enhanced Raman spectroscopy and machine learning techniques",
-      "url": "https://www.semanticscholar.org/paper/69a7781d211f6b9a481b2963f35081b069c4c58e",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "C. Laurini",
-        "P. Zaffino",
-        "A. Schirato",
-        "A. Valladares",
-        "A. Alabastri",
-        "R. Sirica",
-        "E. Battista",
-        "B. della Ventura",
-        "R. Velotta",
-        "D. Terracciano",
-        "C. Cosentino",
-        "M. Coluccio",
-        "F. Gentile"
-      ],
-      "tags": [
-        "machine learning",
-        "Micro and Nano Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.mne.2026.100409"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590007226000596/pdf"
-    },
-    {
-      "id": "paper-8de4b385299152b6",
-      "title": "A physics-guided hybrid framework for reservoir volume estimation in semi-arid basins using multi-sensor earth observations, machine learning, and sedimentation dynamics",
-      "url": "https://www.semanticscholar.org/paper/6922eafdfb239a7597f22e6dd1953b61018a5de7",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "I. Karaoui",
-        "I. Boussalla",
-        "S. Oussaoui",
-        "A. el-Azhari",
-        "M. Bousbaa",
-        "I. Zerqtouni",
-        "Z. Haqqui",
-        "D. Elhamdouni",
-        "M. Ouarani",
-        "I. H. Houmma",
-        "A. Boudhar"
-      ],
-      "tags": [
-        "machine learning",
-        "Journal of African Earth Sciences"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.jafrearsci.2026.106467"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-c4b9a29cf5b98466",
-      "title": "Degradation-conditioned observation modeling for multi-object tracking under photometric saturation",
-      "url": "https://www.semanticscholar.org/paper/68af35caf1ab3fbfebbf1c9be8faa345748a75b5",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "Photometric saturation caused by headlamps and other intense light sources can corrupt or suppress detections while a target remains present. Most tracking-by-detection methods handle measurement uncertainty and missed observations separately, which can lead to identity switches or track loss when saturation changes rapidly across frames. We propose a degradation-conditioned probabilistic tracking framework that represents co…",
-      "authors": [
-        "Dinh-Cuong Hoang",
-        "Tan Xuan Phan",
-        "Tuyen Ngoc Le",
-        "Q. Dang",
-        "Hai-Dang Nguyen",
-        "Minh-Dung Tran",
-        "Duc Pham",
-        "Dinh-An Nguyen",
-        "Hoang-Nam Duong",
-        "Yen-Nhi Nguyen",
-        "Viet-Hung Nguyen",
-        "Manh-Hung Nguyen",
-        "Dat Minh Tuan Bui",
-        "Binh-Thanh Nguyen",
-        "Van-Khanh Giap",
-        "Minh-Hieu Ho"
-      ],
-      "tags": [
-        "probabilistic",
-        "Results in Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.rineng.2026.114719"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.1016/j.rineng.2026.114719"
     }
   ],
   "blogs": [
@@ -5997,6 +5983,34 @@
   ],
   "videos": [
     {
+      "id": "video-c7f6914048fe6b50",
+      "video_id": "0m_ksWy_J9c",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "thumbnail": "https://i.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "source": "Two Minute Papers",
+      "published": "2026-12-24T19:59:42+00:00",
+      "summary": "",
+      "tags": [
+        "technical video"
+      ]
+    },
+    {
+      "id": "video-1f4d38bd69870b25",
+      "video_id": "sv32lXG0BRQ",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "thumbnail": "https://i.ytimg.com/vi/sv32lXG0BRQ/hqdefault.jpg",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "source": "Two Minute Papers",
+      "published": "2026-12-24T16:44:59+00:00",
+      "summary": "",
+      "tags": [
+        "technical video"
+      ]
+    },
+    {
       "id": "video-208739b0e703af19",
       "video_id": "VkgAyJrsYdA",
       "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -6351,34 +6365,6 @@
         "reinforcement learning",
         "transformer",
         "reasoning"
-      ]
-    },
-    {
-      "id": "video-3d1ff3383c408ca7",
-      "video_id": "x7iwI6WfWS0",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "thumbnail": "https://i.ytimg.com/vi/x7iwI6WfWS0/hqdefault.jpg",
-      "title": "AI Can Do Everything…Except This",
-      "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-      "source": "Two Minute Papers",
-      "published": "2026-11-14T08:40:55+00:00",
-      "summary": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help! - Vocals: Carolina Padrón - Drums: Federico Gucciardo - Bass: Phil Gonnand - Saxophone: Dima Faustov - Guitar: Jens Ambrosch - Guitar: Dr. Károly Zso…",
-      "tags": [
-        "rag"
-      ]
-    },
-    {
-      "id": "video-88050485a8f05446",
-      "video_id": "gPNiuyYirfw",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "thumbnail": "https://i.ytimg.com/vi/gPNiuyYirfw/hqdefault.jpg",
-      "title": "DeepMind’s AI Just Did The Impossible",
-      "url": "https://www.youtube.com/watch?v=gPNiuyYirfw",
-      "source": "Two Minute Papers",
-      "published": "2026-11-12T13:41:41+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The DeepMind paper AlphaProof Code is available here: https://deepmind.google/blog/introducing-alphaproof-code/ https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers poss…",
-      "tags": [
-        "technical video"
       ]
     },
     {
@@ -6857,6 +6843,34 @@
   ],
   "channel_videos": [
     {
+      "id": "video-c7f6914048fe6b50",
+      "video_id": "0m_ksWy_J9c",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "thumbnail": "https://i.ytimg.com/vi/0m_ksWy_J9c/hqdefault.jpg",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "source": "Two Minute Papers",
+      "published": "2026-12-24T19:59:42+00:00",
+      "summary": "",
+      "tags": [
+        "technical video"
+      ]
+    },
+    {
+      "id": "video-1f4d38bd69870b25",
+      "video_id": "sv32lXG0BRQ",
+      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
+      "thumbnail": "https://i.ytimg.com/vi/sv32lXG0BRQ/hqdefault.jpg",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "source": "Two Minute Papers",
+      "published": "2026-12-24T16:44:59+00:00",
+      "summary": "",
+      "tags": [
+        "technical video"
+      ]
+    },
+    {
       "id": "video-208739b0e703af19",
       "video_id": "VkgAyJrsYdA",
       "channel_id": "UCZHmQk67mSJgfCCTn7xBfew",
@@ -7211,34 +7225,6 @@
         "reinforcement learning",
         "transformer",
         "reasoning"
-      ]
-    },
-    {
-      "id": "video-3d1ff3383c408ca7",
-      "video_id": "x7iwI6WfWS0",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "thumbnail": "https://i.ytimg.com/vi/x7iwI6WfWS0/hqdefault.jpg",
-      "title": "AI Can Do Everything…Except This",
-      "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-      "source": "Two Minute Papers",
-      "published": "2026-11-14T08:40:55+00:00",
-      "summary": "After finishing this song, it took me 3 months to gather the courage to stand in front of the camera to record it. Hope you Fellow Scholars enjoy it! Thank you so much for the amazing musicians for their help! - Vocals: Carolina Padrón - Drums: Federico Gucciardo - Bass: Phil Gonnand - Saxophone: Dima Faustov - Guitar: Jens Ambrosch - Guitar: Dr. Károly Zso…",
-      "tags": [
-        "rag"
-      ]
-    },
-    {
-      "id": "video-88050485a8f05446",
-      "video_id": "gPNiuyYirfw",
-      "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
-      "thumbnail": "https://i.ytimg.com/vi/gPNiuyYirfw/hqdefault.jpg",
-      "title": "DeepMind’s AI Just Did The Impossible",
-      "url": "https://www.youtube.com/watch?v=gPNiuyYirfw",
-      "source": "Two Minute Papers",
-      "published": "2026-11-12T13:41:41+00:00",
-      "summary": "❤️ Check out Lambda here and sign up for their GPU Cloud: https://lambda.com/papers 📝 The DeepMind paper AlphaProof Code is available here: https://deepmind.google/blog/introducing-alphaproof-code/ https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf 🙏 We would like to thank our generous Patreon supporters who make Two Minute Papers poss…",
-      "tags": [
-        "technical video"
       ]
     },
     {
