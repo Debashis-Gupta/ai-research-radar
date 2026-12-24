@@ -1,1904 +1,6 @@
 {
-  "generated_at": "2026-12-23T18:58:03.008105+00:00",
+  "generated_at": "2026-12-24T00:16:29.624054+00:00",
   "papers": [
-    {
-      "id": "paper-3c1dec7da6ab283d",
-      "title": "Teachers’ Perceptions of Student Misbehavior and Disciplinary Measures in Philippine Basic Education Classroom",
-      "url": "https://doi.org/10.47772/ijriss.2026.101200291",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-12-22T00:00:00+00:00",
-      "summary": "This study assessed teachers’ perceptions toward the occurrence of student misbehavior and their views on disciplinary measures at Hinlayagan National High School, Trinidad II District, Division of Bohol during the School Year 2026–2027. Specifically, it determined the demographic and professional profile of the teacher-respondents, evaluated the perceived level of student misbehavior, and examined their views on classroom di…",
-      "authors": [
-        "Ginalyn C. Esoto"
-      ],
-      "tags": [
-        "Education Discipline and Inequality",
-        "Behavioral and Psychological Studies",
-        "Legal Issues in Education"
-      ],
-      "external_ids": {
-        "doi": "10.47772/ijriss.2026.101200291"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://rsisinternational.org/journals/ijriss/uploads/vol10-iss12-pg4278-4309-202712_pdf.pdf"
-    },
-    {
-      "id": "paper-31c444fca5d13b54",
-      "title": "Leveraging machine learning for enhanced crop production predictions amidst climate change in Quebec",
-      "url": "https://doi.org/10.2166/wcc.2026.310",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-12-21T00:00:00+00:00",
-      "summary": "Machine learning (ML) has emerged as a promising tool for agricultural prediction, yet its application to long-term crop production forecasting under climate change remains limited in Québec. This study evaluated the performance of four ML algorithms – Extreme Gradient Boosting (XGBoost), Gradient Boosting Regression (GBR), Support Vector Regression (SVR), and Random Forest (RF)—for predicting the production of maple syrup, b…",
-      "authors": [
-        "Marco Alberto Nanfouet",
-        "Terence Épule Épule",
-        "Cokou Patrice Kpadé",
-        "C. H. Peng"
-      ],
-      "tags": [
-        "machine learning",
-        "rag",
-        "Climate change impacts on agriculture",
-        "Smart Agriculture and AI",
-        "Remote Sensing in Agriculture"
-      ],
-      "external_ids": {
-        "doi": "10.2166/wcc.2026.310"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://iwaponline.com/jwcc/article-pdf/doi/10.2166/wcc.2026.310/1652486/jwc2026310.pdf"
-    },
-    {
-      "id": "paper-f7f8125119d61210",
-      "title": "The Role of Nuclear Energy in Sustainable Development and Energy Security: A Review",
-      "url": "https://doi.org/10.51244/ijrsi.2026.1311000203",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-12-10T00:00:00+00:00",
-      "summary": "Nuclear energy is increasingly discussed as a source of low-carbon electricity and a contributor to sustainable development and energy security. However, concerns about safety, radioactive waste, accidents, public acceptance, and long-term management remain significant. This study conducted a systematic literature review guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) framework. Liter…",
-      "authors": [
-        "Sajal Kumar Mondal"
-      ],
-      "tags": [
-        "Global Energy Security and Policy",
-        "Advanced Power Generation Technologies",
-        "Nuclear reactor physics and engineering"
-      ],
-      "external_ids": {
-        "doi": "10.51244/ijrsi.2026.1311000203"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://rsisinternational.org/journals/ijrsi/uploads/vol13-iss11-pg2693-2706-202712_pdf.pdf"
-    },
-    {
-      "id": "paper-17f28222ea943b84",
-      "title": "Plasma and Salivary C-Reactive Protein Responses to Marathon Running: A Systematic Review and Meta-Analysis of Moderating Factors",
-      "url": "https://doi.org/10.22054/nass.2026.95314.1252",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-12-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Mohammed Jaber Kadhim Alhamdani",
-        "Roghayeh Afroundeh",
-        "Reza Farzizadeh"
-      ],
-      "tags": [
-        "Exercise and Physiological Responses",
-        "Cardiovascular Effects of Exercise",
-        "Cardiovascular and exercise physiology"
-      ],
-      "external_ids": {
-        "doi": "10.22054/nass.2026.95314.1252"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://nass.atu.ac.ir/article_21719_ac69a1057edfcc8138896055948af5be.pdf"
-    },
-    {
-      "id": "paper-4ee756e7826d7981",
-      "title": "Magnetic Poly(carbazole-co-luminol)@GO@ZnO@Fe₃O₄ Nanocomposite for Synergistic Adsorption and Visible-Light Photocatalytic Degradation of Methylene Blue",
-      "url": "https://doi.org/10.48309/chemm.2027.592194.2190",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-12-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Ali Fahim Katran Kazaali",
-        "Moslem Mansour Lakouraj",
-        "Shahram Ghasemi"
-      ],
-      "tags": [
-        "Advanced Photocatalysis Techniques",
-        "Adsorption and biosorption for pollutant removal",
-        "Advanced oxidation water treatment"
-      ],
-      "external_ids": {
-        "doi": "10.48309/chemm.2027.592194.2190"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.chemmethod.com/article_246459_82d35f196434ba1a0ee78d017d366d18.pdf"
-    },
-    {
-      "id": "paper-8d5965880b403b63",
-      "title": "The Development of ABRAVE Model and Measure of Leadership",
-      "url": "https://researchportal.murdoch.edu.au/esploro/outputs/doctoral/The-Development-of-ABRAVE-Model-and/991005821347807891",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-30T00:00:00+00:00",
-      "summary": "Contemporary research on leadership has highlighted the integral role of cognition, suggesting that good leaders display a capacity for thinking rationally and constructively. Existing measures of leadership have not adequately captured behaviours that are associated with rational and constructive thinking, which may represent active ingredients of effective leadership as outlined by the Cognitive Experiential Leadership Mode…",
-      "authors": [
-        "James Serpesedes"
-      ],
-      "tags": [
-        "Leadership and Management in Organizations",
-        "Ego Development and Educational Practices",
-        "Employee Performance and Leadership"
-      ],
-      "external_ids": {
-        "doi": "10.60867/00000195"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://researchportal.murdoch.edu.au/view/delivery/61MUN_INST/12184663210007891/13184663200007891"
-    },
-    {
-      "id": "paper-a235853bfeffa570",
-      "title": "At the End of the World: A Transdisciplinary Approach to the Apocalyptic Imaginary in the Past and Present",
-      "url": "https://doi.org/10.1515/9783112236635",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-30T00:00:00+00:00",
-      "summary": "At the End of the World offers a multifaceted effort to unfurl the biblical apocalyptic imaginary as it has played out in Western history. By troubling disciplinary boundaries, it unites leading voices to interrogate continuities between apocalyptic motifs of the past and present, thereby providing unique tools for critically understanding the shapes that apocalypse and apocalypticism take in today’s cultural, social, and pol…",
-      "authors": [
-        "Jayne Svenungsson",
-        "Aaron James Goldman",
-        "David Dunér",
-        "Johannes Stripple"
-      ],
-      "tags": [
-        "Biblical Studies and Interpretation",
-        "Utopian, Dystopian, and Speculative Fiction",
-        "Religious Studies and Spiritual Practices"
-      ],
-      "external_ids": {
-        "doi": "10.1515/9783112236635"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-3685b473fa8f6ec3",
-      "title": "Die Macht des Psychotechnischen: Band II Zur Rekonfiguration und Synchronisierung psychischer Tätigkeiten",
-      "url": "https://doi.org/10.12907/978-3-593-45892-2",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-18T00:00:00+00:00",
-      "summary": "https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode",
-      "authors": [
-        "Bernd Bösel",
-        "Júlia Wéber"
-      ],
-      "tags": [
-        "Academic and Historical Perspectives in Psychology",
-        "Cybernetics and Technology in Society",
-        "German Social Sciences and History"
-      ],
-      "external_ids": {
-        "doi": "10.12907/978-3-593-45892-2"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-e53654b86259892c",
-      "title": "A survey of macroeconomic nowcasting applications",
-      "url": "https://doi.org/10.52903/wp2026374",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-18T00:00:00+00:00",
-      "summary": "Nowcasting, broadly understood as the real-time assessment of current and near-term economic conditions, is a framework of growing importance that helps inform both economic policy decision for Governments and Central banks but also shape strategies of private institutions. In this paper, a dataset of macroeconomic nowcasting application papers is compiled and analyzed to identify the main research themes and gaps in the lite…",
-      "authors": [
-        "Stavros Antonios Degiannakis",
-        "Ioannis Krompas"
-      ],
-      "tags": [
-        "machine learning",
-        "rag",
-        "Forecasting Techniques and Applications",
-        "Monetary Policy and Economic Impact",
-        "Stock Market Forecasting Methods"
-      ],
-      "external_ids": {
-        "doi": "10.52903/wp2026374"
-      },
-      "metrics": {
-        "citation_count": 1
-      },
-      "pdf_url": "https://doi.org/10.52903/wp2026374"
-    },
-    {
-      "id": "paper-c55fb4f1e3d310a2",
-      "title": "Buy Verified OKX Accounts",
-      "url": "https://doi.org/10.5281/zenodo.24317769",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-17T00:00:00+00:00",
-      "summary": "Buy Verified OKX Accounts: Risks and Legitimate Verification Attempting to buy verified OKX accounts exposes traders to severe financial loss, permanent account bans, identity theft, and potential legal prosecution. Secondary market sellers offer pre-registered profiles to bypass Know Your Customer requirements, yet platform security algorithms regularly detect and freeze accounts linked to credential transfers. Legitimate cr…",
-      "authors": [
-        "sdfsdf sdfsdfsfsdsdf"
-      ],
-      "tags": [
-        "Cybercrime and Law Enforcement Studies",
-        "Blockchain Technology Applications and Security",
-        "FinTech, Crowdfunding, Digital Finance"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.24317769"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://zenodo.org/records/24317770/files/Buy%20Verified%20OKX%20Accounts_%20Risks%20and%20Legitimate%20Verification.pdf"
-    },
-    {
-      "id": "paper-808106f317a48281",
-      "title": "Simulated Data: Design of a Microstrip Antenna Using Machine Learning",
-      "url": "https://doi.org/10.17632/6b2dmyfj6y",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-03T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Jose Torres"
-      ],
-      "tags": [
-        "machine learning",
-        "optimization",
-        "Antenna Design and Optimization",
-        "Antenna Design and Analysis",
-        "Advanced Antenna and Metasurface Technologies"
-      ],
-      "external_ids": {
-        "doi": "10.17632/6b2dmyfj6y"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-f173deda6b06a112",
-      "title": "Machine-Learning-Assisted Colorimetric Prediction of Essential-Oil Composition in Three Thyme Taxa",
-      "url": "https://doi.org/10.5281/zenodo.24659094",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Agricultural Sciences and natural Resources University of Khuzestan"
-      ],
-      "tags": [
-        "Spectroscopy and Chemometric Analyses",
-        "Essential Oils and Antimicrobial Activity",
-        "Smart Agriculture and AI"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.24659094"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-ebe96b6c3534d13e",
-      "title": "Effect of a Topical Alkanna tinctoria Ointment on Stage 2 Pressure Injuries: A Randomized Assessor-blinded Controlled Trial",
-      "url": "https://doi.org/10.22034/jmpb.2027.374055.2264",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-11-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Mohammad Mehdi Saghafi",
-        "Amir Hossein Abdolghaffari",
-        "Saeed Kianbakht",
-        "Hasan Fallah Huseini",
-        "Ali Razmi",
-        "Bahman Yaqoobvand",
-        "Reza Ghaffarzadegan",
-        "Maryam Nasimi",
-        "Mohammad Reza Shams Ardekani",
-        "Seyed Majid Akhavan Hejazi Akhavan Hejazi",
-        "Saeideh Momtaz"
-      ],
-      "tags": [
-        "Pressure Ulcer Prevention and Management",
-        "Wound Healing and Treatments",
-        "Skin Protection and Aging"
-      ],
-      "external_ids": {
-        "doi": "10.22034/jmpb.2027.374055.2264"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://jmpb.areeo.ac.ir/article_136671_878844e0c6557e758766207063b2a046.pdf"
-    },
-    {
-      "id": "paper-2e2ff886b0990ad3",
-      "title": "Bionavigator Personalized Learning Package In General Biology 2",
-      "url": "https://doi.org/10.5281/zenodo.23679561",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-27T00:00:00+00:00",
-      "summary": "Personalized learning has the potential to address differences in learners' readiness and pace, yet evidence on its use in senior high school biology remains limited in local public-school contexts. This study evaluated BioNavigator, a personalized learning package in General Biology 2, and examined learners' and the teacher-implementer's experiences during its use. A quasi-experimental nonequivalent control-group design with…",
-      "authors": [
-        "Joriane Lorenz Deocampo"
-      ],
-      "tags": [
-        "reasoning",
-        "rag",
-        "Science Education and Pedagogy",
-        "Learning Styles and Cognitive Differences",
-        "Educational Methods and Outcomes"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.23679561"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://zenodo.org/records/23679562/files/Bionavigator%20Personalized%20Learning%20Package%20In%20General%20Biology%202.pdf"
-    },
-    {
-      "id": "paper-4aee347a5837c8d7",
-      "title": "Short-form video and microlearning in English language education: A bibliometric and science mapping review",
-      "url": "https://doi.org/10.33902/jpsp.202646584",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-18T00:00:00+00:00",
-      "summary": "Short-form video platforms, particularly TikTok, have altered how second language learners encounter and process linguistic input. Individual studies have examined specific aspects of microlearning in second language contexts, yet, to the authors' knowledge, no bibliometric analysis has mapped the intellectual structure of this emerging subfield. This study maps the publication landscape, thematic clusters, and research gaps…",
-      "authors": [
-        "Thi My Linh Tran",
-        "Huy Hoang Doan"
-      ],
-      "tags": [
-        "English Language Learning and Teaching",
-        "EFL/ESL Teaching and Learning",
-        "E-Learning and COVID-19"
-      ],
-      "external_ids": {
-        "doi": "10.33902/jpsp.202646584"
-      },
-      "metrics": {
-        "citation_count": 1
-      },
-      "pdf_url": "https://www.j-psp.com/download/short-form-video-and-microlearning-in-english-language-education-a-bibliometric-and-science-mapping-19635.pdf"
-    },
-    {
-      "id": "paper-7684414b3a21f382",
-      "title": "Data and code for: In silico screening of natural compounds targeting outer membrane protein A (OmpA) in Klebsiella pneumoniae",
-      "url": "https://doi.org/10.5281/zenodo.23140529",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-10T00:00:00+00:00",
-      "summary": "This dataset contains the data and code supporting an in silico screening study identifying natural compound inhibitors of outer membrane protein A (OmpA) in Klebsiella pneumoniae. It includes the labeled and filtered bioactivity training data used to build machine-learning QSAR models (Random Forest, SVM, KNN, Gaussian Naïve Bayes), the QSAR modeling code, the full SuperNatural 3.0 natural compound library with predicted pMI…",
-      "authors": [
-        "Yasmine El Fathi Lalaoui",
-        "Yassir Boulaamane",
-        "Bothayna Ajmi",
-        "Hassan Nour",
-        "Samir Chtita",
-        "Mohammed Réda Britel",
-        "Younes Smani",
-        "Amal Maurady"
-      ],
-      "tags": [
-        "Computational Drug Discovery Methods",
-        "Synthesis and Characterization of Heterocyclic Compounds",
-        "Synthesis and Biological Evaluation"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.23140529"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-fe145681b9cab3e1",
-      "title": "Can Large Language Models Perceive Low-Cost Prosocial Behavior",
-      "url": "https://doi.org/10.17632/nfmz7fn4g2",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-09T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Jiajia Zhu",
-        "Chengzhe Ma",
-        "Lawrence Hoc Nang Fong"
-      ],
-      "tags": [
-        "large language model",
-        "Ethics and Social Impacts of AI",
-        "Experimental Behavioral Economics Studies",
-        "Evolutionary Game Theory and Cooperation"
-      ],
-      "external_ids": {
-        "doi": "10.17632/nfmz7fn4g2"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-ebb977a59fb2a00b",
-      "title": "Extraction and purification, pharmacological effects, and product development of oridonin: a review",
-      "url": "https://doi.org/10.25135/rnp.2606.3965",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-08T00:00:00+00:00",
-      "summary": "Isodon rubescens (I. rubescens), a plant of the family Lamiaceae, is the dried aerial part of I. rubescens (Hemsl.) Hara. It has the effects of clearing heat and detoxifying, relieving pain, promoting blood circulation, and reducing swelling. As a highly valued traditional Chinese medicine, it contains a variety of chemical components. Among them, oridonin (ORI) exhibits antibacterial, anti-inflammatory, and anticancer proper…",
-      "authors": [
-        "Mingfang Gao",
-        "Xin Liao",
-        "Meng Li",
-        "Yezi Ma",
-        "Longzhu Yang",
-        "Dongdong Zhang",
-        "Hao Fan",
-        "Xiaomei Song",
-        "Yuze Li",
-        "Chong Deng"
-      ],
-      "tags": [
-        "rag",
-        "Phytochemistry and Biological Activities",
-        "Bioactive Natural Diterpenoids Research",
-        "Traditional Chinese Medicine Analysis"
-      ],
-      "external_ids": {
-        "doi": "10.25135/rnp.2606.3965"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.25135/rnp.2606.3965"
-    },
-    {
-      "id": "paper-65621c1c47cc0e38",
-      "title": "Explainable Machine Learning for Early Prediction of Multidrug-Resistant Bacterial Infections: Integrating Clinical, Microbiological, and Molecular Data to Advance Public Health and Antimicrobial Stewardship",
-      "url": "https://doi.org/10.21608/ejmm.2026.530029.2773",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Mohannad S. Kalkatawi"
-      ],
-      "tags": [
-        "machine learning",
-        "Antibiotic Use and Resistance",
-        "Antibiotic Resistance in Bacteria",
-        "Machine Learning in Healthcare"
-      ],
-      "external_ids": {
-        "doi": "10.21608/ejmm.2026.530029.2773"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-e35fe48ab6a7ef71",
-      "title": "From Feedback to Feedforward: AI-Enhanced Formative Assessment for Self-Evaluation in EFL Non-English Majorsand’ Listeningand–Speaking Development",
-      "url": "https://doi.org/10.48311/lrr.2026.117091.82932",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Dodi Mulyadi",
-        "Ratu Dinny Fauziah",
-        "Joko Slamet",
-        "Yusuf Hidayat"
-      ],
-      "tags": [
-        "Student Assessment and Feedback",
-        "EFL/ESL Teaching and Learning",
-        "English Language Learning and Teaching"
-      ],
-      "external_ids": {
-        "doi": "10.48311/lrr.2026.117091.82932"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": "https://lrr.modares.ac.ir/article_28063_76ef690583787dbd1405245dc8d9d72a.pdf"
-    },
-    {
-      "id": "paper-527e165e349d817c",
-      "title": "The human touch: The influence of post-editing on the psychometric quality of AI-generated questions",
-      "url": "https://doi.org/10.30191/ets.202710_30(4).rp08",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Hui-Hsien Feng",
-        "Bo-Ren Mau",
-        "Tsai-Yuan Huang",
-        "Yi-Ping Wu"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "Artificial Intelligence in Education",
-        "Psychometric Methodologies and Testing",
-        "Educational Technology and Assessment"
-      ],
-      "external_ids": {
-        "doi": "10.30191/ets.202710_30(4).rp08"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-3e5b01a375ff75c6",
-      "title": "Development of the artificial intelligence-augmented motivation indicator (AIMI) system through large-scale implementation in K-12 classes",
-      "url": "https://doi.org/10.30191/ets.202710_30(4).rp04",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-10-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Nam Ju Kim",
-        "Min Kyu Kim"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "Artificial Intelligence in Education",
-        "Online Learning and Analytics",
-        "Intelligent Tutoring Systems and Adaptive Learning"
-      ],
-      "external_ids": {
-        "doi": "10.30191/ets.202710_30(4).rp04"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-2b5cca56875acecc",
-      "title": "Real-Time Water Quality Forecasting Using a Simulation-Driven IoT and Machine Learning Framework for Resource-Constrained Smart Cities",
-      "url": "https://doi.org/10.52293/wes.1206.1125",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-30T00:00:00+00:00",
-      "summary": "This study proposes and evaluates a simulation-driven Internet of Things (IoT) and machine-learning framework for real-time water-quality monitoring and forecasting in resource-constrained smart cities. Ensuring timely and reliable water-quality data remains a critical challenge, as conventional monitoring approaches are often delayed, infrastructure-intensive, and difficult to scale. While IoT-based systems support continuou…",
-      "authors": [
-        "Belinda Mutunhu Ndlovu"
-      ],
-      "tags": [
-        "machine learning",
-        "Water Quality Monitoring Technologies",
-        "Water Quality Monitoring and Analysis",
-        "Environmental Monitoring and Data Management"
-      ],
-      "external_ids": {
-        "doi": "10.52293/wes.1206.1125"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.journalwes.com/article_243243_174e538b35bfb7458b88de8547e94799.pdf"
-    },
-    {
-      "id": "paper-de49ab14f86ea213",
-      "title": "Developing Resilient Water Supplies for Great Plains Native American Reservations: Rosebud Sioux Tribe (South Dakota, USA) Challenges",
-      "url": "https://doi.org/10.52293/wes.1206.1126",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-30T00:00:00+00:00",
-      "summary": "The Rosebud Sioux Tribe of southern South Dakota provides a case of study of the challenges Native American tribes in the Great Plains region face in developing sustainable water supplies that are resilient to both droughts and long-term climate change. The Rosebud Indian Reservation has a semiarid climate with water supplies that are particularly vulnerable to natural climate variation and a drying climate. The adaptive capa…",
-      "authors": [
-        "Robert G. Maliva",
-        "Syed Y. Huq",
-        "Owen Flood",
-        "Michael Flood"
-      ],
-      "tags": [
-        "optimization",
-        "Water resources management and optimization",
-        "Water Resource Management and Quality",
-        "Archaeology and Natural History"
-      ],
-      "external_ids": {
-        "doi": "10.52293/wes.1206.1126"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.journalwes.com/article_243242_1921a1f96118224cb8f65d41905839ac.pdf"
-    },
-    {
-      "id": "paper-f37de893385d0516",
-      "title": "Assessing Water, Sanitation and Hygiene (WASH) Practices, Management and Sustainability in Akwanga Town, Nasarawa State, Nigeria",
-      "url": "https://doi.org/10.52293/wes.1206.1124",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-30T00:00:00+00:00",
-      "summary": "Access to safe water, improved sanitation, and hygiene (WASH) services remains a critical challenge in many developing regions, particularly in sub-Saharan Africa. This study examines the current state of WASH practices, infrastructure, and management in Akwanga Town, Nasarawa State, Nigeria, with a focus on sustainability, accessibility, equity, and user perception. Using mixed-methods data collection from 378 respondents ac…",
-      "authors": [
-        "Andesikuteb Yakubu Ali"
-      ],
-      "tags": [
-        "Water Resource Management and Quality",
-        "Child Nutrition and Water Access",
-        "Public Health and Environmental Issues"
-      ],
-      "external_ids": {
-        "doi": "10.52293/wes.1206.1124"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.journalwes.com/article_240755_c53e7ac1e6b1d39ef88136d822c79002.pdf"
-    },
-    {
-      "id": "paper-ab28ecab9e867ed3",
-      "title": "Peroneutone A, a new highly oxygenated diterpenoid with diverse biological activities from Peroneutypa scoparia",
-      "url": "https://doi.org/10.25135/rnp.2608.4001",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-15T00:00:00+00:00",
-      "summary": "A chemical investigation of the endophytic fungus Peroneutypa scoparia RJHH-3 led to the isolation of a new highly oxygenated pimarane diterpenoid, peroneutone A (1), together with three known analogues, scopararane C (2), libertellenone A (3), and 9α-hydroxyisopimara-8(14),15-dien-7-one (4). The structure of 1 was established by HRESIMS and extensive NMR analyses, while its stereochemistry was determined by NOESY, NMR calcul…",
-      "authors": [
-        "Dongsheng Ma",
-        "Xingyue Lu",
-        "Lili Meng",
-        "Wenbin Xia",
-        "Wenya Xu",
-        "Xuejing Ma",
-        "Wenbin Gao"
-      ],
-      "tags": [
-        "Bioactive Natural Diterpenoids Research",
-        "Microbial Natural Products and Biosynthesis",
-        "Biological Activity of Diterpenoids and Biflavonoids"
-      ],
-      "external_ids": {
-        "doi": "10.25135/rnp.2608.4001"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.25135/rnp.2608.4001"
-    },
-    {
-      "id": "paper-c69adde29b6cc488",
-      "title": "Gastroprotective potential of Bixa orellana: A critical review of extract-specific phytochemistry and preclinical evidence",
-      "url": "https://doi.org/10.25135/rnp.2607.3990",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-10T00:00:00+00:00",
-      "summary": "Peptic ulcer disease remains clinically important despite effective Helicobacter pylori (H. pylori) eradication and acid-suppressive therapy. Gastric injury reflects an imbalance between aggressive factors, including acid-pepsin activity, H. pylori, non-steroidal anti-inflammatory drugs (NSAIDs), ethanol, oxidative stress, inflammation, apoptosis, and microvascular disturbance and protective mechanisms such as mucus-bicarbona…",
-      "authors": [
-        "Asma Mohd Shoukat",
-        "Yoke Keong Yong",
-        "Lai Yen Fong",
-        "Chin Theng Ng",
-        "Mohd Sofian Omar Fauzee",
-        "Mahmood Waqas",
-        "Ediyanto Ediyanto",
-        "Muhammad Nazrul Hakim",
-        "Zuraini Ahmad"
-      ],
-      "tags": [
-        "Phytochemistry Medicinal Plant Applications",
-        "Medicinal Plant Research",
-        "Phytochemistry and biological activity of medicinal plants"
-      ],
-      "external_ids": {
-        "doi": "10.25135/rnp.2607.3990"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": "https://doi.org/10.25135/rnp.2607.3990"
-    },
-    {
-      "id": "paper-957898ce67d522aa",
-      "title": "The Contribution of Multimodal AI Tools to Multilingual Teachers’ GenAI Literacy: An Interventional Latent Growth Curve Modeling (LGCM) Analysis",
-      "url": "https://doi.org/10.48311/lrr.2026.124276.83400",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Ali Derakhshan",
-        "Mehdi Solhi",
-        "Farzaneh Shakki"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "multimodal",
-        "Artificial Intelligence in Education",
-        "Digital literacy in education",
-        "Teacher Education and Leadership Studies"
-      ],
-      "external_ids": {
-        "doi": "10.48311/lrr.2026.124276.83400"
-      },
-      "metrics": {
-        "citation_count": 6
-      },
-      "pdf_url": "https://lrr.modares.ac.ir/article_29491_7b81c4f46d031aa280f8293efa226a9b.pdf"
-    },
-    {
-      "id": "paper-eee365ae31bf7734",
-      "title": "The Effect of AI-Generated Emotional Pictures and the Role of Working Memory on Vocabulary Learning",
-      "url": "https://doi.org/10.48311/lrr/lrr.2025.116318.0",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-09-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Reza BakhsheshiAtigh",
-        "Javad Gholami",
-        "Salva KazemipourKhabbazi"
-      ],
-      "tags": [
-        "Second Language Acquisition and Learning",
-        "EFL/ESL Teaching and Learning",
-        "Neurobiology of Language and Bilingualism"
-      ],
-      "external_ids": {
-        "doi": "10.48311/lrr/lrr.2025.116318.0"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://lrr.modares.ac.ir/article_27792_777f838b6d6f456d4cd42e0c89e99c83.pdf"
-    },
-    {
-      "id": "paper-c8c7c9f9bb88bbc4",
-      "title": "Understanding and analysing extreme rainfall",
-      "url": "https://doi.org/10.19103/as.2027.0187.03",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-27T00:00:00+00:00",
-      "summary": "Extreme rainfall and flooding are intensifying worldwide, reshaping risks to agriculture, rural livelihoods, and watershed systems in ways that demand both scientific insight and practical responses. This chapter brings together advances in observing, understanding, and modelling these hazards, linking rainfall extremes, flood dynamics, and risk assessment into a unified framework. It reviews key climate data and tools used t…",
-      "authors": [
-        "Haider Ali",
-        "Abdullah Kahraman",
-        "Saran Aadhar",
-        "Reepal Dinesh Shah",
-        "Parthkumar A. Modi",
-        "Azharuddin Mohammed",
-        "Hayley Jane Fowler"
-      ],
-      "tags": [
-        "machine learning",
-        "Flood Risk Assessment and Management",
-        "Climate variability and models",
-        "Hydrology and Watershed Management Studies"
-      ],
-      "external_ids": {
-        "doi": "10.19103/as.2027.0187.03"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-f902ee07d999eca8",
-      "title": "Modelling extreme rainfall and flood risk",
-      "url": "https://doi.org/10.19103/as.2027.0187.22",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-27T00:00:00+00:00",
-      "summary": "Flood risk is increasingly shaped by intensifying rainfall extremes interacting with complex catchment processes under a changing climate. This chapter brings together advances in modelling frameworks that link extreme rainfall to flood generation and risk assessment. It reviews recent developments in hydrological and hydraulic modelling, including machine learning and physics-informed approaches that improve prediction acros…",
-      "authors": [
-        "Haider Ali",
-        "Azharuddin Mohammed",
-        "Abdullah Kahraman",
-        "Hayley Jane Fowler",
-        "Parthkumar A. Modi",
-        "Reepal Dinesh Shah",
-        "Saran Aadhar"
-      ],
-      "tags": [
-        "machine learning",
-        "Flood Risk Assessment and Management",
-        "Hydrology and Watershed Management Studies",
-        "Urban Stormwater Management Solutions"
-      ],
-      "external_ids": {
-        "doi": "10.19103/as.2027.0187.22"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-48ba4b3628a37f8b",
-      "title": "Future VLSI Architectures for Neuromorphic Computing, Edge AI and Sustainable Systems",
-      "url": "https://doi.org/10.61877/ijmrp.v3i7.293",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-25T00:00:00+00:00",
-      "summary": "The future of Very Large Scale Integration (VLSI) architectures is being fundamentally reshaped by the intersecting demands of Neuromorphic computing, edge artificial intelligence (AI), and sustainable electronic systems. As traditional CMOS scaling nears its physical limitations, researchers are exploring bio-inspired Neuromorphic designs that mimic the brain's energy-efficient computing mechanisms using spiking neural netwo…",
-      "authors": [
-        "R Bhaskar Nihal Varma"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "neural network",
-        "Advanced Memory and Neural Computing",
-        "Low-power high-performance VLSI design",
-        "Advanced Neural Network Applications"
-      ],
-      "external_ids": {
-        "doi": "10.61877/ijmrp.v3i7.293"
-      },
-      "metrics": {
-        "citation_count": 1
-      },
-      "pdf_url": "https://chandigarhphilosophers.com/index.php/ijmrp/article/download/293/213"
-    },
-    {
-      "id": "paper-f00536a368af5136",
-      "title": "D4.1 Call Documentation (round 1)",
-      "url": "https://doi.org/10.5281/zenodo.24803192",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-24T00:00:00+00:00",
-      "summary": "This document represents the deliverable D4.1 “Call Documentation (round 1)”, which is framed within the LAUDS Factories project’s WP4 “Open Calls & Implementation” and consists on the LAUDS Exploration Open Call. The objective of this WP is to mobilize external SME and creatives into circularity projects focusing on sustainable transition of urban footprint and value creation. To do so, WP4 is responsible for the organizatio…",
-      "authors": [
-        "Ana Solange Leal",
-        "Paulo Tereso"
-      ],
-      "tags": [
-        "Innovative Approaches in Technology and Social Development",
-        "Sustainable Design and Development",
-        "Waste Management and Recycling"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.24803192"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://zenodo.org/records/24803193/files/D4-1_calldocumentation.pdf"
-    },
-    {
-      "id": "paper-5d8655c27322f74f",
-      "title": "Development of the Range of Value (ROV) Method Based on Dynamic Weighting for Decision Support Systems",
-      "url": "https://doi.org/10.67449/jodesma.v1i3.12",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-20T00:00:00+00:00",
-      "summary": "Decision-making in complex environments requires an evaluation framework capable of integrating multiple criteria with different levels of importance and performance. This study proposes Dynamic-ROV, a modified Rank Order Value approach designed to evaluate alternatives through data-driven criterion weighting and utility-based assessment. The proposed procedure consists of decision matrix normalization, standard deviation-bas…",
-      "authors": [
-        "Erlin Windia Ambarsari",
-        "Muhammad Waqas Arshad",
-        "Gustian Rama Putra",
-        "Yuwan Jumaryadi",
-        "Febryo Ponco Sulistyo"
-      ],
-      "tags": [
-        "optimization",
-        "Multi-Criteria Decision Making",
-        "Decision Support System Applications",
-        "Optimization and Mathematical Programming"
-      ],
-      "external_ids": {
-        "doi": "10.67449/jodesma.v1i3.12"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://research.pilar.or.id/index.php/jodesma/article/download/12/25"
-    },
-    {
-      "id": "paper-12c19497d8f64444",
-      "title": "A machine learning classifier reveals hidden rare bi-allelic heterozygous variants in the coding regions of Meniere Disease genome. Mohseni et al.",
-      "url": "https://doi.org/10.17632/8dgfvbyyrk",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-17T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Jose Antonio Lopez-Escamez"
-      ],
-      "tags": [
-        "machine learning",
-        "Vestibular and auditory disorders",
-        "Genomics and Rare Diseases",
-        "Hearing, Cochlea, Tinnitus, Genetics"
-      ],
-      "external_ids": {
-        "doi": "10.17632/8dgfvbyyrk"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-674e9ee6808787b1",
-      "title": "Population Growth and Urban Expansion in Noida City",
-      "url": "https://doi.org/10.5281/zenodo.21477882",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-15T00:00:00+00:00",
-      "summary": "Since the end of the cold war, the world statistics had seen the population increased in over the world especially in South - East Asia. In this context, the issues are ranging population growth among the cities of India the second largest population in over the world behind China. The pressure of that population growth and their accommodation are become the need for a large understanding of the impact of the correlation betw…",
-      "authors": [
-        "Nazirou Bacar",
-        "Malini Prava Sethi"
-      ],
-      "tags": [
-        "Remote Sensing and Land Use",
-        "Urban Development and Societal Issues",
-        "Urban and Rural Development Challenges"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.21477882"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://zenodo.org/records/21477883/files/population-growth-and-urban-expansion-in-noida-city_1720016988%20(1)%20(1).pdf"
-    },
-    {
-      "id": "paper-6f270e1bf4868658",
-      "title": "Parallel worlds, alternate histories. Physics and history in selected 'Hitler wins' narratives",
-      "url": "https://doi.org/10.5281/zenodo.20816879",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-15T00:00:00+00:00",
-      "summary": "From ancient legends to 20th-century space operas, the exploration of other worlds allows literary characters to not only experience marvellous adventures but also learn something about themselves and the society they lived in before setting on the journey. Science fiction, a type of literature which speculates about, among other things, the consequences of technological progress and how it might affect humankind, has also us…",
-      "authors": [
-        "Dominika Oramus"
-      ],
-      "tags": [
-        "Utopian, Dystopian, and Speculative Fiction",
-        "Literary and Philosophical Studies",
-        "Contemporary Literature and Criticism"
-      ],
-      "external_ids": {
-        "doi": "10.5281/zenodo.20816879"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://zenodo.org/records/20816880/files/Aura-1-2026-Oramus.pdf"
-    },
-    {
-      "id": "paper-08b30e863f7ff1de",
-      "title": "Nasal in-situ Transferosomes as a Platform Technology for Nose-to-Brain Drug Delivery",
-      "url": "https://doi.org/10.52403/gijhsr.20260303",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-13T00:00:00+00:00",
-      "summary": "The blood-brain barrier (BBB) represents a major obstacle in the therapeutic management of disorders related to the central nervous system (CNS), blocking the access of almost 98% of small molecule medications and practically all large molecules. Intranasal drug administration represents a viable alternative to overcome the BBB, based on its ability to deliver directly from the nasal cavities into the brain using the routes o…",
-      "authors": [
-        "Dhanush",
-        "D Shripathy",
-        "Aradhana Pinto",
-        "Sourav Kulal",
-        "AR. Shabaraya"
-      ],
-      "tags": [
-        "Advanced Drug Delivery Systems",
-        "Inhalation and Respiratory Drug Delivery",
-        "Advancements in Transdermal Drug Delivery"
-      ],
-      "external_ids": {
-        "doi": "10.52403/gijhsr.20260303"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.52403/gijhsr.20260303"
-    },
-    {
-      "id": "paper-0416e977c86e848a",
-      "title": "Cost-Grounded Reward Scaling for Deep Reinforcement Learning in Zero-Buffer Flow-Shop Maintenance - DATA",
-      "url": "https://doi.org/10.17632/t73ckh3f7k",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-09T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Valentina Popolo",
-        "Silvestro Vespoli"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "optimization",
-        "Scheduling and Optimization Algorithms",
-        "Reinforcement Learning in Robotics",
-        "Reliability and Maintenance Optimization"
-      ],
-      "external_ids": {
-        "doi": "10.17632/t73ckh3f7k"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-d80b68a336099839",
-      "title": "COGNITIVE WORKLOAD AND FATIGUE IN A HUMAN-ROBOT COLLABORATIVE ASSEMBLY WORKSTATION: A PILOT STUDY",
-      "url": "http://dx.doi.org/10.24840/978-989-54863-4-2_0327-0334",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "Industry 5.0 represents a novel approach that builds upon the advancements of Industry 4.0 and is aimed at fostering a more harmonious relationship between humans and machines to prioritize resource efficiency and usercentered manufacturing.",
-      "authors": [
-        "Joana Santos",
-        "Mariana Ferraz",
-        "Ana Pinto",
-        "Luís F. Rocha",
-        "Carlos Miguel Costa",
-        "Ana Correia Simões",
-        "Klass Bombeke",
-        "Mário A. P. Vaz"
-      ],
-      "tags": [
-        "Human-Automation Interaction and Safety",
-        "Robot Manipulation and Learning",
-        "Ergonomics and Musculoskeletal Disorders"
-      ],
-      "external_ids": {
-        "doi": "10.24840/978-989-54863-4-2_0327-0334"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": "https://books.fe.up.pt/index.php/feup/catalog/download/978-989-54863-4-2/332/425?inline=1"
-    },
-    {
-      "id": "paper-946ae43067b59444",
-      "title": "برنامج مقترح لإدارة السجلات الطبية في معهد جنوب مصر للأورام - جامعة أسيوط باستخدام تقنيتي الرؤية الحاسوبية ومعالجة اللغة الطبيعية: دراسة تخطيطية",
-      "url": "https://doi.org/10.21608/aakj.2026.525423.2519",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "تتناول الدراسة توظيف تطبيقات الذكاء الاصطناعي في إدارة السجلات الطبية بمعهد جنوب مصر للأورام بجامعة أسيوط، من خلال التكامل بين تقنيتي الرؤية الحاسوبية ومعالجة اللغة الطبيعية. وهدفت الدراسة إلي تحليل الوثائق الطبية، واستخراج البيانات منها، وتصنيف صور الأشعة، وتحليل التقارير النصية، وربط التقارير بالصور للتحقق من اتساق البيانات وتقليل الأخطاء البشرية من خلال تصميم برنامج أولي ذكي لتنفيذ ذلك، وأعتمدت الدراسة علي لغة Python،في تص…",
-      "authors": [
-        "مصطفى محمد أحمد مصطفى"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "nlp",
-        "Handwritten Text Recognition Techniques",
-        "Artificial Intelligence in Healthcare and Education",
-        "Electronic Health Records Systems"
-      ],
-      "external_ids": {
-        "doi": "10.21608/aakj.2026.525423.2519"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-ceee84b28fff6ad8",
-      "title": "The Impact of Digital Literacy-Based Assignments on Students’ Mastery of Islamic Education and Learning Habits: A Multivariate Regression Analysis",
-      "url": "https://doi.org/10.29300/attalim.v24i1.8860",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "ENGLISH: The Impact of Digital Literacy-Based Assignments on Students’ Mastery of Islamic Education and Learning Habits: A Multivariate Regression AnalysisObjective: This study aims to analyze the simultaneous effects of digital literacy assignments on the mastery of Islamic Education material on the theme of tolerance and learning habits of eighth-grade students at SMPN 08 Lebong. Method: This study uses a quantitative appro…",
-      "authors": [
-        "Tamama Hafizah",
-        "Kusen Kusen",
-        "Amrullah Amrullah",
-        "Muhammad Taufiqurrahman"
-      ],
-      "tags": [
-        "Education and Islamic Studies",
-        "Education and Character Development",
-        "Islamic Communication Ethics and Social Media"
-      ],
-      "external_ids": {
-        "doi": "10.29300/attalim.v24i1.8860"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://ejournal.uinfasbengkulu.ac.id/index.php/attalim/article/download/8860/5437"
-    },
-    {
-      "id": "paper-7faa3b806387e80e",
-      "title": "Anthropogenic sinkholes in the urban fabric of Messina (Sicily, Italy)",
-      "url": "https://doi.org/10.3301/rol.2026.44",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "Urban anthropogenic sinkholes are increasingly reported in Messina (Sicily, Italy), where culverted torrents, legacy underground works, and dense utilities intersect a Holocene coastal/alluvial plain. We present an updated, georeferenced inventory of sinkholes within the municipal urban area, built from local press/ web sources and field cross-checks, and we assess spatial relationships with culverted drainage and known urban…",
-      "authors": [
-        "Mauro Bonasera",
-        "Stefania Nisio",
-        "Luigi Guerriero"
-      ],
-      "tags": [
-        "Landslides and related hazards",
-        "Synthetic Aperture Radar (SAR) Applications and Techniques",
-        "Karst Systems and Hydrogeology"
-      ],
-      "external_ids": {
-        "doi": "10.3301/rol.2026.44"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.rendicontisocietageologicaitaliana.it/fulltext/4341/anthropogenic-sinkholes-in-the-urban-fabric-of-messina-sicily-italy"
-    },
-    {
-      "id": "paper-594f3cb41ee98c8d",
-      "title": "Axial Performance of Reinforced Concrete Columns with Lap Splices and Flash-Butt Welded Splices under Concentric Compression",
-      "url": "https://doi.org/10.22080/ceas.2026.31231.1130",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-07-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Mohammad Maghsoudi",
-        "Amirreza Toghroli Pour"
-      ],
-      "tags": [
-        "Structural Behavior of Reinforced Concrete",
-        "Structural Load-Bearing Analysis",
-        "Construction Engineering and Safety"
-      ],
-      "external_ids": {
-        "doi": "10.22080/ceas.2026.31231.1130"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://ceas.journals.umz.ac.ir/article_6766_1819fb9034f796275e6f64950a134e2a.pdf"
-    },
-    {
-      "id": "paper-7031e70e0a80d0c1",
-      "title": "Dataset for: Inferring pedestrian decision-making through inverse reinforcement learning",
-      "url": "https://doi.org/10.17632/c2hndp9wys",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-06-29T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Liu Yang",
-        "Xiangmin Yang"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Autonomous Vehicle Technology and Safety",
-        "Reinforcement Learning in Robotics",
-        "Evacuation and Crowd Dynamics"
-      ],
-      "external_ids": {
-        "doi": "10.17632/c2hndp9wys"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-c7d477caee569e73",
-      "title": "Zihinsel Yetersizliği Olan Öğrencilere Geometrik Şekillerin Kazandırılmasında Doğrudan Öğretim Modeliyle Gerçekleştirilen Akran Destekli Kavram Öğretiminin Etkililiği",
-      "url": "https://doi.org/10.23863/kalem.2026.359",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-06-13T00:00:00+00:00",
-      "summary": "Araştırmanın amacı, Akran Destekli Doğrudan Öğretim Modeli’yle (DÖM) gerçekleştirilen kavram öğretiminin zihinsel yetersizliği olan öğrencilerin geometrik şekilleri kazanmalarında etkililiğinin incelenmesidir. Araştırmanın katılımcıları bir ilkokulun hafif düzey zihin özel eğitim 1. sınıfına devam eden ve ön koşul becerileri karşılayan iki zihinsel yetersizliği olan öğrenci ile aynı okulun 3. sınıfa devam eden tipik gelişim g…",
-      "authors": [
-        "Elif Ravza Yiğit",
-        "Demet Tiryaki",
-        "Banu ALTUNAY",
-        "Mehlika Rabia Ateş"
-      ],
-      "tags": [
-        "Behavioral and Psychological Studies",
-        "Mathematics Education and Pedagogy",
-        "Down syndrome and intellectual disability research"
-      ],
-      "external_ids": {
-        "doi": "10.23863/kalem.2026.359"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.23863/kalem.2026.359"
-    },
-    {
-      "id": "paper-9ded86d5318e60cf",
-      "title": "Integración de un chatbot educativo basado en inteligencia artificial generativa en la educación superior",
-      "url": "https://doi.org/10.36825/riti.15.36.001",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-06-01T00:00:00+00:00",
-      "summary": "This study examines the integration of an artificial intelligence (AI)-based educational chatbot in undergraduate higher education, aiming to analyze students' perceptions, usability, and its pedagogical value as an academic support tool. A quantitative approach was adopted, employing a non-experimental, cross-sectional design with a descriptive-correlational scope. The sample consisted of 98 students enrolled in the Internat…",
-      "authors": [
-        "Abraham Rocha Gallegos",
-        "Cinhtia Maribel González Segura"
-      ],
-      "tags": [
-        "artificial intelligence",
-        "Artificial Intelligence in Education",
-        "AI in Service Interactions",
-        "Intelligent Tutoring Systems and Adaptive Learning"
-      ],
-      "external_ids": {
-        "doi": "10.36825/riti.15.36.001"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://riti.es/index.php/riti/article/download/484/827"
-    },
-    {
-      "id": "paper-2e50bf3390065098",
-      "title": "A Multimodal Discourse Analysis of Interpersonal Meaning in New-Type Farmers' Agricultural Promotion Short Videos on Douyin",
-      "url": "https://doi.org/10.22158/eltls.v8n3p21",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-05-07T00:00:00+00:00",
-      "summary": "This study selects 15 short videos published over the past year by new-type farmers (xin nong ren) on Douyin as research corpus. It adopts systemic functional grammar’s interpersonal meaning theory, visual grammar’s interactive meaning theory, and intersemiotic complementarity theory as analytical framework, using AntConc and ELAN multimodal video analysis software as research tools. This study employs both quantitative and q…",
-      "authors": [
-        "Yixin Chen"
-      ],
-      "tags": [
-        "multimodal",
-        "rag",
-        "Discourse Analysis in Language Studies",
-        "Language, Discourse, Communication Strategies",
-        "Discourse Analysis and Cultural Communication"
-      ],
-      "external_ids": {
-        "doi": "10.22158/eltls.v8n3p21"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.scholink.org/ojs/index.php/eltls/article/download/57573/13483"
-    },
-    {
-      "id": "paper-66e7e0a32ad9d420",
-      "title": "Specter: Fast MoE Inference via Quantization-Enabled Multi-Step Speculative Offloading",
-      "url": "https://doi.org/10.1145/3845814.3850026",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Mixture-of-experts (MoE) models often exceed a single accelerator's memory capacity. Offloading experts to host memory creates a severe PCIe I/O bottleneck because data-dependent routing keeps transfers on the critical path. We present Specter , an inference system that uses quantization to combine speculative decoding with expert offloading. Its lightweight quantized draft model runs efficiently on device while preserving hi…",
-      "authors": [
-        "Wenfeng Wang",
-        "Xiaofeng Hou",
-        "Xinfeng Xia",
-        "Xinkai Wang",
-        "Mingxuan Zhang",
-        "Peng Tang",
-        "Jiacheng Liu",
-        "Chao Li"
-      ],
-      "tags": [
-        "neural network",
-        "natural language processing",
-        "rag",
-        "optimization",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850026"
-      },
-      "metrics": {
-        "citation_count": 23
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-13a795efd5113b14",
-      "title": "TIRx: A Unified Tile Primitive ML Compiler Across Heterogeneous Backends",
-      "url": "https://doi.org/10.1145/3845814.3850059",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Modern ML kernels evolve rapidly with new optimizations and hardware features. ML compiler abstractions must accommodate richer memory hierarchies, more forms of thread cooperation, and increasingly heterogeneous backends while retaining the control required for peak performance. We present TIRx, an ML compiler for GPUs and AI accelerators that exposes these ingredients through explicit interfaces. TIRx introduces an explicit…",
-      "authors": [
-        "Bohan Hou",
-        "Hongyi Henry Jin",
-        "Guanjie Wang",
-        "Shushi Hong",
-        "Jinqi Chen",
-        "Yaxing Cai",
-        "Lijie Yang",
-        "Zihao Ye",
-        "Yaoyao Ding",
-        "Ruihang Lai",
-        "Todd Mowry",
-        "Tianqi Chen"
-      ],
-      "tags": [
-        "neural network",
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Embedded Systems Design Techniques",
-        "Advanced Neural Network Applications"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850059"
-      },
-      "metrics": {
-        "citation_count": 8
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-4494ac767f8d4e42",
-      "title": "SparseDVFS: Sparsity-aware DVFS for Energy-Efficient Edge Inference",
-      "url": "https://doi.org/10.1145/3845814.3850057",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "We present SparseDVFS, a sparsity-aware DVFS technique operating at fine-grain for energy-efficient edge inference. Our key insight is that operator sparsity is a primary metric for hardware frequency modulation. Traditional model-level DVFS, on the other hand, is often too coarse-grained to capture intra-inference variations in sparsity and computational intensity, whereas fine-grained operator-level scaling suffers from pro…",
-      "authors": [
-        "Ziyang Zhang",
-        "Luca Mottola",
-        "Zheshun Wu",
-        "Jianxing Liu",
-        "Tian Wang"
-      ],
-      "tags": [
-        "neural network",
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Advanced Neural Network Applications",
-        "Low-power high-performance VLSI design"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850057"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-f79a6744d192efb8",
-      "title": "DigitsOnTurbo: Leveraging SIMD for Accelerating Large-number Arithmetic",
-      "url": "https://doi.org/10.1145/3845814.3850035",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Large-number arithmetic, widely used in scientific computing and cryptography, has seen limited adoption of single instruction, multiple data (SIMD) parallelism on modern CPUs due to the inherent dependencies in traditional algorithms. We present DigitsOnTurbo (DoT), which restructures the computation around independent, data-parallel operations, rather than vectorizing the standard algorithms, thereby leveraging the benefits…",
-      "authors": [
-        "Subhrajit Das",
-        "Abhishek Bichhawat",
-        "Yuvraj Patel"
-      ],
-      "tags": [
-        "rag",
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Cryptography and Residue Arithmetic",
-        "Numerical Methods and Algorithms"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850035"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-518f8fb782725709",
-      "title": "Vortex: Bridging Extreme Compression and Efficient LLM Inference",
-      "url": "https://doi.org/10.1145/3845814.3850063",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Artifact for Vortex: Bridging Extreme Compression and Efficient LLM Inference.",
-      "authors": [
-        "Haoxuan Shan",
-        "Cong Guo",
-        "Bowen Duan",
-        "Chiyue Wei",
-        "Feng Cheng",
-        "Yuzhe Fu",
-        "Yintao He",
-        "Hai Helen Li",
-        "Yiran Chen"
-      ],
-      "tags": [
-        "neural network",
-        "llm",
-        "optimization",
-        "Advanced Neural Network Applications",
-        "Topic Modeling"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850063"
-      },
-      "metrics": {
-        "citation_count": 2
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-0960ac2c025ff13d",
-      "title": "EdgeAgent: Orchestrating On-Device LLM inference for End-User Multi-Agent Systems on CPU-GPU Unified Memory Architectures",
-      "url": "https://doi.org/10.1145/3845814.3850072",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Emerging multi-agent LLMs demand privacy-preserving edge deployment, yet current inference systems struggle with these collaborative workflows. Specifically, the memory-bound decode phase causes severe bus contention on unified memory architectures (UMA), paralyzing naive CPU-GPU co-execution. Furthermore, speculative decoding in multi-agent workloads faces extreme variance in drafting difficulty, alternating between complex…",
-      "authors": [
-        "Yuhai Long",
-        "Yuanxin Wei",
-        "Kai Wu",
-        "Jinhui Wei",
-        "Dan Huang",
-        "Jiangsu Du"
-      ],
-      "tags": [
-        "llm",
-        "reasoning",
-        "agent",
-        "rag",
-        "optimization"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850072"
-      },
-      "metrics": {
-        "citation_count": 3
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-2a047b7243c4918d",
-      "title": "Beyond LLM Serving: Characterizing Vision-Language-Action Workloads for Embodied AI System Design",
-      "url": "https://doi.org/10.1145/3845814.3850089",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Vision-language-action (VLA) models translate multimodal observations into low-level robot actions. During robot operation, each control period sets an inference deadline, and overruns leave the robot acting on stale observations, reducing task success. Meeting this deadline motivates on-device or nearby edge execution, where a single robot requires batch-1 inference outside the design point of LLM serving systems. Although V…",
-      "authors": [
-        "SeongHun Jung",
-        "Sieun Moon",
-        "Jiyoung Jeong",
-        "Jimin Lee",
-        "Jaehyuk Huh"
-      ],
-      "tags": [
-        "neural network",
-        "llm",
-        "multimodal",
-        "diffusion",
-        "optimization"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850089"
-      },
-      "metrics": {
-        "citation_count": 8
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-6381bae7a7a04ea3",
-      "title": "Programmable Data Layouts via On-The-Fly Data Transformation",
-      "url": "https://doi.org/10.1145/3845814.3850077",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "The performance of modern computing systems is heavily bottlenecked by the widening gap between processing throughput and main memory latency, a problem exacerbated when an application's logical data access patterns misalign with the physical layout of data in memory. To address this, we propose a hardware-software co-design framework comprising the Data Transformation Language (DTL) and the Data Transformation Unit (DTU). DT…",
-      "authors": [
-        "Cole Ridge Strickler",
-        "Renato Mancuso",
-        "Manos Athanassoulis",
-        "Heechul Yun"
-      ],
-      "tags": [
-        "optimization",
-        "Parallel Computing and Optimization Techniques",
-        "Embedded Systems Design Techniques",
-        "Advanced Database Systems and Queries"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850077"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-66f1eb637a6f09ab",
-      "title": "TranSAGE: Automating Spatial Accelerator Generation for Large-Scale Transformer Models",
-      "url": "https://dl.acm.org/doi/10.1145/3845814.3850039",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Large-scale Transformers have achieved remarkable success across NLP, computer vision, and robotics, but their growing computational and memory demands challenge efficient inference. Spatial accelerators offer advantages in on-chip bandwidth and energy efficiency, yet designing them for large models remains costly and time-consuming. Existing accelerator generators typically focus on single-operation support, overlooking the…",
-      "authors": [
-        "Chi Zhang",
-        "Yi Sun",
-        "Weichuang Zhang",
-        "Quan Chen",
-        "Jieru Zhao"
-      ],
-      "tags": [
-        "neural network",
-        "llm",
-        "computer vision",
-        "nlp",
-        "transformer"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850039"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-3a0dcea7a7dbdcb0",
-      "title": "safeL4: Rethinking Safe-Language-Based Single Address Space Microkernels",
-      "url": "https://doi.org/10.1145/3845814.3850085",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Microkernels provide good features such as high security, safety, and flexibility, but their reliance on hardware-based isolation leads to heavy performance overhead, limiting their widespread adoption. Although constructing single-address-space microkernels based on safe language-based isolation is a promising approach to addressing the performance issue, this approach still faces challenges in maintaining the principle of m…",
-      "authors": [
-        "Zheyuan Xu",
-        "Xiaobei Zhang",
-        "Zihan Li",
-        "Zekai Nie",
-        "Guangtao Zhu",
-        "Zhuang Lu",
-        "Qianying Zhang",
-        "Zhao Shijun",
-        "Haibo Chen",
-        "Rui Hou"
-      ],
-      "tags": [
-        "rag",
-        "optimization",
-        "Security and Verification in Computing",
-        "Logic, programming, and type systems",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850085"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-095f949bb6ae64e0",
-      "title": "KAIROS: Stateful, Context-Aware Power-Efficient Agentic Inference Serving",
-      "url": "https://doi.org/10.1145/3845814.3850050",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Power has become a central bottleneck for AI inference. This problem is becoming more urgent as agentic AI emerges as a major workload class, yet prior power-management techniques focus almost entirely on single-turn LLM serving. Our analysis shows that agentic serving behaves fundamentally differently: each request carries long-lived context that evolves across tool-interleaved turns, and lowering GPU frequency can push the…",
-      "authors": [
-        "Yichao Yuan",
-        "Mosharaf Chowdhury",
-        "Nishil Talati"
-      ],
-      "tags": [
-        "llm",
-        "agent",
-        "rag",
-        "optimization",
-        "Parallel Computing and Optimization Techniques"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850050"
-      },
-      "metrics": {
-        "citation_count": 11
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-2642aa211f0945ae",
-      "title": "Finding Performance Regressions in GPU Compilers",
-      "url": "https://doi.org/10.1145/3845814.3850066",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-04-10T00:00:00+00:00",
-      "summary": "Graphics Processing Units (GPUs) accelerate many modern computationally intensive workloads, and achieving high performance on them depends heavily on sophisticated GPU compiler optimizations. However, even small changes in GPU compiler optimization heuristics or code-generation decisions can silently introduce severe performance regressions without causing crashes or wrong outputs. These regressions are notoriously difficult…",
-      "authors": [
-        "Wai Kin Wong",
-        "Dongwei Xiao",
-        "Ping Fan Ke",
-        "Fengwei Zhang",
-        "Shuai Wang"
-      ],
-      "tags": [
-        "optimization",
-        "Software Testing and Debugging Techniques",
-        "Parallel Computing and Optimization Techniques",
-        "Software System Performance and Reliability"
-      ],
-      "external_ids": {
-        "doi": "10.1145/3845814.3850066"
-      },
-      "metrics": {
-        "citation_count": 1
-      },
-      "pdf_url": null
-    },
-    {
-      "id": "paper-d00de213320ed357",
-      "title": "Flourishing in Mothers Caring for Young Children With ASD (Autism Spectrum Disorder): A Phenomenological Study",
-      "url": "https://doi.org/10.65696/001c.177095",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-03-02T00:00:00+00:00",
-      "summary": "The challenges and obstacles involved in caring for a child with ASD may alter previously established life arrangements and expectations. On the other hand, mothers are expected to attain flourishing while providing care for the children. This study aims to explore the flourishing of mothers who care for young children with ASD. This study employed a qualitative phenomenological approach. The seven participants were mothers o…",
-      "authors": [
-        "Henny Puji Astuti",
-        "Primatia Yogi Wulandari",
-        "Dewi Retno Suminar"
-      ],
-      "tags": [
-        "Family and Disability Support Research",
-        "Nursing care and research",
-        "Family Caregiving in Mental Illness"
-      ],
-      "external_ids": {
-        "doi": "10.65696/001c.177095"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://najp.us/article/177095.pdf"
-    },
-    {
-      "id": "paper-688057eb84065db6",
-      "title": "Deep Operator Learning-Based Prediction of Primal and Dual Variables in AC Optimal Power Flow",
-      "url": "https://doi.org/10.30511/pcdp.2026.2096254.1104",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "This paper proposes a deep operator learning framework for fast and accurate prediction of both primal and dual variables in alternating-current optimal power flow (AC-OPF). Unlike conventional neural-network surrogates that learn a fixed input--output mapping and often ignore dual information, the proposed method is designed to approximate the underlying operator that maps varying system operating conditions to optimal OPF s…",
-      "authors": [
-        "Reza Mohammad Yousefi",
-        "Ahmad Dobakhshari"
-      ],
-      "tags": [
-        "optimization",
-        "Optimal Power Flow Distribution",
-        "Electric Power System Optimization",
-        "Power System Optimization and Stability"
-      ],
-      "external_ids": {
-        "doi": "10.30511/pcdp.2026.2096254.1104"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://pcdp.qut.ac.ir/article_741494_7553cd63e9fca4635a478a6205f33f1e.pdf"
-    },
-    {
-      "id": "paper-e78a08cb120db041",
-      "title": "Behavioral modeling and control strategies for rumor-induced customer dynamics on digital platforms",
-      "url": "https://doi.org/10.22067/ijnao.2026.96859.1794",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "This paper proposes a compartmental mathematical model to analyze rumor-induced behavioral dynamics among customers on digital platforms. The customer population is divided into three groups potential, hesitant, and loyal and the model captures how misinformation drives transitions between these states. The positivity and boundedness of solutions are established, and the basic reproduction number $\\mathcal{R}_0$ is derived vi…",
-      "authors": [
-        "Salaheddine Belhdid",
-        "Habib Hassouni",
-        "Oumaima Aarabate",
-        "Omar Balatif"
-      ],
-      "tags": [
-        "Mathematical and Theoretical Epidemiology and Ecology Models",
-        "Complex Network Analysis Techniques",
-        "Misinformation and Its Impacts"
-      ],
-      "external_ids": {
-        "doi": "10.22067/ijnao.2026.96859.1794"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://ijnao.um.ac.ir/article_48568_66a72fbbe1010b70ddbfc8bc8b9da17a.pdf"
-    },
-    {
-      "id": "paper-99e18239bfbd692a",
-      "title": "The Relationship between Classroom Justice, EFL Female Students' Attitudes toward Empowerment, and Their Self-esteem",
-      "url": "https://doi.org/10.48311/lrr/lrr.2025.90430.0",
-      "source": "OpenAlex",
-      "sources": [
-        "OpenAlex"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "This study investigated the relationships between self-esteem, empowerment attitudes, and perceptions of classroom justice among EFL (English as a Foreign Language) learners. Relative stratified sampling was used to choose the 329 participants that make up the research sample. The Cronbach’s alpha was used to assess the reliability of questionnaire. This study used path analysis within the framework of structural equations, u…",
-      "authors": [
-        "Görsev Bafrali",
-        "Zahra Talebı Ghahremanlouy Olya"
-      ],
-      "tags": [
-        "EFL/ESL Teaching and Learning",
-        "Educational Environments and Student Outcomes",
-        "Education, Achievement, and Giftedness"
-      ],
-      "external_ids": {
-        "doi": "10.48311/lrr/lrr.2025.90430.0"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://lrr.modares.ac.ir/article_27641_c447dec4c6828275655416d3ceebc18f.pdf"
-    },
     {
       "id": "paper-0eb0f3d363eb2d12",
       "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
@@ -1997,36 +99,6 @@
       ],
       "external_ids": {
         "arxiv": "2612.37752"
-      }
-    },
-    {
-      "id": "paper-12836b6441061e67",
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-      "url": "https://arxiv.org/abs/2612.37744v1",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "published": "2026-12-22T18:59:11+00:00",
-      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nes…",
-      "authors": [
-        "Chongjun Tu",
-        "Wei Cheng",
-        "Peng Ye",
-        "Yicheng Rong",
-        "Gang Yu",
-        "Difan Zou",
-        "Tao Chen"
-      ],
-      "tags": [
-        "multimodal",
-        "reasoning",
-        "rag",
-        "cs.LG",
-        "cs.CV"
-      ],
-      "external_ids": {
-        "arxiv": "2612.37744"
       }
     },
     {
@@ -3605,43 +1677,6 @@
       }
     },
     {
-      "id": "paper-324c91f11d2d5862",
-      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-      "url": "https://arxiv.org/abs/2612.37522v1",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "published": "2026-12-22T17:21:49+00:00",
-      "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning m…",
-      "authors": [
-        "Douyu Wu",
-        "Yinghua Hong",
-        "Gengxiong Zhuang",
-        "Zhixu Yue",
-        "Zhiyuan Zhu",
-        "Hong-Wei Ding",
-        "Ji Wu",
-        "Xirui Li",
-        "Shu Han",
-        "Fengyuan Yang",
-        "Jinli Liao",
-        "Luying Huang",
-        "Qingqiu Huang",
-        "Tong Wu",
-        "Gui-Song Xia",
-        "Xiaoqing Ye"
-      ],
-      "tags": [
-        "agent",
-        "rag",
-        "cs.RO"
-      ],
-      "external_ids": {
-        "arxiv": "2612.37522"
-      }
-    },
-    {
       "id": "paper-edd17c92538164fc",
       "title": "A Goal-Driven Agentic AI Framework for Autonomous Partial Wave Analysis",
       "url": "https://arxiv.org/abs/2612.37520v1",
@@ -3665,39 +1700,6 @@
       ],
       "external_ids": {
         "arxiv": "2612.37520"
-      }
-    },
-    {
-      "id": "paper-8349487fcdb5beb8",
-      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
-      "url": "https://arxiv.org/abs/2612.37516v1",
-      "source": "arXiv",
-      "sources": [
-        "arXiv"
-      ],
-      "published": "2026-12-22T17:18:34+00:00",
-      "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchma…",
-      "authors": [
-        "Xingwu Zhang",
-        "Jingyi Zhang",
-        "Yuxi Wei",
-        "Fan Feng",
-        "Duanyang Du",
-        "Changxu Wei",
-        "Zhiyu Zheng",
-        "Dongzhou Cheng",
-        "Xiaojuan Qi",
-        "Jiangning Zhang",
-        "Jiaxing Huang"
-      ],
-      "tags": [
-        "agent",
-        "foundation model",
-        "cs.RO",
-        "cs.CV"
-      ],
-      "external_ids": {
-        "arxiv": "2612.37516"
       }
     },
     {
@@ -5002,6 +3004,1819 @@
       "external_ids": {
         "arxiv": "2612.37317"
       }
+    },
+    {
+      "id": "paper-96af09a61ef4a629",
+      "title": "Multi-BF: Multi-candidate Beyond-View Vectorized Map Generation",
+      "url": "https://arxiv.org/abs/2612.37314v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:37:02+00:00",
+      "summary": "Safe navigation for autonomous driving requires High Definition (HD) maps, representations of the environment that demand high human and data costs during their creation, maintenance and scalability. Recently, learning-based methods provide a less computationally expensive alternative, generating accurate maps through onboard sensor measurements. However, their predictions are restricted to the range of view of the platform,…",
+      "authors": [
+        "Clara Gomez",
+        "Alberto Jaenal",
+        "Jorge Villagra"
+      ],
+      "tags": [
+        "cs.RO",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37314"
+      }
+    },
+    {
+      "id": "paper-4d182757b318d39f",
+      "title": "Defending Against Partial-Label Backdoor Attacks via Feature Regularization and Label Confusion",
+      "url": "https://arxiv.org/abs/2612.37313v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:37:01+00:00",
+      "summary": "Partial-label learning (PLL) is an important weakly supervised learning paradigm that allows each training example to be equipped with a set of candidate labels where only one is the true label. In practice, the PLL training datasets are often crawled from the Internet, making them inevitably exposed to backdoor attacks, where adversaries can poison training samples with maliciously crafted triggers to manipulate the learned…",
+      "authors": [
+        "Hao Wei",
+        "Haoran Xu",
+        "Zhifang Zhang",
+        "Yuena Lin",
+        "Gengyu Lyu",
+        "Shaofu Yang",
+        "Lei Feng"
+      ],
+      "tags": [
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37313"
+      }
+    },
+    {
+      "id": "paper-739abc9b4e5d654d",
+      "title": "Invalid Depth Is Not Missing Depth",
+      "url": "https://arxiv.org/abs/2612.37311v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:35:51+00:00",
+      "summary": "A missing depth measurement is not a measurement of zero. Common RGB-D pipelines for unseen object instance segmentation encode invalid pixels as XYZ=(0,0,0), placing them at the optical centre. On OCID and OSD, 11-24% of pixels lack depth, whereas the synthetic training data are complete. Controlled interventions within frozen checkpoints show that invalid-depth handling can confound robustness comparisons. In UCN with valid…",
+      "authors": [
+        "Yucheng Xiao",
+        "Tinghe Zhang",
+        "Haojia Xiang",
+        "Shilei Chen",
+        "Jiaxing Li",
+        "Jiaheng Chen"
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37311"
+      }
+    },
+    {
+      "id": "paper-47ac0d570d5c659f",
+      "title": "Ego4Wrist: What the Wrist Sees from Egocentric Videos",
+      "url": "https://arxiv.org/abs/2612.37306v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:33:30+00:00",
+      "summary": "Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies. However, despite the growing availability of human egocentric videos for manipulation learning, most are captured from head-mounted cameras, leaving wrist-view videos comparatively scarce. To address this gap, we propose Ego4Wrist, a framework that leverages head-mounted egocentric…",
+      "authors": [
+        "Tomoya Kaichi",
+        "Daichi Yashima",
+        "Ryosuke Watanabe",
+        "Koki Seno",
+        "Komei Sugiura",
+        "Jeffrey Ichnowski"
+      ],
+      "tags": [
+        "diffusion",
+        "rag",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37306"
+      }
+    },
+    {
+      "id": "paper-2cfff80691ecbffa",
+      "title": "Provenance-Verified Training Signals for Executable Table Reasoning",
+      "url": "https://arxiv.org/abs/2612.37298v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:31:57+00:00",
+      "summary": "Executable program generation provides a verifiable approach to table reasoning, where models produce programs whose executions yield final answers. However, existing answer-only supervision verifies only execution outcomes and treats all answer-correct programs equally, even when they rely on different table evidence. We argue that execution correctness alone does not fully characterize a successfully verified program and in…",
+      "authors": [
+        "Qi Hao",
+        "Mingyu Lu",
+        "Pengyang"
+      ],
+      "tags": [
+        "reasoning",
+        "rag",
+        "optimization",
+        "cs.CL"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37298"
+      }
+    },
+    {
+      "id": "paper-b5653f13e94b156d",
+      "title": "LLMs as Trustors: Trustworthiness Evaluation and Task Delegation in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.37295v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:31:12+00:00",
+      "summary": "LLM-based agents increasingly act as trustors in hybrid multi-agent systems, delegating tasks to humans and other agents. According to the socio-cognitive model of trust, task delegation should depend on the trustee's competence and willingness, which form its trustworthiness, and on the adequacy of the context, which can affect delegation although it is not a characteristic of the trustee. We present two studies examining wh…",
+      "authors": [
+        "Filippo Cantucci",
+        "Rino Falcone"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "agent",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37295"
+      }
+    },
+    {
+      "id": "paper-c651e65194076d58",
+      "title": "When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?",
+      "url": "https://arxiv.org/abs/2612.37294v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:30:21+00:00",
+      "summary": "A masked diffusion model can confidently restore its own bug after remasking. When does blocking that copy repair code, and when do local edits repay a shorter retry? Choosing positions before penalizing copies gives an exact switch threshold at commitment and tight bounds of $k+1$ parallel or $2^k$ sequential trajectories for $k$ sites ($2T$ when penalty coupling shifts one target's priority over $T$ rounds). The parallel bo…",
+      "authors": [
+        "Chang Wu",
+        "Junfeng Wu",
+        "Hengrong Han",
+        "Rui Zhang"
+      ],
+      "tags": [
+        "diffusion",
+        "rag",
+        "cs.CL",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37294"
+      }
+    },
+    {
+      "id": "paper-b86808d1a53f1799",
+      "title": "Error analysis of PINNs for HJB equations via forward-backward splitting",
+      "url": "https://arxiv.org/abs/2612.37292v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:30:11+00:00",
+      "summary": "We combine physics-informed neural networks (PINNs) with forward-backward (FB) splitting to solve Hamilton--Jacobi--Bellman (HJB) equations in stochastic optimal control. We establish consistency using universal approximation in weighted Sobolev spaces and derive quantitative rates assuming spectral Barron regularity. Under suitable ellipticity and regularity conditions, we obtain $L^2$-stability estimates bounding the approx…",
+      "authors": [
+        "Samuele Cipriani",
+        "Philipp Schmocker"
+      ],
+      "tags": [
+        "neural network",
+        "llm",
+        "optimization",
+        "math.OC",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37292"
+      }
+    },
+    {
+      "id": "paper-4f67f1054dcc092f",
+      "title": "ORGANIC-BO: Learning a Non-Additive Coupling-Graph Representation of the Search Space for Chemical Reaction Planning",
+      "url": "https://arxiv.org/abs/2612.37281v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:23:48+00:00",
+      "summary": "Incorporating semantic priors and predictive pseudo-labels into Bayesian optimization (BO), as in ChemBOMAS, helps accelerate chemical reaction planning under limited budgets. Although its tree partition implicitly captures non-additive dependencies, it lacks an explicit, revisable representation of pairing-level interactions, where specific variable combinations exhibit synergy or antagonism beyond individual effects. To lea…",
+      "authors": [
+        "Yuhanqiu He",
+        "Xianwei Wu",
+        "Yuexiao Wang",
+        "Haowen Wang",
+        "Longhan Zhang",
+        "Yao Yang",
+        "Jing Jiang"
+      ],
+      "tags": [
+        "rag",
+        "optimization",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37281"
+      }
+    },
+    {
+      "id": "paper-7fc067405f634d09",
+      "title": "When Does Physical Information Help Learning? Minimax Rates for Regression under an Approximate Physical Law",
+      "url": "https://arxiv.org/abs/2612.37278v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:22:22+00:00",
+      "summary": "We consider the problem of estimating a regression function from the observations contaminated by random noise when the function satisfies a known linear physical law only approximately. Our estimator is based on physics-informed kernel ridge regression (PI-KRR), where the squared residual of the law is added to the objective of kernel ridge regression. We derive non-asymptotic upper bounds for the expected squared prediction…",
+      "authors": [
+        "Davit Gogolashvili"
+      ],
+      "tags": [
+        "stat.ML",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37278"
+      }
+    },
+    {
+      "id": "paper-38f7b0fa189fa8bc",
+      "title": "SERA-D: Mapping Canopy Height Change Directly from Sentinel Time Series",
+      "url": "https://arxiv.org/abs/2612.37275v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:20:07+00:00",
+      "summary": "Monitoring forest growth and disturbances is essential for carbon accounting and forest management. Most products derived from satellite imagery map tree cover loss as a binary label at 10 to 30 m resolution. They largely miss small disturbances and do not capture vertical growth. Other products compare canopy height maps predicted at different dates, but this approach is often affected by noise in the individual predictions.…",
+      "authors": [
+        "Thomas Boudras",
+        "Ibrahim Fayad",
+        "Jean-Pierre Wigneron",
+        "Rasmus Fensholt",
+        "Martin Brandt",
+        "Ke Huang",
+        "Philippe Ciais"
+      ],
+      "tags": [
+        "deep learning",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37275"
+      }
+    },
+    {
+      "id": "paper-45619af59312f778",
+      "title": "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking",
+      "url": "https://arxiv.org/abs/2612.37273v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:19:16+00:00",
+      "summary": "In embodied visual tracking (EVT), robots reason over scenes, target history, and actions to follow a language-specified person amid occlusions and distractors. Textual chain-of-thought (CoT) supports such reasoning at a decoding cost; compact localization or target-selection outputs lack intermediate semantic supervision. We present LatentTrack, a structured latent CoT framework that represents scene analysis, history summar…",
+      "authors": [
+        "Yuan Tang",
+        "Kaiwen Zhang",
+        "Chonglin Sun",
+        "Haibo Yang"
+      ],
+      "tags": [
+        "reasoning",
+        "alignment",
+        "cs.CV",
+        "cs.AI",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37273"
+      }
+    },
+    {
+      "id": "paper-4d09010b312e3887",
+      "title": "Beyond i.i.d. Streams: Exploiting Label Persistence in Test-Time Adaptation of Vision-Language Models",
+      "url": "https://arxiv.org/abs/2612.37250v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:11:48+00:00",
+      "summary": "Test-time adaptation (TTA) enables vision-language models such as CLIP to adapt to distribution shifts using unlabelled test images. Recent training-free adapters update their state after each image but are typically evaluated on i.i.d. streams, obtained by shuffling the test set. Test images need not arrive in a random order, and consecutive images can share a label, a property we call label persistence. To exploit this stru…",
+      "authors": [
+        "Meghna P Ayyar",
+        "Jenny Benois-Pineau",
+        "Akka Zemmari"
+      ],
+      "tags": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37250"
+      }
+    },
+    {
+      "id": "paper-4e427ca65590b82e",
+      "title": "What Do MRI Pixels Add to Vestibular Schwannoma Growth Prediction? Paired Tests of Image Content and Growth Labels",
+      "url": "https://arxiv.org/abs/2612.37247v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:10:58+00:00",
+      "summary": "A convolutional network can alter a growth forecast with blank inputs. What does MRI add? Given released vestibular schwannoma masks, we fitted separate models for UCSD (115 pretreatment intervals, 63 patients) and MC-RC2 (82 surveillance intervals, 36 patients). Earlier five-fold image model evaluations covered all 99 patients and 73 others later reserved for validation or testing and excluded here. For each growth definitio…",
+      "authors": [
+        "May Mei"
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37247"
+      }
+    },
+    {
+      "id": "paper-431c13a73fe18585",
+      "title": "Theory-Improved Simulation-Based Inference: Calculate What You Can, Learn the Rest",
+      "url": "https://arxiv.org/abs/2612.37245v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:10:34+00:00",
+      "summary": "Simulation-based inference uses simulated experiments to determine which values of a model's parameters are consistent with measured data. A neural network may learn the combined effect of several physical processes and the detector response. Improving the calculation of one process can then require new simulations and retraining. We develop a theory-improved version of simulation-based inference (TI-SBI), where the physical…",
+      "authors": [
+        "Vishal Ngairangbam",
+        "Michael Spannowsky"
+      ],
+      "tags": [
+        "neural network",
+        "rag",
+        "hep-ph",
+        "astro-ph.CO",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37245"
+      }
+    },
+    {
+      "id": "paper-ef1deba3f84e8591",
+      "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+      "url": "https://arxiv.org/abs/2612.37237v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:06:43+00:00",
+      "summary": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect hints of emergence. We built…",
+      "authors": [
+        "Kristofher Sergio Muñoz Rojas",
+        "Sergio Francisco Aguilera Marinovic",
+        "Enrique Antonio Lorca Ponce"
+      ],
+      "tags": [
+        "agent",
+        "cs.RO",
+        "cs.LG",
+        "cs.NE"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37237"
+      }
+    },
+    {
+      "id": "paper-949e6104a567e11d",
+      "title": "Diagnosing Target Preservation for Reliable MLLM-Based Referring Video Object Segmentation",
+      "url": "https://arxiv.org/abs/2612.37236v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:05:02+00:00",
+      "summary": "Referring video object segmentation requires identifying a language-specified target and preserving its identity throughout a video. However, mean segmentation accuracy alone provides limited insight into system reliability and the sources of failure. In this work, we investigate target preservation in a multimodal large language model-based pipeline by tracing frame-level proposals, reference masks, and propagated prediction…",
+      "authors": [
+        "Jiyuan Xu",
+        "Jiahao Nie",
+        "Shuai Chen",
+        "Shuting He"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "multimodal",
+        "rag",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37236"
+      }
+    },
+    {
+      "id": "paper-83f1a1068467cbf0",
+      "title": "StreamingRUA: Physical Choices Are All You Need for Streaming Robot-Use Agents",
+      "url": "https://arxiv.org/abs/2612.37232v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T15:01:18+00:00",
+      "summary": "A streaming robot-use agent moves while its large language model (LLM) is still deciding what to do. Because of model latency, the motion comes before the answer and uses up the robot's ability to carry the answer out. We ask which future requests stay within its power. Under a fixed reporting protocol, the sets of requests that one policy can keep achievable, the robot's physical choices, determine the best guaranteed succes…",
+      "authors": [
+        "Ruotong Wang"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "agent",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37232"
+      }
+    },
+    {
+      "id": "paper-9e70b8c858535262",
+      "title": "A Big BARK for a TinyDog: Kinematic Instinct for Locomotion and Recovery",
+      "url": "https://arxiv.org/abs/2612.37229v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:59:40+00:00",
+      "summary": "We present BARK (Barlow Alignment and Rank Regularization for Joint Kinematics), a recurrent locomotion policy for TinyDog, a 12-degree-of-freedom quadruped that uses joint position feedback from encoders as its only source of measured robot state. We call the capability it targets kinematic instinct: inferring foot contact, body attitude, and ground height from joint-motion history without inertial, force, or exteroceptive s…",
+      "authors": [
+        "Jordan Dowdy",
+        "Nicolas Kosanovic",
+        "Jean Chagas Vaz"
+      ],
+      "tags": [
+        "alignment",
+        "cs.RO",
+        "cs.LG",
+        "eess.SY"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37229"
+      }
+    },
+    {
+      "id": "paper-835fd51aab4753fa",
+      "title": "World Before Pixels: Agentic Physical Simulation for Text-to-Video Synthesis",
+      "url": "https://arxiv.org/abs/2612.37228v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:58:56+00:00",
+      "summary": "Generative text-to-video synthesis has achieved striking visual realism, yet current models still struggle to ensure that scene geometry supports the requested interaction and that the resulting motion follows physical laws. Faithfully modeling the world requires understanding not only visual appearance, but also object geometry and material properties, physical states and interactions, and the causal dynamics that govern how…",
+      "authors": [
+        "Ziyi Liu",
+        "Bingrui Gong",
+        "Yizao Tang",
+        "Xuxuan He",
+        "Jingrui Xing",
+        "Baoquan Chen",
+        "Xingyu Ni",
+        "Mengyu Chu"
+      ],
+      "tags": [
+        "agent",
+        "cs.AI",
+        "cs.GR"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37228"
+      }
+    },
+    {
+      "id": "paper-b3d030f5b8941f6d",
+      "title": "Learning to Generalize across Visual Domains for Vision-Language-Action Models",
+      "url": "https://arxiv.org/abs/2612.37227v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:58:37+00:00",
+      "summary": "While Vision-Language-Action (VLA) models excel at mapping multimodal inputs to complex robotic actions within their training distributions, their success drops sharply under novel visual shifts (e.g., altered lighting or shifted camera poses), where fine-tuning requires costly target-domain data or gradient updates that hinder rapid deployment. To address this, we present COMET, a COndition-aware METa-learning framework that…",
+      "authors": [
+        "Haoyu Zhang",
+        "Yiyang Chen",
+        "Yuwei Wu",
+        "Mingyang Gao",
+        "Guoxi Zhang",
+        "Xilin Wang",
+        "Zhi Gao",
+        "Jin Chen",
+        "Yunde Jia",
+        "Lifeng Fan"
+      ],
+      "tags": [
+        "multimodal",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37227"
+      }
+    },
+    {
+      "id": "paper-40d449ce010cb3a9",
+      "title": "Agentic Robotic Ultrasound with an LLM Coding Agent",
+      "url": "https://arxiv.org/abs/2612.37225v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:58:20+00:00",
+      "summary": "Autonomous robotic ultrasound has relied on organ-specific imitation-learning policies or predesigned scan procedures, so data collection and training, or procedure design, must be repeated whenever the target organ or examination purpose changes. This paper proposes agentic robotic ultrasound, in which a large language model (LLM) coding agent writes the control code itself, instead of calling prepared tools, and scans auton…",
+      "authors": [
+        "Joonho Seo",
+        "Seongbo Shim",
+        "Deokgi Jeong"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "agent",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37225"
+      }
+    },
+    {
+      "id": "paper-f88411d7107c9dde",
+      "title": "vFedBench: An Auditable Manipulation-Resistant Leaderboard for Image-to-Video Models",
+      "url": "https://arxiv.org/abs/2612.37224v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:57:31+00:00",
+      "summary": "Image-to-video generation is now a commercial product category, yet the leaderboards that rank these models remain easy to game and hard to interpret: public prompt suites leak into training data, and centralized human arenas can be cherry-picked or quietly steered. We introduce vFedBench, a federated, auditable image-to-video benchmark, in which independent institutions generate private test items from a shared seeded prompt…",
+      "authors": [
+        "Shashank Agnihotri",
+        "João Alves Ribeiro",
+        "Christian Nielsen-Garcia",
+        "Ada Görgün",
+        "Tong Liu",
+        "Mahmoud Al-Zaitoun",
+        "Jiahao Wang",
+        "Zaiqian Chen",
+        "Ruchika Gupta",
+        "Gerard de Melo",
+        "Marco Cipriano",
+        "Jonas Fischer",
+        "Umut Kaan Kavaklı",
+        "Luchao Qi",
+        "Amr Ramadan Aly",
+        "Matthaeus Wolff",
+        "Mohammadreza Salehi",
+        "Kai Wittenmayer",
+        "Gengyuan Zhang",
+        "Mohamed Ashfaq Anwerdeen",
+        "Dhimitrios Duka",
+        "Yimu Wang",
+        "Yilun Liu",
+        "Emad Bahrami",
+        "Rita Torres Sousa",
+        "Andreea Iana",
+        "Lorena Stracke",
+        "Steffen Jung",
+        "Zerui Cheng",
+        "Janis Keuper",
+        "Micah Goldblum",
+        "Margret Keuper",
+        "Ruben Wolff"
+      ],
+      "tags": [
+        "rag",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37224"
+      }
+    },
+    {
+      "id": "paper-4e9a985d5aff76df",
+      "title": "Measuring and Improving Drawing Abilities in Vision-Language Models through the Lens of Human Cognition",
+      "url": "https://arxiv.org/abs/2612.37223v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:57:16+00:00",
+      "summary": "Alongside language, drawing is a fundamental means by which humans communicate ideas and reason visually. Despite growing interest in giving AI systems this capability, what it means for a model to draw remains poorly defined. Existing methods focus on individual drawing tasks, leaving open whether AI systems can acquire general-purpose drawing abilities. Building on research in human cognition, we introduce a unified drawing…",
+      "authors": [
+        "Marco Cipriano",
+        "Hannah Gao",
+        "Idan Shenfeld",
+        "Gerard de Melo",
+        "Antonio Torralba",
+        "Yael Vinker"
+      ],
+      "tags": [
+        "reasoning",
+        "rag",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37223"
+      }
+    },
+    {
+      "id": "paper-230e69873e58615d",
+      "title": "InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification",
+      "url": "https://arxiv.org/abs/2612.37219v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:56:00+00:00",
+      "summary": "Vision-language-action (VLA) models have been widely adopted for robotic manipulation, yet processing large numbers of visual tokens incurs substantial computational overhead. Visual token pruning offers a promising approach to improving inference efficiency. \\rev{Beyond reducing token count, efficient VLA inference requires maximizing information gain for action prediction under constrained visual token budgets.} In this pap…",
+      "authors": [
+        "Wei Yao",
+        "Jing Xia",
+        "Ziwei Wang",
+        "Chuyao Wang",
+        "Shiyan Hu"
+      ],
+      "tags": [
+        "alignment",
+        "rag",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37219"
+      }
+    },
+    {
+      "id": "paper-62aea7a80b47ad87",
+      "title": "Mutation Testing for Assessing RAG Pipeline Reliability: The System Prompt as the Primary Grounding Mechanism",
+      "url": "https://arxiv.org/abs/2612.37218v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:54:35+00:00",
+      "summary": "Retrieval-Augmented Generation (RAG) systems are increasingly deployed in production environments; however, systematic methods for testing their reliability remain underdeveloped. This work adapts mutation testing to RAG pipelines by defining a set of operators across four stages: retrieval, context assembly, generation configuration, and query formulation. The approach is evaluated on a deployed heritage RAG system encompass…",
+      "authors": [
+        "Yahya Momtaz",
+        "Massimo Brescia",
+        "Adriano Ettari"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "rag",
+        "cs.IR",
+        "cs.SE"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37218"
+      }
+    },
+    {
+      "id": "paper-54edc254a89dff2f",
+      "title": "CER: Generative Referring Expression Grounding as Compositional Evidence-Guided Ranking",
+      "url": "https://arxiv.org/abs/2612.37216v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:52:46+00:00",
+      "summary": "Referring expression comprehension localizes the image region that jointly satisfies a natural-language description. Existing proposal-based visual grounding methods typically feed the complete expression together with all candidate regions into a vision-language model and compress each candidate into a single matching score. When the expression contains multiple interdependent conditions, however, these conditions compete wi…",
+      "authors": [
+        "Jiaqi Wu",
+        "Jianhua Liu",
+        "Kangqing Shen",
+        "Lixu Wang",
+        "Chengxi Hu",
+        "Liming Wu",
+        "Jing Liu"
+      ],
+      "tags": [
+        "llm",
+        "reasoning",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37216"
+      }
+    },
+    {
+      "id": "paper-692be92e05a1c82e",
+      "title": "What Transformer FFNs Never See: Theory, Diagnosis, and Lightweight Remediation",
+      "url": "https://arxiv.org/abs/2612.37213v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:51:21+00:00",
+      "summary": "In Transformer attention, distinct weight vectors can yield the same aggregated representation. When the value matrix has rank at most n-2, routes with different dominant source tokens collide on a positive-measure set, a condition met by over 97% of BERT-Base attention heads. The feed-forward layer then receives identical inputs and must produce identical outputs, which limits computation that depends on the attention source…",
+      "authors": [
+        "Tinghe Zhang",
+        "Yucheng Xiao",
+        "Alex Lamb"
+      ],
+      "tags": [
+        "transformer",
+        "reasoning",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37213"
+      }
+    },
+    {
+      "id": "paper-ef3596ffa076a0ad",
+      "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+      "url": "https://arxiv.org/abs/2612.37206v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:46:22+00:00",
+      "summary": "Latent world models can plan directly from image goals, yet their objective remains Markovian and memoryless: it measures only the predicted distance to the goal and keeps no record of what the controller has already tried. When model mismatch, non-convex latent geometry, or multi-branch scale asymmetries prevent a plan from making progress, replanning from nearly the same state minimizes the same cost and reproduces the fail…",
+      "authors": [
+        "Chen Lin",
+        "Hongwei Wang",
+        "Yiyang Tu",
+        "Jiacheng Zhou",
+        "Shuangkang Fang",
+        "Bin Li"
+      ],
+      "tags": [
+        "rag",
+        "cs.RO",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37206"
+      }
+    },
+    {
+      "id": "paper-79983b9e61b9f7b5",
+      "title": "Mi:dm K 3.0 Pro: From Intelligence to Action - Efficient AI for Korean Enterprises",
+      "url": "https://arxiv.org/abs/2612.37199v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:43:18+00:00",
+      "summary": "KT develops Mi:dm K 3.0 Pro as a foundation model for solving complex problems and carrying out practical tasks in Korean. Building on Mi:dm K 2.5 Pro, released in March 2026, we revise the model architecture, training data, training methods, and inference stack. We focus on domain-specific knowledge in Korean, reasoning on difficult problems, long-context understanding, and agentic capabilities. With a context window of up t…",
+      "authors": [
+        "AX Future Technology Institute"
+      ],
+      "tags": [
+        "reasoning",
+        "agent",
+        "foundation model",
+        "optimization",
+        "cs.CL"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37199"
+      }
+    },
+    {
+      "id": "paper-5ea258ffbc48cc9f",
+      "title": "3D-Forensics: Spectral Detection of NeRF and 3D Gaussian Splatting Synthesis",
+      "url": "https://arxiv.org/abs/2612.37198v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:42:27+00:00",
+      "summary": "Recent advances in 3D scene synthesis based on Neural Radiance Fields (NeRF) and 3D Gaussian Splatting (3DGS) raise concerns about their potential misuse in fraudulent operations, such as deepfake crimes involving photorealistic yet malicious face swapping and scene manipulation. To counter this threat, we first ask whether rendered imagery carries an intrinsic spectral characteristic that separates it from camera-captured ph…",
+      "authors": [
+        "Suhyeon Ha",
+        "Woobin Im",
+        "Woo Jae Kim",
+        "Joonsung Jeon",
+        "Sooel Son",
+        "Sung-eui Yoon"
+      ],
+      "tags": [
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37198"
+      }
+    },
+    {
+      "id": "paper-40e5ed827cc865cd",
+      "title": "HI-OPD: Hindsight-Informed On-Policy Distillation for Long-Horizon LLM Agent",
+      "url": "https://arxiv.org/abs/2612.37194v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:41:12+00:00",
+      "summary": "On long-horizon tasks, large language model (LLM) agents solve complex workflows across many turns, but high inference latency and cost motivate transferring this capability from large models to smaller models. On-policy distillation (OPD) performs well in this setting by feeding a student's context to a teacher for dense token-level supervision. OPD faces two limitations: (i) unconditional alignment with the teacher restrict…",
+      "authors": [
+        "Yufei Chen",
+        "Yukun Zhao",
+        "Lingyong Yan",
+        "Shuaiqiang Wang",
+        "Dawei Yin",
+        "Pengjie Ren",
+        "Zhumin Chen",
+        "Maarten de Rijke",
+        "Zhaochun Ren"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "reinforcement learning",
+        "agent",
+        "alignment"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37194"
+      }
+    },
+    {
+      "id": "paper-10a2f8513c6bffb4",
+      "title": "Hybrid AI Platform for Automated Grading of Handwritten Mathematical Solutions",
+      "url": "https://arxiv.org/abs/2612.37190v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:40:04+00:00",
+      "summary": "Automated grading of handwritten mathematical solutions remains a challenging task due to the complexity of recognizing and evaluating unstructured responses. This paper presents the development and validation of a hybrid AI platform that integrates image preprocessing, LLM-based criteria generation, and an AI grader capable of assigning partial scores without using reference solutions. Experimental evaluation on 192 solution…",
+      "authors": [
+        "Maxim Pugachev",
+        "Kristina Popova",
+        "Ilya Karsakov",
+        "Mikhail Semenov"
+      ],
+      "tags": [
+        "llm",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37190"
+      }
+    },
+    {
+      "id": "paper-318060fbbe18485f",
+      "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+      "url": "https://arxiv.org/abs/2612.37187v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:38:53+00:00",
+      "summary": "Humans can manipulate unfamiliar objects and materials despite incomplete knowledge of their physical properties. For artificial agents, achieving such flexibility remains challenging because the physics governing their behavior is often hidden, changing and different across systems. How can an agent learn enough about the physical world to act effectively beyond familiar conditions? Here we introduce a unified belief-grounde…",
+      "authors": [
+        "Zhengrong Ling",
+        "Jinzhao Yang",
+        "Tsz Ki Gao",
+        "Tianci Yin",
+        "Zhenghao Huang",
+        "Jingwen Liao",
+        "Yanjing Xiao",
+        "Yifeng Tang",
+        "Hao Ren",
+        "Ruijia Zhang",
+        "Baihui You",
+        "Yajing Shen"
+      ],
+      "tags": [
+        "reasoning",
+        "agent",
+        "cs.RO",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37187"
+      }
+    },
+    {
+      "id": "paper-fdfa5aad00c70edf",
+      "title": "Guardrails against herding and oscillation of large language model home energy agents in IoT demand response",
+      "url": "https://arxiv.org/abs/2612.37185v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:38:35+00:00",
+      "summary": "Large language model (LLM)-based Internet of Things (IoT) agents can schedule home electricity consumption based on dynamic prices, operating constraints of energy consumption units, and user preferences. However, when many homes use similar LLMs, their IoT agents can exhibit suboptimal behaviors. Under time-of-use pricing, simultaneous consumption scheduled by the IoT agents can create a new demand peak. Under real-time pric…",
+      "authors": [
+        "Hanwen Zhang",
+        "Dusit Niyato",
+        "Yinqiu Liu",
+        "Wei Zhang"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "agent",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37185"
+      }
+    },
+    {
+      "id": "paper-71bd427ee424b2ef",
+      "title": "RGBMimic: Direct Humanoid Control from Monocular RGB Video",
+      "url": "https://arxiv.org/abs/2612.37182v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:37:42+00:00",
+      "summary": "A single camera could let a performer control a remote humanoid without wearing a motion capture suit. Many systems convert the video into a reference, a sequence of poses for the robot to track. Even when the reference closely matches the performer, the robot can take shorter steps, lose the rhythm, or fall. A missed step may originate in a weight shift several commands earlier. We introduce RGBMimic, a policy that maps mono…",
+      "authors": [
+        "Zejian Kang",
+        "Xiangbo Wang",
+        "Xiangru Huang"
+      ],
+      "tags": [
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37182"
+      }
+    },
+    {
+      "id": "paper-62b20050996d8bbb",
+      "title": "DriftRect: Selective Trajectory Rectification for Faithful Flow-Based Image Editing",
+      "url": "https://arxiv.org/abs/2612.37181v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:37:28+00:00",
+      "summary": "Text-guided image editing aims to follow target instructions while preserving unrelated source content. Inversion-free methods enable direct editing but may introduce unwanted changes, whereas inversion-based methods can better preserve source structure at the cost of editing flexibility. We propose DriftRect, a selective trajectory rectification framework that combines the strengths of both approaches. DriftRect retains the…",
+      "authors": [
+        "Xiaotian Zheng",
+        "Zhenbo Yu",
+        "Jimin Dai",
+        "Lei Luo"
+      ],
+      "tags": [
+        "rag",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37181"
+      }
+    },
+    {
+      "id": "paper-22f6e668b984462e",
+      "title": "Controlled Mechanism Migration: Joint Intervention and Polyhedral Dynamic Control",
+      "url": "https://arxiv.org/abs/2612.37179v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:36:13+00:00",
+      "summary": "Replacing a deployed market mechanism takes a sequence of decisions while the old mechanism remains active. We study a platform that retires old-channel capacity and pays selected participants to move to a new market. Retirement lowers every waiting participant's value of staying and the payment needed to recruit a target; one paid move can then trigger unpaid moves. Since retirement persists, a migration threshold reached to…",
+      "authors": [
+        "Yusen Wu",
+        "Xiaotie Deng"
+      ],
+      "tags": [
+        "agent",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37179"
+      }
+    },
+    {
+      "id": "paper-b842e162a2f53b5d",
+      "title": "Mode-Avoiding Unlearning via Negative-Order Rényi Divergence",
+      "url": "https://arxiv.org/abs/2612.37178v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:35:47+00:00",
+      "summary": "Recent work on continual learning in Large Language Models (LLMs) shows that on-policy finetuning is implicitly biased toward the solution of minimal KL divergence from the base model, allowing reverse-KL-driven objectives to learn new knowledge while largely preserving prior capabilities. We argue that unlearning can be viewed as the inverse analogue of continual learning: rather than adding a mode while preserving the rest…",
+      "authors": [
+        "Efstratios Zaradoukas",
+        "Yuxiao Li",
+        "Davide Gabrielli",
+        "Gjergji Kasneci"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37178"
+      }
+    },
+    {
+      "id": "paper-1d51e7cd78605d69",
+      "title": "Robust3R: Degradation-Robust Feed-Forward 3D Reconstruction",
+      "url": "https://arxiv.org/abs/2612.37177v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:34:44+00:00",
+      "summary": "Feed-forward 3D reconstruction models can efficiently recover camera motion and dense scene geometry, but their predictions deteriorate substantially when videos undergo unknown compound degradations. Fine-tuning on degraded data can impair performance on clean inputs, whereas restoration-based pre-processing often introduces artifacts into multi-view geometric reasoning. We present Robust3R, a framework that integrates pretr…",
+      "authors": [
+        "Kai Guan",
+        "Shuangkang Fang",
+        "Pengfei Wang",
+        "Wentao Zhu",
+        "Lei Zhang"
+      ],
+      "tags": [
+        "reasoning",
+        "foundation model",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37177"
+      }
+    },
+    {
+      "id": "paper-b764c55a32af5ae9",
+      "title": "More Than Meets the Label: An Outlet-Level Framework for Estimands, Inference and Evaluation in Source-Labeled News",
+      "url": "https://arxiv.org/abs/2612.37174v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:32:29+00:00",
+      "summary": "Misinformation research often compares groups of outlets defined by source labels by pooling their articles, often without stating whether it estimates a group's content or its typical outlet, and testing as if articles or outlets were exchangeable. We propose an outlet-level methodology: two explicit estimands and the condition under which they diverge, a model-based check of candidate tests under the observed design, and ou…",
+      "authors": [
+        "Ana-Maria Luisa Mocanu",
+        "Ciprian-Octavian Truica",
+        "Elena-Simona Apostol"
+      ],
+      "tags": [
+        "cs.CL",
+        "cs.CY"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37174"
+      }
+    },
+    {
+      "id": "paper-ace0e8f6eaae874c",
+      "title": "KV Thickets: Task Experts from Random Prefix-Cache Perturbations",
+      "url": "https://arxiv.org/abs/2612.37173v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:32:12+00:00",
+      "summary": "Neural Thickets (NT) reveals dense populations of task experts (candidates that outperform the baseline on a given task) around model weights, but whether weight space is unique in this respect remains unknown. We therefore introduce KV Thickets, which searches the neighborhood of given key-value (KV) states by independently sampling perturbations, selecting candidates on labeled examples, and reusing them across inputs. Unde…",
+      "authors": [
+        "Liyao Wu",
+        "Gutao Tao",
+        "Ruixuan Zhang",
+        "Daming Cao",
+        "Chonghan Liu",
+        "Jiahao Zheng",
+        "Chongyang Gao",
+        "Yiguo Qiao",
+        "Xu Yang"
+      ],
+      "tags": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37173"
+      }
+    },
+    {
+      "id": "paper-54dc31b2520364d4",
+      "title": "How Many Frames Does It Take? A Multimodal Benchmark for Animal Video Re-Identification",
+      "url": "https://arxiv.org/abs/2612.37155v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:25:02+00:00",
+      "summary": "Re-identifying individual animals is essential for population monitoring and conservation. It remains challenging for species with few distinctive visual markings. In human re-identification (re-ID), video improves recognition over single images. Gait recognition also identifies people from silhouette and pose sequences alone. Animal re-ID, in contrast, still relies largely on single RGB images. In this work, we analyse two u…",
+      "authors": [
+        "Jan Petermann",
+        "Jonas Leo Mueller",
+        "Julian Deyerler",
+        "Jonas Süskind",
+        "Ingrid Brehm",
+        "Ralph Simon",
+        "Melanie Clapham",
+        "Sara Beery",
+        "Bjoern Eskofier",
+        "Matthias Zuerl"
+      ],
+      "tags": [
+        "multimodal",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37155"
+      }
+    },
+    {
+      "id": "paper-bc0b71036924819e",
+      "title": "Efficient Adaptation of EEG Foundation Models: Exact Subspace Bayes and Calibrated Fusion",
+      "url": "https://arxiv.org/abs/2612.37154v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:23:53+00:00",
+      "summary": "Pretrained EEG foundation models (FMs) emit high-dimensional, multi-token features (d in [192, 107,008]), yet cross-session few-shot adaptation exposes three failures: unfloored covariance priors collapse on ill-conditioned spectra, global token averaging erases electrode topography, and fixed-penalty linear probes miscalibrate under session shift while dense covariance heads need 1-87 GB RAM. We resolve these for frozen embe…",
+      "authors": [
+        "Sergey Musienko"
+      ],
+      "tags": [
+        "foundation model",
+        "rag",
+        "cs.LG",
+        "cs.HC"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37154"
+      }
+    },
+    {
+      "id": "paper-d92877a513310a78",
+      "title": "Bio-Inspired Rigid 3D/2D Registration of Cerebral Angiograms: Shape-Context-Guided Gaussian Kernel Matching with Swarm-Intelligence Initialization",
+      "url": "https://arxiv.org/abs/2612.37151v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:22:48+00:00",
+      "summary": "Robot-assisted endovascular intervention needs navigation paths planned in 3D, because overlapping vessels make 2D path planning ambiguous; such paths reach the live images only through 3D/2D registration. Centerline-based registration often converges to neighboring vessels, especially with a single view. Inspired by biological vision, shape-context-guided Gaussian kernel registration (SC-GK) is proposed. Shape-context descri…",
+      "authors": [
+        "Sheng Cao",
+        "Shuxiang Guo",
+        "Jian Guo",
+        "Chunying Li",
+        "Bin Wang",
+        "Mingchao Ding"
+      ],
+      "tags": [
+        "optimization",
+        "cs.CV",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37151"
+      }
+    },
+    {
+      "id": "paper-dc5c2b229544826d",
+      "title": "Scalable Supervised Optimal Transport of Gaussian Mixture Models",
+      "url": "https://arxiv.org/abs/2612.37146v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:20:24+00:00",
+      "summary": "Optimal Transport (OT) distances between probability distributions depend critically on the ground metric, which defines the cost of moving mass between observations. In high-dimensional settings, fixed ground metrics like the Euclidean distance can make OT distances reflect task-irrelevant variation rather than low-dimensional class structure, limiting OT in tasks such as classification and clustering. Supervised OT addresse…",
+      "authors": [
+        "Damin Kühn",
+        "Michael T. Schaub"
+      ],
+      "tags": [
+        "cs.LG",
+        "q-bio.QM"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37146"
+      }
+    },
+    {
+      "id": "paper-38bbe9af8524756a",
+      "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters",
+      "url": "https://arxiv.org/abs/2612.37124v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:09:55+00:00",
+      "summary": "Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer…",
+      "authors": [
+        "Dongxu Yang",
+        "Yuyu Luo",
+        "Youmin Chen",
+        "Ying Zhao",
+        "Xiaojian Liao"
+      ],
+      "tags": [
+        "agent",
+        "rag",
+        "cs.CL",
+        "cs.AI",
+        "cs.IR"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37124"
+      }
+    },
+    {
+      "id": "paper-a84b588c884c257e",
+      "title": "Linker-IRIS: Imagined References for Interaction Synthesis",
+      "url": "https://arxiv.org/abs/2612.37123v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:09:53+00:00",
+      "summary": "Training System1 for dexterous manipulation requires substantial robot interaction data, and generalization to unfamiliar tasks remains challenging. However, removing System1 would place this burden directly on the foundation model: the high-dimensional gesture space of a dexterous hand remains challenging to control reliably by mapping language and pixels directly to finger motion. We introduce Linker-IRIS, an embodiment-plu…",
+      "authors": [
+        "Tongyu Wei",
+        "Siyuan Zhang",
+        "Xuetao Xing",
+        "Huaxia Xia"
+      ],
+      "tags": [
+        "agent",
+        "foundation model",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37123"
+      }
+    },
+    {
+      "id": "paper-6865c6328c9872b3",
+      "title": "SPOTCAP: Unified End-to-End Event Spotting and Captioning for Tennis Videos",
+      "url": "https://arxiv.org/abs/2612.37121v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:09:14+00:00",
+      "summary": "Automatically analyzing broadcast tennis requires both the precise localization of fast events and the generation of rich natural-language commentary. Precise Event Spotting (PES) models capture high-frame-rate dynamics but are restricted to a fixed set of classes, whereas Video-LLMs produce fluent descriptions but operate at low frame rates. Recent tennis-specific methods combine the two through decoupled pipelines, in which…",
+      "authors": [
+        "Antoine Brimont",
+        "Titus Zaharia"
+      ],
+      "tags": [
+        "llm",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37121"
+      }
+    },
+    {
+      "id": "paper-152f6f205c1a2a85",
+      "title": "Video2Commentary-Bench: Can MLLMs Generate Clue-Grounded Commentary from Streaming Sports Videos?",
+      "url": "https://arxiv.org/abs/2612.37119v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:08:42+00:00",
+      "summary": "Reliable streaming sports commentary requires models to decide whether, when, and what to say based on visual evidence available at each moment. However, existing benchmarks provide limited joint evaluation of these capabilities. We introduce Video2Commentary-Bench, a clue-grounded benchmark for streaming sports commentary, comprising 81 sports videos totaling 932.5 minutes. Each video preserves a complete, temporally continu…",
+      "authors": [
+        "Lidong Zou",
+        "Lidong Lu",
+        "Jiaxin Lv",
+        "Xinyi Mao",
+        "Liangrui Dong",
+        "Zhenquan Li",
+        "Tong Lu",
+        "Guo Chen"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "multimodal",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37119"
+      }
+    },
+    {
+      "id": "paper-ba09eef1f80cfe90",
+      "title": "When the Rule Is Clear but the Case Isn't: How User Claims Shape LLM Advice",
+      "url": "https://arxiv.org/abs/2612.37107v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:02:13+00:00",
+      "summary": "Giving advice based on a policy or regulation requires more than correctly interpreting the rule: the advice must also apply to the user's circumstances. Whether a rule applies to someone can depend on a single fact about them, and when a user leaves that fact out, language-model assistants usually say that the answer depends on it. We ask what happens when the user still leaves the fact out but claims that the rule applies t…",
+      "authors": [
+        "Jennifer Hsia",
+        "Zachary C. Lipton",
+        "Aarti Singh"
+      ],
+      "tags": [
+        "llm",
+        "cs.CL",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37107"
+      }
+    },
+    {
+      "id": "paper-4b1a801100329c4c",
+      "title": "CatPaw: an agentic system for computational catalysis through graph engineering",
+      "url": "https://arxiv.org/abs/2612.37106v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T14:02:07+00:00",
+      "summary": "Catalysis research increasingly employs density functional theory to uncover atomistic mechanisms and accelerate catalyst discovery, yet translating scientific questions into reliable computational studies still requires substantial expertise and manual coordination. Here we introduce CatPaw, an autonomous multi-agent system for end-to-end computational studies in catalysis. CatPaw integrates 30 scientific and computational t…",
+      "authors": [
+        "Situo Zhang",
+        "Xuanze Lin",
+        "Lu Chen",
+        "Xianyang Zhang",
+        "Zichen Zhu",
+        "Hanqi Li",
+        "Bo Chen",
+        "Xueqing Gong",
+        "Yuqiang Li",
+        "Xin Chen",
+        "Kai Yu"
+      ],
+      "tags": [
+        "agent",
+        "optimization",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37106"
+      }
+    },
+    {
+      "id": "paper-a1958307701f8273",
+      "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+      "url": "https://arxiv.org/abs/2612.37097v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:58:37+00:00",
+      "summary": "Multimodal large language models still struggle with spatial reasoning from video, most of all with direction. Existing video-based models typically reprocess frames for each query. Models that read world-frame scene descriptions must transform coordinates into the query's reference frame themselves, often confusing left and right. We propose RayCode, a training-free agent that leverages the representation passed from percept…",
+      "authors": [
+        "Zhengyi Lu",
+        "Aswini Sivakumar",
+        "Yao Qiang"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "multimodal",
+        "reasoning",
+        "agent"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37097"
+      }
+    },
+    {
+      "id": "paper-b456909b9aa943b5",
+      "title": "ProMoA-VPO: Progressive Multi-Objective Alignment for Video Prompt Optimization",
+      "url": "https://arxiv.org/abs/2612.37096v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:58:00+00:00",
+      "summary": "Recent Text-to-Video (T2V) models are highly prompt-sensitive, motivating video prompt optimization. However, video prompt optimization is inherently multi-objective, because optimizing a prompt for one quality dimension can degrade performance on another. Existing methods follow a two-phase pipeline of supervised fine-tuning (SFT) and preference-based alignment, yet neither phase is designed for this multi-objective structur…",
+      "authors": [
+        "Ji-Hye Oh",
+        "Hyun Jung Lee",
+        "Eunjung Jo",
+        "Tae-Eui Kam"
+      ],
+      "tags": [
+        "alignment",
+        "optimization",
+        "cs.AI",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37096"
+      }
+    },
+    {
+      "id": "paper-b0a0dbe043b8373e",
+      "title": "Hamiltonian-blind forecasting of quantum many-body observables with an in-context transformer propagator",
+      "url": "https://arxiv.org/abs/2612.37092v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:56:28+00:00",
+      "summary": "Machine-learning forecasters of quantum many-body dynamics are usually trained and tested on a single Hamiltonian, and in that setting it was found that a linear map from past to future observables is as accurate as a transformer. We study a setting in which this simplicity is lost: the Hamiltonian, its couplings and its interaction graph are unknown and change from one input to the next, while the forecaster sees only a shor…",
+      "authors": [
+        "Alessio Pecilli",
+        "Matteo Rosati"
+      ],
+      "tags": [
+        "transformer",
+        "quant-ph",
+        "cs.LG"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37092"
+      }
+    },
+    {
+      "id": "paper-c07ddbc0ae22bcf2",
+      "title": "ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.37085v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:53:08+00:00",
+      "summary": "Recent work leverages effective reinforcement learning (RL) strategies to further improve pretrained Vision-Language-Action (VLA) models by steering action noise. However, applying such approaches to contact-rich manipulation faces three practical challenges. First, vision-only noise steering lacks explicit force/torque feedback to capture fine-grained contact dynamics that are important for action noise initialization. Secon…",
+      "authors": [
+        "Yuxuan Xiao",
+        "Changtong Chen",
+        "Yao Li",
+        "Shuai Shao",
+        "Weikai Shi",
+        "Zhimeng Zhao",
+        "Meng Wang",
+        "Ruoyu Pang",
+        "Jianmin Ji",
+        "Yanyong Zhang"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "rag",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37085"
+      }
+    },
+    {
+      "id": "paper-1e6dd76ed3af4b64",
+      "title": "Multigenerational dynamics of safety mechanism contamination in cross-border AI distillation",
+      "url": "https://arxiv.org/abs/2612.37084v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:52:48+00:00",
+      "summary": "Safety policies for artificial intelligence (AI) models vary by deployment region, so cross-border knowledge distillation poses a risk of safety mechanism contamination that warrants attention. We develop a joint statistical-mechanical model with three coarse-grained input states and use a renormalization-group approach to study how AI safety contamination evolves over successive generations of distillation and under what con…",
+      "authors": [
+        "Miao-Miao Yi",
+        "C. P. Sun"
+      ],
+      "tags": [
+        "artificial intelligence",
+        "ai safety",
+        "cs.AI",
+        "cond-mat.stat-mech"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37084"
+      }
+    },
+    {
+      "id": "paper-05fa84d7e8268a41",
+      "title": "Parallelizing Flows for One-Pass Action Generation",
+      "url": "https://arxiv.org/abs/2612.37079v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:51:49+00:00",
+      "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key…",
+      "authors": [
+        "Kangye Ji",
+        "Yanze Zou",
+        "Hanyun Cui",
+        "Zhijian Fang",
+        "Yuzhi Huang",
+        "Jingyan Jiang",
+        "Chenglei Wu",
+        "Yuan Meng",
+        "Zhi Wang"
+      ],
+      "tags": [
+        "alignment",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37079"
+      }
+    },
+    {
+      "id": "paper-dfea70ea2fe7ce03",
+      "title": "Same Budget, Different Learner: Schedule Gap in Active Learning",
+      "url": "https://arxiv.org/abs/2612.37076v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:50:34+00:00",
+      "summary": "Active learning (AL) aims to reduce labeling effort by selecting examples for annotation. AL methods are commonly compared by accuracy at the same annotation budget. However, many small acquisition batches or a few large ones can reach the same budget with different model updates and potentially different accuracies. We study this schedule dependence in Deep AL by defining the schedule gap, which measures the average accuracy…",
+      "authors": [
+        "Julia Machnio",
+        "Dustin Carrión-Ojeda",
+        "Simone Schaub-Meyer",
+        "Mads Nielsen",
+        "Mostafa Mehdipour Ghazi"
+      ],
+      "tags": [
+        "rag",
+        "cs.LG",
+        "cs.CV"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37076"
+      }
+    },
+    {
+      "id": "paper-4e6e2d97ea4bbc8c",
+      "title": "SplatAdam: Zero-Drift Sparse Optimization for Large-Scale Gaussian Splatting",
+      "url": "https://arxiv.org/abs/2612.37051v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:37:52+00:00",
+      "summary": "A Gaussian with zero gradient can still move under Adam because its momentum persists. This motion complicates sparse optimization in Gaussian splatting, where the renderer needs the geometry to decide which Gaussians are visible. We introduce \\textbf{\\method{}}, which represents each geometric parameter by the value it would approach if all future gradients vanished. In these \\emph{equilibrium coordinates}, the renderer can…",
+      "authors": [
+        "Yi Bao",
+        "Ao Chen",
+        "Han Wang",
+        "Qingpeng Wang",
+        "Yizhou Lan",
+        "Mingyang Yuan",
+        "Xianzhi Ma",
+        "Zhou Huang"
+      ],
+      "tags": [
+        "optimization",
+        "cs.CV",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37051"
+      }
+    },
+    {
+      "id": "paper-f360645593b28e91",
+      "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+      "url": "https://arxiv.org/abs/2612.37049v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:37:45+00:00",
+      "summary": "Mobile agents have largely been developed and evaluated through GUI-only interaction, overlooking command-line interfaces (CLIs) that can improve execution efficiency and support operations beyond GUI actions. To bridge this gap, we introduce MobiCLI, a benchmark for evaluating CLI and hybrid GUI--CLI interaction on mobile devices. We identify five representative mobile scenarios where CLI capabilities are particularly useful…",
+      "authors": [
+        "Jiahao Zeng",
+        "Meng Zhang",
+        "Ming Tang",
+        "Mengchen Zhao",
+        "Yuan Wu",
+        "Ningning Ding"
+      ],
+      "tags": [
+        "agent",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37049"
+      }
+    },
+    {
+      "id": "paper-0fbf36dd5f8aa733",
+      "title": "Weighing the scales: Language models as judges of regulatory impact assessments",
+      "url": "https://arxiv.org/abs/2612.37043v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:34:49+00:00",
+      "summary": "Choosing a language model to evaluate regulatory impact assessments requires deciding which judgment it should reproduce. We compare five models with a human reference across 21 Brazilian reports and 50 criteria; three other judges scored seven of these reports. The models agree with one another more than with the reference. Where the reference gives zero, they give a positive score in about two-thirds of evaluations. The hum…",
+      "authors": [
+        "Maxwell Wegelin Sarmento de Carvalho",
+        "Flavio Saab",
+        "Luiz Felipe Monteiro Seixas",
+        "Henrique Cavalieri da Silva",
+        "Marne Santos de Melo"
+      ],
+      "tags": [
+        "cs.CL",
+        "cs.AI",
+        "cs.CY"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37043"
+      }
+    },
+    {
+      "id": "paper-f1496fa99984a6ac",
+      "title": "Preference-Optimised Music Mastering under Degradation Chains",
+      "url": "https://arxiv.org/abs/2612.37037v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:32:03+00:00",
+      "summary": "Music reaches listeners through production, re-recording and distribution stages, and degradations accumulate along the way, several at once and in order. SonicMaster, the prior model for joint mastering and restoration, is trained mostly on single degradations and never on more than three, so it can succeed by correcting each artifact in isolation. We instead train on degradation chains of one to eight degradations (mean 4.8…",
+      "authors": [
+        "Ambuj Mehrish",
+        "Abhinaba Roy",
+        "Dorien Herremans"
+      ],
+      "tags": [
+        "optimization",
+        "cs.SD",
+        "cs.AI"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37037"
+      }
+    },
+    {
+      "id": "paper-7ca49c256b72be06",
+      "title": "TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation",
+      "url": "https://arxiv.org/abs/2612.37035v1",
+      "source": "arXiv",
+      "sources": [
+        "arXiv"
+      ],
+      "published": "2026-12-22T13:31:03+00:00",
+      "summary": "Frontier vision-language models (VLMs) with native visuo-tactile understanding have catalyzed robot-use agents (RUAs) for contact-rich manipulation, yet translating this perceptual capability into efficient, reliable closed-loop control remains challenging under rapid physical contact dynamics. While existing tactile in-context learning (ICL) RUAs append touch as passive input tokens, they still face three coupled bottlenecks…",
+      "authors": [
+        "Jiawen Wen",
+        "Yichi Zhang",
+        "Xidong Zhang",
+        "Xuewei Huang",
+        "Wenxuan Song",
+        "Yutian Zhang",
+        "Fucai Zhu",
+        "Haoang Li",
+        "Xiaowen Chu",
+        "Weihao Yuan"
+      ],
+      "tags": [
+        "reasoning",
+        "agent",
+        "rag",
+        "cs.RO"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37035"
+      }
+    },
+    {
+      "id": "paper-12836b6441061e67",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "url": "https://huggingface.co/papers/2612.37744",
+      "source": "Hugging Face Papers",
+      "sources": [
+        "arXiv",
+        "Hugging Face Papers"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nes…",
+      "authors": [
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou",
+        "Tao Chen"
+      ],
+      "tags": [
+        "multimodal",
+        "reasoning",
+        "rag",
+        "cs.LG",
+        "cs.CV",
+        "HF trending"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37744"
+      },
+      "metrics": {
+        "hf_upvotes": 38,
+        "hf_comments": 1
+      }
+    },
+    {
+      "id": "paper-324c91f11d2d5862",
+      "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "source": "Hugging Face Papers",
+      "sources": [
+        "arXiv",
+        "Hugging Face Papers"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "We focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning m…",
+      "authors": [
+        "Douyu Wu",
+        "Yinghua Hong",
+        "Gengxiong Zhuang",
+        "Zhixu Yue",
+        "Zhiyuan Zhu",
+        "Hong-Wei Ding",
+        "Ji Wu",
+        "Xirui Li",
+        "Shu Han",
+        "Fengyuan Yang",
+        "Jinli Liao",
+        "Luying Huang",
+        "Qingqiu Huang",
+        "Tong Wu",
+        "Gui-Song Xia",
+        "Xiaoqing Ye"
+      ],
+      "tags": [
+        "agent",
+        "rag",
+        "cs.RO",
+        "HF trending"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37522"
+      },
+      "metrics": {
+        "hf_upvotes": 16,
+        "hf_comments": 1
+      }
+    },
+    {
+      "id": "paper-8349487fcdb5beb8",
+      "title": "RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents",
+      "url": "https://huggingface.co/papers/2612.37516",
+      "source": "Hugging Face Papers",
+      "sources": [
+        "arXiv",
+        "Hugging Face Papers"
+      ],
+      "published": "2026-12-22T00:00:00+00:00",
+      "summary": "Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchma…",
+      "authors": [
+        "Xingwu Zhang",
+        "Jingyi Zhang",
+        "Yuxi Wei",
+        "Fan Feng",
+        "Duanyang Du",
+        "Changxu Wei",
+        "Zhiyu Zheng",
+        "Dongzhou Cheng",
+        "Xiaojuan Qi",
+        "Jiangning Zhang",
+        "Jiaxing Huang"
+      ],
+      "tags": [
+        "agent",
+        "foundation model",
+        "cs.RO",
+        "cs.CV",
+        "HF trending"
+      ],
+      "external_ids": {
+        "arxiv": "2612.37516"
+      },
+      "metrics": {
+        "hf_upvotes": 10,
+        "hf_comments": 1
+      }
     }
   ],
   "blogs": [
@@ -5705,7 +5520,7 @@
       "video_id": "DUvM458rSL4",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "source": "Two Minute Papers",
       "published": "2026-12-22T17:09:08+00:00",
@@ -6565,7 +6380,7 @@
       "video_id": "DUvM458rSL4",
       "channel_id": "UCbfYPyITQ-7l4upoX8nvctg",
       "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/hqdefault.jpg",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "source": "Two Minute Papers",
       "published": "2026-12-22T17:09:08+00:00",
