@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:41:03.251482+00:00",
+  "generated_at": "2026-12-25T21:17:47.291692+00:00",
   "papers": [
     {
       "id": "paper-3c1dec7da6ab283d",
@@ -2195,6 +2195,31 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2949882126002008/pdf"
     },
     {
+      "id": "paper-146e1331a94ea726",
+      "title": "Quasi-experimental and exploratory competence analysis on human-generative AI behavioural augmentation",
+      "url": "https://www.semanticscholar.org/paper/f27da625b28e032dc1cc1946b14c654585626e9a",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "K. Sheeba",
+        "A. Rekhapriyadharshini"
+      ],
+      "tags": [
+        "Computers in Human Behavior Reports"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.chbr.2026.101526"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.chbr.2026.101526"
+    },
+    {
       "id": "paper-f23a93c8db34c1af",
       "title": "Probabilistic modelling and supervised learning for optimal scheduling of shipyard compressed-air system in discrete manufacturing",
       "url": "https://www.semanticscholar.org/paper/efcb06a36a52dcb1214307d24b57b101334b1a89",
@@ -2221,6 +2246,34 @@
         "citation_count": 0
       },
       "pdf_url": ""
+    },
+    {
+      "id": "paper-8d3ac2a528fbece1",
+      "title": "Data-driven hypothesis generation: automated feature engineering vs. large language models in the context of AI for science",
+      "url": "https://www.semanticscholar.org/paper/ee8822942bd4ed81182769c859cea9bd8aaccaf1",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Poulami Mukherjee",
+        "Kyo Yanagiyama",
+        "Naoto Nagata",
+        "Toshiaki Taniike"
+      ],
+      "tags": [
+        "large language model",
+        "Journal of Catalysis"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.jcat.2026.117374"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.2139/ssrn.7612203"
     },
     {
       "id": "paper-180d88e0b3cd5c8c",
@@ -2425,6 +2478,37 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-099de43a32b771bc",
+      "title": "Hierarchical Hybrid Flowshop Scheduling in Prefabricated Construction via Large Language Model–Based Generative Nondominated Sorting Genetic Algorithm II",
+      "url": "https://www.semanticscholar.org/paper/e6ae5244e2065ba9df345e12d1f48d100f6319b2",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "Existing hybrid flowshop scheduling models in prefabricated construction typically treat each job as an indivisible unit, overlooking the hierarchical characteristics in which a job is composed of multiple parts. Ignoring this hierarchy leads to inefficient utilization of machine parallelism and a weakened optimality bound, resulting in suboptimal scheduling performance. However, incorporating hierarchical characteristics int…",
+      "authors": [
+        "Xin-Fei Guo",
+        "Yi-Miao Huang",
+        "Shao-Peng Zhang",
+        "Guo-Hang Ma"
+      ],
+      "tags": [
+        "large language model",
+        "llm",
+        "rag",
+        "optimization",
+        "Journal of construction engineering and management"
+      ],
+      "external_ids": {
+        "doi": "10.1061/jcemd4.coeng-18813"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-1a669335ceff6e8c",
       "title": "A review of Machine Learning applications in reducing computational costs of Dynamic Probabilistic Risk Assessments for nuclear power plants",
       "url": "https://www.semanticscholar.org/paper/e53c6841376fc32b0e1702aa1f975f187434946d",
@@ -2567,6 +2651,32 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-2aa175376d5ff61a",
+      "title": "Satellite-derived bathymetry of a shallow inland reservoir: a systematic evaluation of statistical, machine learning, and deep learning models using Sentinel-2 satellite image",
+      "url": "https://www.semanticscholar.org/paper/dffa8e6498f6d62cd08e6eb8837242e39fa1203f",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "N. Karimi"
+      ],
+      "tags": [
+        "machine learning",
+        "deep learning",
+        "Measurement"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.measurement.2026.124311"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-865fa321029a6e43",
       "title": "AgencyBench: Measuring normative attractors and evidence sensitivity in large language models",
       "url": "https://www.semanticscholar.org/paper/de48eaebe1f2827f63cac4bb2055dd771c3f4448",
@@ -2673,6 +2783,31 @@
         "citation_count": 0
       },
       "pdf_url": ""
+    },
+    {
+      "id": "paper-13762cc6a0521a7e",
+      "title": "Objective AI literacy, perceived societal risk of AI, and epistemic trust in generative AI: The role of AI companionship use among college students",
+      "url": "https://www.semanticscholar.org/paper/d636f091c5ac6c64576ac0acff09ca0179e278b4",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Ali Sahandi",
+        "M. Yousefkhani"
+      ],
+      "tags": [
+        "Computers in Human Behavior"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.chbah.2026.100441"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.chbah.2026.100441"
     },
     {
       "id": "paper-5ef03b17883d19f7",
@@ -3724,6 +3859,34 @@
       "pdf_url": ""
     },
     {
+      "id": "paper-52ecbe9765b9fc83",
+      "title": "Adaptive Markov chains couples reinforcement learning and diffusion models in time series forecasting",
+      "url": "https://www.semanticscholar.org/paper/ab502ab78e19de130750ce0a795bbd9e7e785002",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Hu Xu",
+        "Zi-Yue Sun",
+        "Xing-Gao Liu"
+      ],
+      "tags": [
+        "reinforcement learning",
+        "diffusion",
+        "Machine Learning with Applications"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.mlwa.2026.101094"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": "https://doi.org/10.1016/j.mlwa.2026.101094"
+    },
+    {
       "id": "paper-cbef1e46af7067c3",
       "title": "Integration of physics-guided machine learning droplet models into a three-field system code for improved LBLOCA reflood simulation: Hybrid strategy and mechanistic analysis",
       "url": "https://www.semanticscholar.org/paper/aacab5c68ca74044b591803ebd06db33a9b646d4",
@@ -4772,6 +4935,67 @@
       "pdf_url": "https://www.sciencedirect.com/science/article/pii/S277318632600366X/pdf"
     },
     {
+      "id": "paper-568b0e2069af4f7f",
+      "title": "Phenology-aware UAV multispectral inversion of rice physiological traits using group-aware machine learning",
+      "url": "https://www.semanticscholar.org/paper/7cc91c0474ba0d9080f3d6aeeda5cf857a87cc6e",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "A. Wiratmoko",
+        "A. P. Nugroho",
+        "Gigieh Henggar Jaya",
+        "Fahmi Arsyad",
+        "Mutiara Alifia Ramadhanty",
+        "M. F. R. Ilham",
+        "L. Sutiarso",
+        "T. Okayasu"
+      ],
+      "tags": [
+        "machine learning",
+        "Computers and Electronics in Agriculture"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.compag.2026.112848"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
+      "id": "paper-ecba5e99b1ee0569",
+      "title": "Machine learning-based early warning system for PRHRS failure prediction during SBO: Random forest approach with uncertainty quantification",
+      "url": "https://www.semanticscholar.org/paper/7c78b9603905acec531e2d19f97cbecdba9df12c",
+      "source": "Semantic Scholar",
+      "sources": [
+        "Semantic Scholar"
+      ],
+      "published": "2027-03-01T00:00:00+00:00",
+      "summary": "",
+      "authors": [
+        "Shamsuddeen Lawal",
+        "Chen-Yang Wang",
+        "Min-Jun Peng",
+        "A. Naseri",
+        "Joseph Daniel"
+      ],
+      "tags": [
+        "machine learning",
+        "Annals of Nuclear Energy"
+      ],
+      "external_ids": {
+        "doi": "10.1016/j.anucene.2026.113164"
+      },
+      "metrics": {
+        "citation_count": 0
+      },
+      "pdf_url": ""
+    },
+    {
       "id": "paper-d93a376e825b48c0",
       "title": "Wireless sensor networks and internet of things for crop monitoring in precision agriculture: from bibliometric analysis to a short survey",
       "url": "https://www.semanticscholar.org/paper/7c1ee9623e1ae0a603361fd2d07a5ef1a076d4c6",
@@ -5061,232 +5285,6 @@
         "citation_count": 0
       },
       "pdf_url": ""
-    },
-    {
-      "id": "paper-1a3e6579e58c84bf",
-      "title": "Multimodal biometric recognition via feature-level fusion of facial and auricular traits",
-      "url": "https://www.semanticscholar.org/paper/7731113a139f519244c4426b96e6853ee8ff25fb",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Giovanni Fanara",
-        "N. Cilia",
-        "V. Conti"
-      ],
-      "tags": [
-        "multimodal",
-        "Applied Soft Computing"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.asoc.2026.116964"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S1568494626024129/pdf"
-    },
-    {
-      "id": "paper-ade540a7a2d3e1e9",
-      "title": "A reinforcement learning-based agent for ship hull generative design",
-      "url": "https://www.semanticscholar.org/paper/755821b1adb8c1b7c7353440ed9197b0892bd9cf",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Long Zheng",
-        "Hao Wang",
-        "Yong-Yan Sun",
-        "Shun-Huai Chen"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "agent",
-        "Ocean Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.oceaneng.2026.130214"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-f52413f1d0b98b3b",
-      "title": "Friend or foe? How usage patterns of large language models relate to academic performance in computer science education",
-      "url": "https://www.semanticscholar.org/paper/7541c52bdfaa13e5f4fb9dcefa0309dae225dda6",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "Large language models (LLMs) are increasingly used in programming education, but their associations with academic performance may depend on how students use them. This mixed-methods study examines self-reported LLM use and self-reported course grades in a Hungarian BSc Computer Science programme, using Questionnaire B responses from 211 students and interviews with nine students and three instructors. Using the same data coll…",
-      "authors": [
-        "Sándor Király",
-        "Ede Troll",
-        "Dora Kiraly"
-      ],
-      "tags": [
-        "large language model",
-        "llm",
-        "Computers in Human Behavior Reports"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.chbr.2026.101540"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2451958826006147/pdf"
-    },
-    {
-      "id": "paper-767c891c830c036f",
-      "title": "Robust spatiotemporal representation learning for pixel-based reinforcement learning",
-      "url": "https://www.semanticscholar.org/paper/746ae97161e3740f3a079650aa5003de87c63064",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Yu-Ting Zeng",
-        "Xiao-Lu Han",
-        "Xi-Zhi Li",
-        "Xu-Dong Tan",
-        "Feng Zhang"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "representation learning",
-        "Neurocomputing"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.neucom.2026.136001"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-ebe80bf72e99f977",
-      "title": "An auditable, explainable and risk-aware machine learning framework for digital transformation, operational risk monitoring, and sales forecasting in Indian life insurance",
-      "url": "https://www.semanticscholar.org/paper/7358d87302e52e22f0525f83ed2bf2e39475aed4",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "C. K. Sastry",
-        "P. Paul"
-      ],
-      "tags": [
-        "machine learning",
-        "Array"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.array.2026.101598"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590005626009215/pdf"
-    },
-    {
-      "id": "paper-3a6d4f4170318be1",
-      "title": "Adaptive tracking control for intelligent vehicles with time-varying delays via model-based reinforcement learning",
-      "url": "https://www.semanticscholar.org/paper/72786832470b68986ec024bb61e5e7e764b5d701",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Shuang Qiu",
-        "Jia-Le Geng",
-        "Xiao-Bo Hu",
-        "Wen-Yu Li",
-        "Zheng-Xing Wu",
-        "Jian Wang",
-        "Min Tan"
-      ],
-      "tags": [
-        "reinforcement learning",
-        "Control Engineering Practice"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.conengprac.2026.107376"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": ""
-    },
-    {
-      "id": "paper-2ca1aa53e391e821",
-      "title": "Artificial intelligence and the future of high-energy astrophysical discovery: A critical roadmap",
-      "url": "https://www.semanticscholar.org/paper/6d9ca07d486157aa7b074c61aef0f0f02bffe09e",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "High-energy astrophysics now has more data than it can interpret. Survey alerts, high-energy catalogues, multi-messenger triggers and simulation outputs arrive at volumes that defy traditional analysis, and artificial intelligence has become the field’s default response. This review argues that the response carries a risk that has received too little attention. The danger is not that these methods will fail, but that they wil…",
-      "authors": [
-        "A. Meli",
-        "Kaylyn Reese"
-      ],
-      "tags": [
-        "machine learning",
-        "artificial intelligence",
-        "Journal of High Energy Astrophysics"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.jheap.2026.100802"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://doi.org/10.1016/j.jheap.2026.100802"
-    },
-    {
-      "id": "paper-cca72fd35a6d756f",
-      "title": "Data-driven prediction and optimization of wear rate in electroless Ni-B coatings using machine learning",
-      "url": "https://www.semanticscholar.org/paper/6bdb0854ef1f0dcbddffa2a150a1ff59742b8785",
-      "source": "Semantic Scholar",
-      "sources": [
-        "Semantic Scholar"
-      ],
-      "published": "2027-03-01T00:00:00+00:00",
-      "summary": "",
-      "authors": [
-        "Vahid Niksefat",
-        "F. Mahboubi",
-        "Ehsan Nazerfard"
-      ],
-      "tags": [
-        "machine learning",
-        "optimization",
-        "Results in Engineering"
-      ],
-      "external_ids": {
-        "doi": "10.1016/j.rineng.2026.114579"
-      },
-      "metrics": {
-        "citation_count": 0
-      },
-      "pdf_url": "https://www.sciencedirect.com/science/article/pii/S2590123026055854/pdf"
     }
   ],
   "blogs": [
